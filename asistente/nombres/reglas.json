@@ -1,0 +1,740 @@
+{
+ "_explica": "Cada palabra suma o resta los pesos de lo que se cumple. Desde umbral.nombre es nombre; hasta umbral.comun es palabra común; entre medio es duda (en producción, la duda con mayúscula se sella). En las reglas, @clase es una clase de lexico/clases.json, #num un número, #puntos un número hasta 10, #palabra cualquier palabra, #nombre una del diccionario de nombres y #desconocida una que no está en ningún vocabulario. Ver docs/motor_de_nombres.md.",
+ "umbral": {
+  "nombre": 2,
+  "comun": -2
+ },
+ "base": {
+  "nivel1_clinico": -3,
+  "nivel2_comun": -1,
+  "nivel4_desconocida": 1,
+  "mayuscula_en_medio": 1,
+  "minuscula_en_texto_mixto": -2,
+  "sufijo_tecnico": -2,
+  "forma_de_cosa": -4,
+  "sufijo_farmaco": -5,
+  "sigla": -4
+ },
+ "reglas": [
+  {
+   "id": "R01",
+   "descripcion": "Rol o parentesco justo antes",
+   "ejemplo": "su nieta Rosa",
+   "antes": [
+    "@rol"
+   ],
+   "peso": 3
+  },
+  {
+   "id": "R02",
+   "descripcion": "Rol seguido de dos puntos",
+   "ejemplo": "Contacto: Fernanda",
+   "antes": [
+    "@rol",
+    ":"
+   ],
+   "peso": 3
+  },
+  {
+   "id": "R03",
+   "descripcion": "Verbo de contacto + «a»",
+   "ejemplo": "llamar a Paz",
+   "antes": [
+    "@verbo_contacto",
+    "a"
+   ],
+   "peso": 3
+  },
+  {
+   "id": "R04",
+   "descripcion": "«conversa con»",
+   "ejemplo": "se conversa con Dolores",
+   "antes": [
+    "conversa",
+    "con"
+   ],
+   "peso": 3
+  },
+  {
+   "id": "R05",
+   "descripcion": "«con» justo antes (pista débil)",
+   "ejemplo": "viene con Leidimar",
+   "antes": [
+    "con"
+   ],
+   "peso": 1,
+   "solo_con_mayuscula": true
+  },
+  {
+   "id": "R06",
+   "descripcion": "Verbo de persona después, con o sin inciso",
+   "ejemplo": "Dolores refiere · Dolores no refiere · Dolores, la cuidadora, refiere",
+   "despues": [
+    "@verbo_persona"
+   ],
+   "peso": 3,
+   "salta_inciso": true,
+   "salta_adverbio": true
+  },
+  {
+   "id": "R07",
+   "descripcion": "Pronombre + verbo de persona después",
+   "ejemplo": "Leal le sugirió",
+   "despues": [
+    "@clitico",
+    "@verbo_persona"
+   ],
+   "peso": 3,
+   "salta_adverbio": true
+  },
+  {
+   "id": "R08",
+   "descripcion": "Aposición con rol",
+   "ejemplo": "Dolores Campos, cuidadora",
+   "despues": [
+    ",",
+    "@rol"
+   ],
+   "peso": 3
+  },
+  {
+   "id": "R09",
+   "descripcion": "Aposición con posesivo + rol",
+   "ejemplo": "Leidimar, su sobrina",
+   "despues": [
+    ",",
+    "@determinante",
+    "@rol"
+   ],
+   "peso": 3
+  },
+  {
+   "id": "R10",
+   "descripcion": "Verbo de decir antes y «que» después",
+   "ejemplo": "Refiere Rosa que…",
+   "antes": [
+    "@verbo_dicendi"
+   ],
+   "despues": [
+    "que"
+   ],
+   "peso": 3
+  },
+  {
+   "id": "R11",
+   "descripcion": "Adjetivo de cosa justo después",
+   "ejemplo": "dolores lumbares",
+   "despues": [
+    "@adj_cosa"
+   ],
+   "peso": -3
+  },
+  {
+   "id": "R12",
+   "descripcion": "Determinante justo antes",
+   "ejemplo": "sus dolores · la rosa (pero no «vino la Rosa»)",
+   "antes": [
+    "@determinante"
+   ],
+   "peso": -3,
+   "cede_ante_un_nombre_con_mayuscula": true
+  },
+  {
+   "id": "R13",
+   "descripcion": "«en» justo antes",
+   "ejemplo": "en paz",
+   "antes": [
+    "en"
+   ],
+   "peso": -2
+  },
+  {
+   "id": "R14",
+   "descripcion": "Epónimo médico",
+   "ejemplo": "enfermedad de Wilson · signo de Kernig",
+   "antes": [
+    "@eponimo_antes",
+    "de"
+   ],
+   "peso": -5,
+   "cede_ante_un_nombre": true
+  },
+  {
+   "id": "R15",
+   "descripcion": "Verbo de cosa justo antes",
+   "ejemplo": "hay dolores · presenta dolores",
+   "antes": [
+    "@verbo_cosa"
+   ],
+   "peso": -3
+  },
+  {
+   "id": "R16",
+   "descripcion": "Encabezado clínico con dos puntos",
+   "ejemplo": "Diagnóstico: Kimura",
+   "antes": [
+    "@seccion",
+    ":"
+   ],
+   "peso": -3,
+   "cede_si_sigue_un_nombre": true
+  },
+  {
+   "id": "R17",
+   "descripcion": "Institución justo antes",
+   "ejemplo": "Clínica Dávila",
+   "antes": [
+    "@institucion"
+   ],
+   "peso": -5
+  },
+  {
+   "id": "R18",
+   "descripcion": "Institución + San o Santa",
+   "ejemplo": "Hospital San Borja",
+   "antes": [
+    "@institucion",
+    "@santo"
+   ],
+   "peso": -5
+  },
+  {
+   "id": "R19",
+   "descripcion": "Dosis después",
+   "ejemplo": "Optisulin 20 UI",
+   "despues": [
+    "#num",
+    "@unidad"
+   ],
+   "peso": -5
+  },
+  {
+   "id": "R20",
+   "descripcion": "Vía de administración después",
+   "ejemplo": "Optisulin SC",
+   "despues": [
+    "@via"
+   ],
+   "peso": -5
+  },
+  {
+   "id": "R21",
+   "descripcion": "Aposición con rol entre paréntesis",
+   "ejemplo": "Dolores Campos (cuidadora)",
+   "despues": [
+    "(",
+    "@rol"
+   ],
+   "peso": 3
+  },
+  {
+   "id": "R22",
+   "descripcion": "Aposición con posesivo + rol entre paréntesis",
+   "ejemplo": "Leidimar (su sobrina)",
+   "despues": [
+    "(",
+    "@determinante",
+    "@rol"
+   ],
+   "peso": 3
+  },
+  {
+   "id": "R23",
+   "descripcion": "Verbo de compañía + «con»",
+   "ejemplo": "vive con Leidimar · viene con Wuilmer",
+   "antes": [
+    "@verbo_compania",
+    "con"
+   ],
+   "peso": 2
+  },
+  {
+   "id": "R24",
+   "descripcion": "Lugar que empieza con San o Santa",
+   "ejemplo": "en San Sebastián",
+   "antes": [
+    "@antes_de_lugar",
+    "@santo"
+   ],
+   "peso": -5
+  },
+  {
+   "id": "R25",
+   "descripcion": "Nombre de un estudio o protocolo",
+   "ejemplo": "participa en el estudio SURMOUNT",
+   "antes": [
+    "@antes_de_codigo"
+   ],
+   "peso": -5
+  },
+  {
+   "id": "R26",
+   "descripcion": "Nombre de un estudio o protocolo, con calificativo",
+   "ejemplo": "ensayo clínico LEADER",
+   "antes": [
+    "@antes_de_codigo",
+    "@calificador_de_estudio"
+   ],
+   "peso": -5
+  },
+  {
+   "id": "R27",
+   "descripcion": "Lugar: después de un verbo de traslado",
+   "ejemplo": "se trasladó a Concepción",
+   "antes": [
+    "@verbo_traslado",
+    "a"
+   ],
+   "peso": -5,
+   "solo_lugares": true
+  },
+  {
+   "id": "R28",
+   "descripcion": "Lugar: después de «fuera de», «viene de»",
+   "ejemplo": "vive fuera de Santiago",
+   "antes": [
+    "@antes_de_lugar_de",
+    "de"
+   ],
+   "peso": -5,
+   "solo_lugares": true
+  },
+  {
+   "id": "R29",
+   "descripcion": "Parte del cuerpo después",
+   "ejemplo": "Dolores en rodillas · Dolores de cabeza",
+   "despues": [
+    "@cuerpo_antes",
+    "@cuerpo"
+   ],
+   "peso": -5
+  },
+  {
+   "id": "R30",
+   "descripcion": "Parte del cuerpo después, con artículo",
+   "ejemplo": "Dolores en ambas piernas",
+   "despues": [
+    "@cuerpo_antes",
+    "@determinante",
+    "@cuerpo"
+   ],
+   "peso": -5
+  },
+  {
+   "id": "R31",
+   "descripcion": "«atendida por», «indicado por»",
+   "ejemplo": "evaluada por Taitapu",
+   "antes": [
+    "@participio_por",
+    "por"
+   ],
+   "peso": 2
+  },
+  {
+   "id": "R32",
+   "descripcion": "Edad después, entre paréntesis",
+   "ejemplo": "Kintu (52 años)",
+   "despues": [
+    "(",
+    "#num",
+    "@edad"
+   ],
+   "peso": 3
+  },
+  {
+   "id": "R33",
+   "descripcion": "Edad después, tras una coma",
+   "ejemplo": "Rosa, 70 años",
+   "despues": [
+    ",",
+    "#num",
+    "@edad"
+   ],
+   "peso": 3
+  },
+  {
+   "id": "R34",
+   "descripcion": "Marca entre paréntesis, después de un fármaco",
+   "ejemplo": "vancomicina (Vancocin)",
+   "antes": [
+    "@farmacos",
+    "("
+   ],
+   "despues": [
+    ")"
+   ],
+   "peso": -5,
+   "cede_ante_un_nombre": true
+  },
+  {
+   "id": "R35",
+   "descripcion": "Lugar: después de «en», «desde», «hacia»",
+   "ejemplo": "llegó ayer desde Santiago",
+   "antes": [
+    "@antes_de_lugar"
+   ],
+   "peso": -5,
+   "solo_lugares": true
+  },
+  {
+   "id": "R36",
+   "descripcion": "«según» justo antes",
+   "ejemplo": "según Pinto, el paciente está mejor",
+   "antes": [
+    "según"
+   ],
+   "peso": 3,
+   "indirecta": true
+  },
+  {
+   "id": "R37",
+   "descripcion": "«sin» o «ni» justo antes",
+   "ejemplo": "sin dolores",
+   "antes": [
+    "@estado"
+   ],
+   "peso": -2,
+   "cede_ante_un_nombre_con_mayuscula": true
+  },
+  {
+   "id": "R38",
+   "descripcion": "«confía en», «se apoya en»",
+   "ejemplo": "se apoya en Luz",
+   "antes": [
+    "@verbo_apoyo",
+    "en"
+   ],
+   "peso": 5
+  },
+  {
+   "id": "R39",
+   "descripcion": "Casilla de un nombre, con dos puntos",
+   "ejemplo": "Nombre: Rosa Campos · Firma: Paz Mora",
+   "antes": [
+    "@casilla_de_nombre",
+    ":"
+   ],
+   "peso": 3
+  },
+  {
+   "id": "R40",
+   "descripcion": "Rol, y el nombre entre comas",
+   "ejemplo": "la hija, Rosa, refiere",
+   "antes": [
+    "@rol",
+    ","
+   ],
+   "despues": [
+    ","
+   ],
+   "peso": 3,
+   "no_un_adjetivo": true,
+   "indirecta": true
+  },
+  {
+   "id": "R41",
+   "descripcion": "Rol, y el nombre completo entre comas",
+   "ejemplo": "la hija, Paz Romero, refiere",
+   "antes": [
+    "@rol",
+    ","
+   ],
+   "despues": [
+    "#palabra",
+    ","
+   ],
+   "peso": 3,
+   "no_un_adjetivo": true,
+   "indirecta": true
+  },
+  {
+   "id": "R42",
+   "descripcion": "Sin mayúsculas: otra palabra que es nombre justo antes",
+   "ejemplo": "PACIENTE ROSA CAMPOS",
+   "antes": [
+    "#nombre"
+   ],
+   "peso": 2,
+   "solo_sin_mayusculas": true,
+   "solo_un_nombre": true
+  },
+  {
+   "id": "R43",
+   "descripcion": "Sin mayúsculas: otra palabra que es nombre justo después",
+   "ejemplo": "PACIENTE ROSA CAMPOS",
+   "despues": [
+    "#nombre"
+   ],
+   "peso": 2,
+   "solo_sin_mayusculas": true,
+   "solo_un_nombre": true
+  },
+  {
+   "id": "R44",
+   "descripcion": "Sin mayúsculas: otra palabra desconocida justo antes",
+   "ejemplo": "KINTU HUAIQUIPÁN, 56 AÑOS",
+   "antes": [
+    "#desconocida"
+   ],
+   "peso": 1,
+   "solo_sin_mayusculas": true,
+   "solo_una_desconocida": true
+  },
+  {
+   "id": "R45",
+   "descripcion": "Sin mayúsculas: otra palabra desconocida justo después",
+   "ejemplo": "KINTU HUAIQUIPÁN, 56 AÑOS",
+   "despues": [
+    "#desconocida"
+   ],
+   "peso": 1,
+   "solo_sin_mayusculas": true,
+   "solo_una_desconocida": true
+  },
+  {
+   "id": "R46",
+   "descripcion": "«de nombre», «de apellido», «apodada»",
+   "ejemplo": "de apellido Flores",
+   "antes": [
+    "@llamado"
+   ],
+   "peso": 3,
+   "no_un_adjetivo": true
+  },
+  {
+   "id": "R47",
+   "descripcion": "«se llama» justo antes",
+   "ejemplo": "se llama Paz",
+   "antes": [
+    "se",
+    "llama"
+   ],
+   "peso": 3
+  },
+  {
+   "id": "R48",
+   "descripcion": "«le dicen» justo antes",
+   "ejemplo": "le dicen Lucho",
+   "antes": [
+    "le",
+    "dicen"
+   ],
+   "peso": 3
+  },
+  {
+   "id": "R49",
+   "descripcion": "Pariente o cuidador «de»",
+   "ejemplo": "hija de Rosa · viuda de Campos",
+   "antes": [
+    "@pariente",
+    "de"
+   ],
+   "peso": 3,
+   "indirecta": true
+  },
+  {
+   "id": "R50",
+   "descripcion": "«por:», después de quien hizo algo",
+   "ejemplo": "Atendido por: Paz Mora",
+   "antes": [
+    "por",
+    ":"
+   ],
+   "peso": 3
+  },
+  {
+   "id": "R51",
+   "descripcion": "Casilla de un nombre, sin dos puntos",
+   "ejemplo": "Firma Paz Mora",
+   "antes": [
+    "@casilla_de_nombre"
+   ],
+   "peso": 3,
+   "no_un_adjetivo": true,
+   "indirecta": true
+  },
+  {
+   "id": "R52",
+   "descripcion": "Verbo que no lleva objeto, justo antes",
+   "ejemplo": "Viene Pilar a control",
+   "antes": [
+    "@verbo_que_no_lleva_objeto"
+   ],
+   "peso": 3,
+   "no_un_adjetivo": true,
+   "indirecta": true
+  },
+  {
+   "id": "R53",
+   "descripcion": "«la cuida», «lo ve»: lo que sigue es quien actúa",
+   "ejemplo": "la cuida Paz",
+   "antes": [
+    "@pronombre_objeto",
+    "@verbo_de_cuidado"
+   ],
+   "peso": 3,
+   "no_un_adjetivo": true,
+   "indirecta": true
+  },
+  {
+   "id": "R54",
+   "descripcion": "Control, hora o visita «con»",
+   "ejemplo": "control con Prado",
+   "antes": [
+    "@encuentro",
+    "con"
+   ],
+   "peso": 3,
+   "solo_un_nombre": true
+  },
+  {
+   "id": "R55",
+   "descripcion": "Orden, receta, casa o cargo «de»",
+   "ejemplo": "en casa de Rosa · a cargo de Luz",
+   "antes": [
+    "@documento",
+    "de"
+   ],
+   "peso": 3,
+   "solo_un_nombre": true
+  },
+  {
+   "id": "R56",
+   "descripcion": "«donde», «junto a»",
+   "ejemplo": "fue donde Paz",
+   "antes": [
+    "donde"
+   ],
+   "peso": 3,
+   "solo_un_nombre": true
+  },
+  {
+   "id": "R57",
+   "descripcion": "Verbo de compañía + «con la», «con el»",
+   "ejemplo": "vive con la Pilar",
+   "antes": [
+    "@verbo_compania",
+    "con",
+    "@determinante"
+   ],
+   "peso": 5,
+   "solo_un_nombre": true
+  },
+  {
+   "id": "R58",
+   "descripcion": "Sin mayúsculas: dos nombres unidos por «y», el segundo",
+   "ejemplo": "PAZ Y LUZ LA CUIDAN",
+   "antes": [
+    "#nombre",
+    "@y_o"
+   ],
+   "peso": 2,
+   "solo_sin_mayusculas": true,
+   "solo_un_nombre": true
+  },
+  {
+   "id": "R59",
+   "descripcion": "Sin mayúsculas: dos nombres unidos por «y», el primero",
+   "ejemplo": "PAZ Y LUZ LA CUIDAN",
+   "despues": [
+    "@y_o",
+    "#nombre"
+   ],
+   "peso": 2,
+   "solo_sin_mayusculas": true,
+   "solo_un_nombre": true
+  },
+  {
+   "id": "R60",
+   "descripcion": "Lugar: después de una institución + «de»",
+   "ejemplo": "el cesfam de Concepción",
+   "antes": [
+    "@institucion",
+    "de"
+   ],
+   "peso": -5,
+   "solo_lugares": true
+  },
+  {
+   "id": "R61",
+   "descripcion": "Una palabra que es nombre justo antes, escrita igual",
+   "ejemplo": "Luz Llanquinco en reposo",
+   "antes": [
+    "#nombre"
+   ],
+   "peso": 2,
+   "misma_caja": true,
+   "solo_una_desconocida": true
+  },
+  {
+   "id": "R62",
+   "descripcion": "Una palabra desconocida justo después, escrita igual",
+   "ejemplo": "Luz Llanquinco en reposo",
+   "despues": [
+    "#desconocida"
+   ],
+   "peso": 2,
+   "misma_caja": true,
+   "solo_un_nombre": true
+  }
+ ],
+ "gramatica": {
+  "_explica": "Capa 4 (gramatica.py)",
+  "paciente_mas_adjetivo": -8,
+  "lo_que_se_usa": -6,
+  "con_ambiguo": -2,
+  "es_un_verbo": -4,
+  "actua_sobre_el_paciente": 3
+ },
+ "protegidas": {
+  "_explica": "Capa 5: palabras que no se deben tapar. Fármacos y diagnósticos ceden ante un nombre conocido o una pista directa de persona.",
+  "criterios": -12,
+  "nunca_nombre": -12,
+  "farmacos": -8,
+  "diagnosticos": -8,
+  "paciente_minuscula": -3
+ },
+ "cadena": {
+  "_explica": "Capa 6: una palabra candidata pegada a un nombre ya decidido",
+  "peso": 2
+ },
+ "cadena_negativa": {
+  "_explica": "Capa 6: las palabras con mayúscula que siguen a un epónimo o institución heredan la protección",
+  "desde": [
+   "R14",
+   "R17",
+   "R18",
+   "R24"
+  ],
+  "peso": -5
+ },
+ "memoria": {
+  "_explica": "Capa 6: la misma palabra ya se selló con evidencia fuerte; no contradice una gramática clara",
+  "peso": 3,
+  "nombre_seguro_desde": 3,
+  "no_contradice_si_menor_o_igual": -3
+ },
+ "diccionario_nombres": {
+  "_explica": "Capa 7: «peso» para las palabras ambiguas que siguen en duda; «peso_inequivoco» para los nombres sin otro significado, salvo que los proteja una de las reglas de «no_contradice»",
+  "peso": 3,
+  "peso_inequivoco": 8,
+  "no_contradice": [
+   "R17",
+   "R18",
+   "R19",
+   "R20",
+   "R24",
+   "R25",
+   "R26",
+   "R27",
+   "R28",
+   "R35",
+   "R60",
+   "cadena-"
+  ]
+ },
+ "diccionario_farmacos": {
+  "_explica": "Capa 7: solo si la palabra sigue en duda",
+  "peso": -3
+ }
+}

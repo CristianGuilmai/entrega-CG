@@ -1,0 +1,40 @@
+{
+  "asistente_version": "0.2.0",
+  "conteos": {
+    "candidato": 10,
+    "no_candidato": 7,
+    "revisar": 8
+  },
+  "entradas": {
+    "stress/ronda1_notas.csv": "402975494dfce0f4ee972b9264591986d98542ae6ede5f10768460ad16e663f1"
+  },
+  "estudio": "EST-01",
+  "fecha_referencia": "2026-12-16",
+  "lector": "doble (reglas + modelo)",
+  "modelo": {
+    "cache": "cache_llm/gemma4_12b.jsonl",
+    "digest": [
+      "6114515d63c17436a7c0417d82820ac65ad643e2806c5a3c89cb62846436ed0b"
+    ],
+    "huella_lecturas": "1bce536fdfcd442c3786289ebb28b7ee6a33d33fc42a54b8068224abe14e8afd",
+    "lecturas": 25,
+    "modelo": "gemma4:12b",
+    "ollama": [
+      "0.40.25"
+    ],
+    "opciones": {
+      "num_ctx": 4096,
+      "num_predict": 900,
+      "seed": 42,
+      "temperature": 0
+    },
+    "segundos_mediana": 4.87,
+    "version_prompt": "8053bac27308"
+  },
+  "salidas": {
+    "avisos.csv": "7b6d3842ba7ca814633731fa8543e04eaa782d8d2b1a58eff5ba8f603494db63",
+    "avisos.md": "f946b77f541702979720bf4d6640d05adcddf868851d1d331250ad8ca0360d43",
+    "evidencia.jsonl": "faba201b9b6796ded930f86bca1bc5d61cd0fde9c7e9c1ce0661fc4c0f9f1cda",
+    "resultados.csv": "84816050bf61b7a5fc571e6fdd4dd642ff9e2278c1449b68d9d5408d9cf0031b"
+  }
+}

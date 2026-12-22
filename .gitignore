@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+# Bitácora local de acciones del médico (R7): se genera al usar el comando registrar.
+registro/

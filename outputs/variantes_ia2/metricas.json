@@ -1,0 +1,466 @@
+{
+  "asistente": {
+    "aciertos": 3,
+    "candidatos_perdidos": [],
+    "costo_ponderado": 4,
+    "errores": [
+      {
+        "nota_id": "VAR-001",
+        "predicho": "revisar",
+        "real": "no_candidato"
+      },
+      {
+        "nota_id": "VAR-002",
+        "predicho": "revisar",
+        "real": "no_candidato"
+      },
+      {
+        "nota_id": "VAR-003",
+        "predicho": "revisar",
+        "real": "no_candidato"
+      },
+      {
+        "nota_id": "VAR-005",
+        "predicho": "revisar",
+        "real": "candidato"
+      }
+    ],
+    "exactitud": 0.4286,
+    "f1_macro": 0.2857,
+    "matriz": {
+      "candidato": {
+        "candidato": 3,
+        "no_candidato": 0,
+        "revisar": 1
+      },
+      "no_candidato": {
+        "candidato": 0,
+        "no_candidato": 0,
+        "revisar": 3
+      },
+      "revisar": {
+        "candidato": 0,
+        "no_candidato": 0,
+        "revisar": 0
+      }
+    },
+    "n": 7,
+    "nombre": "Asistente · doble lectura"
+  },
+  "b0": {
+    "aciertos": 3,
+    "candidatos_perdidos": [
+      "VAR-004",
+      "VAR-005",
+      "VAR-006",
+      "VAR-007"
+    ],
+    "costo_ponderado": 40,
+    "errores": [
+      {
+        "nota_id": "VAR-004",
+        "predicho": "no_candidato",
+        "real": "candidato"
+      },
+      {
+        "nota_id": "VAR-005",
+        "predicho": "no_candidato",
+        "real": "candidato"
+      },
+      {
+        "nota_id": "VAR-006",
+        "predicho": "no_candidato",
+        "real": "candidato"
+      },
+      {
+        "nota_id": "VAR-007",
+        "predicho": "no_candidato",
+        "real": "candidato"
+      }
+    ],
+    "exactitud": 0.4286,
+    "f1_macro": 0.5333,
+    "matriz": {
+      "candidato": {
+        "candidato": 0,
+        "no_candidato": 4,
+        "revisar": 0
+      },
+      "no_candidato": {
+        "candidato": 0,
+        "no_candidato": 3,
+        "revisar": 0
+      },
+      "revisar": {
+        "candidato": 0,
+        "no_candidato": 0,
+        "revisar": 0
+      }
+    },
+    "n": 7,
+    "nombre": "B0 · regla simple de palabras clave"
+  },
+  "b1": {
+    "aciertos": 3,
+    "candidatos_perdidos": [
+      "VAR-004"
+    ],
+    "costo_ponderado": 17,
+    "errores": [
+      {
+        "nota_id": "VAR-002",
+        "predicho": "candidato",
+        "real": "no_candidato"
+      },
+      {
+        "nota_id": "VAR-003",
+        "predicho": "candidato",
+        "real": "no_candidato"
+      },
+      {
+        "nota_id": "VAR-004",
+        "predicho": "no_candidato",
+        "real": "candidato"
+      },
+      {
+        "nota_id": "VAR-005",
+        "predicho": "revisar",
+        "real": "candidato"
+      }
+    ],
+    "exactitud": 0.4286,
+    "f1_macro": 0.3,
+    "matriz": {
+      "candidato": {
+        "candidato": 2,
+        "no_candidato": 1,
+        "revisar": 1
+      },
+      "no_candidato": {
+        "candidato": 2,
+        "no_candidato": 1,
+        "revisar": 0
+      },
+      "revisar": {
+        "candidato": 0,
+        "no_candidato": 0,
+        "revisar": 0
+      }
+    },
+    "n": 7,
+    "nombre": "B1 · palabras clave + negación + umbrales"
+  },
+  "carga_medico": {
+    "con_aviso": 7,
+    "notas": 7,
+    "sin_aviso": 0
+  },
+  "distribucion_real": {
+    "candidato": 4,
+    "no_candidato": 3,
+    "revisar": 0
+  },
+  "doble_lectura": {
+    "lecturas_descartadas": [],
+    "no_coinciden": [
+      {
+        "criterio": "insulina",
+        "nota_id": "VAR-001",
+        "via": "modelo_no_descarta_solo"
+      },
+      {
+        "criterio": "insulina",
+        "nota_id": "VAR-002",
+        "via": "modelo_no_descarta_solo"
+      },
+      {
+        "criterio": "renal",
+        "nota_id": "VAR-003",
+        "via": "modelo_no_descarta_solo"
+      },
+      {
+        "criterio": "insulina",
+        "nota_id": "VAR-004",
+        "via": "completa_modelo"
+      },
+      {
+        "criterio": "otro_estudio",
+        "nota_id": "VAR-007",
+        "via": "completa_modelo"
+      }
+    ],
+    "vias": {
+      "coinciden": 44,
+      "completa_modelo": 2,
+      "discrepan": 0,
+      "modelo_no_descarta_solo": 3,
+      "solo_reglas": 0
+    }
+  },
+  "modelo": {
+    "aciertos": 6,
+    "candidatos_perdidos": [],
+    "costo_ponderado": 1,
+    "errores": [
+      {
+        "nota_id": "VAR-005",
+        "predicho": "revisar",
+        "real": "candidato"
+      }
+    ],
+    "exactitud": 0.8571,
+    "f1_macro": 0.619,
+    "matriz": {
+      "candidato": {
+        "candidato": 3,
+        "no_candidato": 0,
+        "revisar": 1
+      },
+      "no_candidato": {
+        "candidato": 0,
+        "no_candidato": 3,
+        "revisar": 0
+      },
+      "revisar": {
+        "candidato": 0,
+        "no_candidato": 0,
+        "revisar": 0
+      }
+    },
+    "n": 7,
+    "nombre": "Solo modelo local (lector B)"
+  },
+  "n_etiquetadas": 7,
+  "por_criterio": {
+    "diagnostico": {
+      "aciertos": 7,
+      "errores": [],
+      "n": 7
+    },
+    "edad": {
+      "aciertos": 6,
+      "errores": [
+        {
+          "nota_id": "VAR-005",
+          "predicho": "sin_info",
+          "real": "cumple"
+        }
+      ],
+      "n": 7
+    },
+    "embarazo": {
+      "aciertos": 7,
+      "errores": [],
+      "n": 7
+    },
+    "hba1c": {
+      "aciertos": 7,
+      "errores": [],
+      "n": 7
+    },
+    "insulina": {
+      "aciertos": 5,
+      "errores": [
+        {
+          "nota_id": "VAR-001",
+          "predicho": "sin_info",
+          "real": "cumple"
+        },
+        {
+          "nota_id": "VAR-002",
+          "predicho": "sin_info",
+          "real": "cumple"
+        }
+      ],
+      "n": 7
+    },
+    "otro_estudio": {
+      "aciertos": 7,
+      "errores": [],
+      "n": 7
+    },
+    "renal": {
+      "aciertos": 6,
+      "errores": [
+        {
+          "nota_id": "VAR-003",
+          "predicho": "sin_info",
+          "real": "cumple"
+        }
+      ],
+      "n": 7
+    }
+  },
+  "por_criterio_modelo": {
+    "diagnostico": {
+      "aciertos": 7,
+      "errores": [],
+      "n": 7
+    },
+    "edad": {
+      "aciertos": 6,
+      "errores": [
+        {
+          "nota_id": "VAR-005",
+          "predicho": "sin_info",
+          "real": "cumple"
+        }
+      ],
+      "n": 7
+    },
+    "embarazo": {
+      "aciertos": 7,
+      "errores": [],
+      "n": 7
+    },
+    "hba1c": {
+      "aciertos": 7,
+      "errores": [],
+      "n": 7
+    },
+    "insulina": {
+      "aciertos": 7,
+      "errores": [],
+      "n": 7
+    },
+    "otro_estudio": {
+      "aciertos": 7,
+      "errores": [],
+      "n": 7
+    },
+    "renal": {
+      "aciertos": 7,
+      "errores": [],
+      "n": 7
+    }
+  },
+  "por_criterio_reglas": {
+    "diagnostico": {
+      "aciertos": 7,
+      "errores": [],
+      "n": 7
+    },
+    "edad": {
+      "aciertos": 6,
+      "errores": [
+        {
+          "nota_id": "VAR-005",
+          "predicho": "sin_info",
+          "real": "cumple"
+        }
+      ],
+      "n": 7
+    },
+    "embarazo": {
+      "aciertos": 7,
+      "errores": [],
+      "n": 7
+    },
+    "hba1c": {
+      "aciertos": 7,
+      "errores": [],
+      "n": 7
+    },
+    "insulina": {
+      "aciertos": 4,
+      "errores": [
+        {
+          "nota_id": "VAR-001",
+          "predicho": "sin_info",
+          "real": "cumple"
+        },
+        {
+          "nota_id": "VAR-002",
+          "predicho": "sin_info",
+          "real": "cumple"
+        },
+        {
+          "nota_id": "VAR-004",
+          "predicho": "sin_info",
+          "real": "no_cumple"
+        }
+      ],
+      "n": 7
+    },
+    "otro_estudio": {
+      "aciertos": 6,
+      "errores": [
+        {
+          "nota_id": "VAR-007",
+          "predicho": "sin_info",
+          "real": "no_cumple"
+        }
+      ],
+      "n": 7
+    },
+    "renal": {
+      "aciertos": 6,
+      "errores": [
+        {
+          "nota_id": "VAR-003",
+          "predicho": "sin_info",
+          "real": "cumple"
+        }
+      ],
+      "n": 7
+    }
+  },
+  "reglas": {
+    "aciertos": 1,
+    "candidatos_perdidos": [],
+    "costo_ponderado": 6,
+    "errores": [
+      {
+        "nota_id": "VAR-001",
+        "predicho": "revisar",
+        "real": "no_candidato"
+      },
+      {
+        "nota_id": "VAR-002",
+        "predicho": "revisar",
+        "real": "no_candidato"
+      },
+      {
+        "nota_id": "VAR-003",
+        "predicho": "revisar",
+        "real": "no_candidato"
+      },
+      {
+        "nota_id": "VAR-004",
+        "predicho": "revisar",
+        "real": "candidato"
+      },
+      {
+        "nota_id": "VAR-005",
+        "predicho": "revisar",
+        "real": "candidato"
+      },
+      {
+        "nota_id": "VAR-007",
+        "predicho": "revisar",
+        "real": "candidato"
+      }
+    ],
+    "exactitud": 0.1429,
+    "f1_macro": 0.1333,
+    "matriz": {
+      "candidato": {
+        "candidato": 1,
+        "no_candidato": 0,
+        "revisar": 3
+      },
+      "no_candidato": {
+        "candidato": 0,
+        "no_candidato": 0,
+        "revisar": 3
+      },
+      "revisar": {
+        "candidato": 0,
+        "no_candidato": 0,
+        "revisar": 0
+      }
+    },
+    "n": 7,
+    "nombre": "Solo reglas (lector A)"
+  }
+}

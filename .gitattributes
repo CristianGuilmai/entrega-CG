@@ -1,0 +1,22 @@
+# Todo lo que se compara por sha256 usa LF en cualquier sistema operativo.
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.js text eol=lf
+# Listas de palabras del motor de nombres.
+*.txt text eol=lf
+# Salidas generadas.
+outputs/** text eol=lf
+# Notas de prueba.
+stress/** text eol=lf
+# Caché del modelo local (lo enviado y lo recibido).
+cache_llm/** text eol=lf
+
+*.zip binary
+*.jpg binary
+
+# Datos oficiales: se guardan byte a byte (CRLF y BOM incluidos) para que su sha256 coincida con el paquete.
+# Va al final porque en este archivo manda la última regla que calza.
+data/** -text

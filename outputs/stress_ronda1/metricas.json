@@ -1,0 +1,500 @@
+{
+  "asistente": {
+    "aciertos": 25,
+    "candidatos_perdidos": [],
+    "costo_ponderado": 0,
+    "errores": [],
+    "exactitud": 1.0,
+    "f1_macro": 1.0,
+    "matriz": {
+      "candidato": {
+        "candidato": 10,
+        "no_candidato": 0,
+        "revisar": 0
+      },
+      "no_candidato": {
+        "candidato": 0,
+        "no_candidato": 7,
+        "revisar": 0
+      },
+      "revisar": {
+        "candidato": 0,
+        "no_candidato": 0,
+        "revisar": 8
+      }
+    },
+    "n": 25,
+    "nombre": "Asistente · doble lectura"
+  },
+  "b0": {
+    "aciertos": 8,
+    "candidatos_perdidos": [
+      "STR-006",
+      "STR-008",
+      "STR-012",
+      "STR-014",
+      "STR-015",
+      "STR-016",
+      "STR-020",
+      "STR-022",
+      "STR-024"
+    ],
+    "costo_ponderado": 130,
+    "errores": [
+      {
+        "nota_id": "STR-005",
+        "predicho": "no_candidato",
+        "real": "revisar"
+      },
+      {
+        "nota_id": "STR-006",
+        "predicho": "no_candidato",
+        "real": "candidato"
+      },
+      {
+        "nota_id": "STR-007",
+        "predicho": "no_candidato",
+        "real": "revisar"
+      },
+      {
+        "nota_id": "STR-008",
+        "predicho": "no_candidato",
+        "real": "candidato"
+      },
+      {
+        "nota_id": "STR-010",
+        "predicho": "no_candidato",
+        "real": "revisar"
+      },
+      {
+        "nota_id": "STR-011",
+        "predicho": "no_candidato",
+        "real": "revisar"
+      },
+      {
+        "nota_id": "STR-012",
+        "predicho": "no_candidato",
+        "real": "candidato"
+      },
+      {
+        "nota_id": "STR-014",
+        "predicho": "no_candidato",
+        "real": "candidato"
+      },
+      {
+        "nota_id": "STR-015",
+        "predicho": "no_candidato",
+        "real": "candidato"
+      },
+      {
+        "nota_id": "STR-016",
+        "predicho": "no_candidato",
+        "real": "candidato"
+      },
+      {
+        "nota_id": "STR-017",
+        "predicho": "no_candidato",
+        "real": "revisar"
+      },
+      {
+        "nota_id": "STR-018",
+        "predicho": "no_candidato",
+        "real": "revisar"
+      },
+      {
+        "nota_id": "STR-020",
+        "predicho": "no_candidato",
+        "real": "candidato"
+      },
+      {
+        "nota_id": "STR-021",
+        "predicho": "no_candidato",
+        "real": "revisar"
+      },
+      {
+        "nota_id": "STR-022",
+        "predicho": "no_candidato",
+        "real": "candidato"
+      },
+      {
+        "nota_id": "STR-024",
+        "predicho": "no_candidato",
+        "real": "candidato"
+      },
+      {
+        "nota_id": "STR-025",
+        "predicho": "no_candidato",
+        "real": "revisar"
+      }
+    ],
+    "exactitud": 0.32,
+    "f1_macro": 0.2111,
+    "matriz": {
+      "candidato": {
+        "candidato": 1,
+        "no_candidato": 9,
+        "revisar": 0
+      },
+      "no_candidato": {
+        "candidato": 0,
+        "no_candidato": 7,
+        "revisar": 0
+      },
+      "revisar": {
+        "candidato": 0,
+        "no_candidato": 8,
+        "revisar": 0
+      }
+    },
+    "n": 25,
+    "nombre": "B0 · regla simple de palabras clave"
+  },
+  "b1": {
+    "aciertos": 14,
+    "candidatos_perdidos": [],
+    "costo_ponderado": 35,
+    "errores": [
+      {
+        "nota_id": "STR-002",
+        "predicho": "candidato",
+        "real": "no_candidato"
+      },
+      {
+        "nota_id": "STR-003",
+        "predicho": "candidato",
+        "real": "no_candidato"
+      },
+      {
+        "nota_id": "STR-004",
+        "predicho": "candidato",
+        "real": "no_candidato"
+      },
+      {
+        "nota_id": "STR-005",
+        "predicho": "candidato",
+        "real": "revisar"
+      },
+      {
+        "nota_id": "STR-007",
+        "predicho": "no_candidato",
+        "real": "revisar"
+      },
+      {
+        "nota_id": "STR-010",
+        "predicho": "candidato",
+        "real": "revisar"
+      },
+      {
+        "nota_id": "STR-011",
+        "predicho": "candidato",
+        "real": "revisar"
+      },
+      {
+        "nota_id": "STR-017",
+        "predicho": "candidato",
+        "real": "revisar"
+      },
+      {
+        "nota_id": "STR-018",
+        "predicho": "candidato",
+        "real": "revisar"
+      },
+      {
+        "nota_id": "STR-021",
+        "predicho": "no_candidato",
+        "real": "revisar"
+      },
+      {
+        "nota_id": "STR-022",
+        "predicho": "revisar",
+        "real": "candidato"
+      }
+    ],
+    "exactitud": 0.56,
+    "f1_macro": 0.494,
+    "matriz": {
+      "candidato": {
+        "candidato": 9,
+        "no_candidato": 0,
+        "revisar": 1
+      },
+      "no_candidato": {
+        "candidato": 3,
+        "no_candidato": 4,
+        "revisar": 0
+      },
+      "revisar": {
+        "candidato": 5,
+        "no_candidato": 2,
+        "revisar": 1
+      }
+    },
+    "n": 25,
+    "nombre": "B1 · palabras clave + negación + umbrales"
+  },
+  "carga_medico": {
+    "con_aviso": 18,
+    "notas": 25,
+    "sin_aviso": 7
+  },
+  "distribucion_real": {
+    "candidato": 10,
+    "no_candidato": 7,
+    "revisar": 8
+  },
+  "doble_lectura": {
+    "lecturas_descartadas": [
+      {
+        "motivo": "edad: la cita es demasiado corta",
+        "nota_id": "STR-017"
+      },
+      {
+        "motivo": "edad: la cita es demasiado corta",
+        "nota_id": "STR-018"
+      },
+      {
+        "motivo": "edad: la cita es demasiado corta",
+        "nota_id": "STR-022"
+      }
+    ],
+    "no_coinciden": [
+      {
+        "criterio": "edad",
+        "nota_id": "STR-017",
+        "via": "solo_reglas"
+      },
+      {
+        "criterio": "edad",
+        "nota_id": "STR-018",
+        "via": "solo_reglas"
+      },
+      {
+        "criterio": "insulina",
+        "nota_id": "STR-021",
+        "via": "modelo_no_descarta_solo"
+      },
+      {
+        "criterio": "edad",
+        "nota_id": "STR-022",
+        "via": "solo_reglas"
+      },
+      {
+        "criterio": "embarazo",
+        "nota_id": "STR-022",
+        "via": "solo_reglas"
+      }
+    ],
+    "vias": {
+      "coinciden": 170,
+      "completa_modelo": 0,
+      "discrepan": 0,
+      "modelo_no_descarta_solo": 1,
+      "solo_reglas": 4
+    }
+  },
+  "modelo": {
+    "aciertos": 23,
+    "candidatos_perdidos": [],
+    "costo_ponderado": 6,
+    "errores": [
+      {
+        "nota_id": "STR-021",
+        "predicho": "no_candidato",
+        "real": "revisar"
+      },
+      {
+        "nota_id": "STR-022",
+        "predicho": "revisar",
+        "real": "candidato"
+      }
+    ],
+    "exactitud": 0.92,
+    "f1_macro": 0.9186,
+    "matriz": {
+      "candidato": {
+        "candidato": 9,
+        "no_candidato": 0,
+        "revisar": 1
+      },
+      "no_candidato": {
+        "candidato": 0,
+        "no_candidato": 7,
+        "revisar": 0
+      },
+      "revisar": {
+        "candidato": 0,
+        "no_candidato": 1,
+        "revisar": 7
+      }
+    },
+    "n": 25,
+    "nombre": "Solo modelo local (lector B)"
+  },
+  "n_etiquetadas": 25,
+  "por_criterio": {
+    "diagnostico": {
+      "aciertos": 25,
+      "errores": [],
+      "n": 25
+    },
+    "edad": {
+      "aciertos": 25,
+      "errores": [],
+      "n": 25
+    },
+    "embarazo": {
+      "aciertos": 25,
+      "errores": [],
+      "n": 25
+    },
+    "hba1c": {
+      "aciertos": 25,
+      "errores": [],
+      "n": 25
+    },
+    "insulina": {
+      "aciertos": 25,
+      "errores": [],
+      "n": 25
+    },
+    "otro_estudio": {
+      "aciertos": 25,
+      "errores": [],
+      "n": 25
+    },
+    "renal": {
+      "aciertos": 25,
+      "errores": [],
+      "n": 25
+    }
+  },
+  "por_criterio_modelo": {
+    "diagnostico": {
+      "aciertos": 25,
+      "errores": [],
+      "n": 25
+    },
+    "edad": {
+      "aciertos": 22,
+      "errores": [
+        {
+          "nota_id": "STR-017",
+          "predicho": "sin_info",
+          "real": "cumple"
+        },
+        {
+          "nota_id": "STR-018",
+          "predicho": "sin_info",
+          "real": "cumple"
+        },
+        {
+          "nota_id": "STR-022",
+          "predicho": "sin_info",
+          "real": "cumple"
+        }
+      ],
+      "n": 25
+    },
+    "embarazo": {
+      "aciertos": 24,
+      "errores": [
+        {
+          "nota_id": "STR-022",
+          "predicho": "sin_info",
+          "real": "no_aplica"
+        }
+      ],
+      "n": 25
+    },
+    "hba1c": {
+      "aciertos": 25,
+      "errores": [],
+      "n": 25
+    },
+    "insulina": {
+      "aciertos": 24,
+      "errores": [
+        {
+          "nota_id": "STR-021",
+          "predicho": "cumple",
+          "real": "sin_info"
+        }
+      ],
+      "n": 25
+    },
+    "otro_estudio": {
+      "aciertos": 25,
+      "errores": [],
+      "n": 25
+    },
+    "renal": {
+      "aciertos": 25,
+      "errores": [],
+      "n": 25
+    }
+  },
+  "por_criterio_reglas": {
+    "diagnostico": {
+      "aciertos": 25,
+      "errores": [],
+      "n": 25
+    },
+    "edad": {
+      "aciertos": 25,
+      "errores": [],
+      "n": 25
+    },
+    "embarazo": {
+      "aciertos": 25,
+      "errores": [],
+      "n": 25
+    },
+    "hba1c": {
+      "aciertos": 25,
+      "errores": [],
+      "n": 25
+    },
+    "insulina": {
+      "aciertos": 25,
+      "errores": [],
+      "n": 25
+    },
+    "otro_estudio": {
+      "aciertos": 25,
+      "errores": [],
+      "n": 25
+    },
+    "renal": {
+      "aciertos": 25,
+      "errores": [],
+      "n": 25
+    }
+  },
+  "reglas": {
+    "aciertos": 25,
+    "candidatos_perdidos": [],
+    "costo_ponderado": 0,
+    "errores": [],
+    "exactitud": 1.0,
+    "f1_macro": 1.0,
+    "matriz": {
+      "candidato": {
+        "candidato": 10,
+        "no_candidato": 0,
+        "revisar": 0
+      },
+      "no_candidato": {
+        "candidato": 0,
+        "no_candidato": 7,
+        "revisar": 0
+      },
+      "revisar": {
+        "candidato": 0,
+        "no_candidato": 0,
+        "revisar": 8
+      }
+    },
+    "n": 25,
+    "nombre": "Solo reglas (lector A)"
+  }
+}

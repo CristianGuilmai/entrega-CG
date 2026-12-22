@@ -1,0 +1,322 @@
+# Nombres y apellidos que no tienen otro significado en español (los que sí lo tienen, como Rosa o Dolores, están en
+# clases.json, «nivel3_ambiguas»). Escritos de conocimiento general, sin tildes: no salen de ninguna lista de personas
+# ni de notas de pacientes. Se puede agregar en cualquier línea; «#» abre un comentario. Ver FUENTES.md.
+
+# Mujeres (541)
+abigail adela adelaida adelina adriana agustina aida aide aileen ailin alejandra alejandrina alexandra alicia alina
+alison amaia amalia amanda amaya amelia ana anabel anais anastasia andrea angela angelina anita annette antonela
+antonella antonia antonieta araceli ariadna ariana ariela arlette astrid aurelia auristela ayleen aylin barbara
+beatriz begoña benedicta berenice bernarda bernardita berta betsabe betty bianca blasa brenda brigida briseida camila
+candelaria carina carla carlota carmen carol carola carolina catalina catherine cecilia celia celina celinda celsa
+cinthia cintia clarisa clarita claudia clementina clorinda clotilde constanse constanza corina cristina dafne daisy
+damaris danae daniela danitza dayana debora deisy delfina delia denise denisse dina dominga dominique domitila dora
+doris dorotea edelmira edita edith edna eduviges eduvina elba elcira elda eldina elena eleonora elia eliana eliette
+elisa elisabet elisabeth eliza elizabeth eloisa elsa elvira ema emely emilce emilia emilie emma enriqueta erica erika
+erminda erna ernestina esmerita estefania estela ester esther etelvina eudocia eufemia eugenia eulalia eusebia eva
+evangelina eveline evelyn exequiela fabiana fabiola fatima felicia felicinda felisa fermina fernanda fidelina filomena
+fiorella flavia florencia florentina florinda francisca froilana gabriela genoveva georgina geraldine gertrudis gilda
+gina gisela giselle gladys glenda graciela greta gricelda griselda guacolda guadalupe guillermina gumercinda haydee
+heidi helena hermelinda herminda herminia hermosina hilda hortensia idalia ignacia ilse imelda ines ingrid irene irma
+isabel isabella isidora isidorita ismenia isolina ivania ivette ivonne jacinta jackeline jacqueline janet janette
+jaqueline javiera jeannette jennifer jenny jesenia jessica jimena joana jocelyn johana johanna josefa josefina joselyn
+josette joyce juana juanita judith julia juliana julieta justina karen karin karina karla karol kassandra katerina
+katherina katherine kathia katia katiuska katty keila kelly kimberly krisna ladislava lastenia laura laurentina
+laurita leocadia leonila leonor leontina leopoldina leticia lidia lilia lilian liliana lina lisette lissette lorena
+lorenza loreto lourdes lucia luciana lucila lucrecia lucy ludovina luisa lutgarda luzgarda luzmenia luzmira lydia
+mabel macarena madeleine magali magaly magdalena maite manuela marcela marcelina marcia margarida margot maria mariana
+marianela marianne maribel maricel maricela maricruz mariela marietta marilu mariluz marilyn marion marisa marisela
+marisol maritza marjorie marlen marlene marta martha martina martita matilde maura maximiliana maximina maylin mayra
+melania melba melina melisa melissa mercedita micaela michelle milena millaray minerva mireya miriam mirna monica
+monserrat montserrat myriam nadia nancy natacha natalia natividad nayareth nelida nelly nemesia nerida nicol nicolasa
+nicole nidia nilda nina nivia noelia noemi nolfa nolvia nora norberta nubia nury odette ofelia olaya olfa olga olimpia
+olinda olivia ondina orfelina orfilia oriana orieta orietta otilia palmira pamela paola pascuala patricia paula
+paulette paulina petronila pierina praxedes priscila priscilla rafaela raquel rebeca regina renata renate rina rita
+roberta rogelia romelia romina rosabel rosalba rosalia rosalina rosalinda rosamel rosana rosanna rosaura rosemarie
+rosenda rosina roxana ruperta ruth sabina sabrina salome samanta samantha sandra sara sarah sarita scarlet scarlett
+segundina selena selma sergia sibila sidonia silvana silvia simona sofia solange sonia sonnia soraya stefania stefany
+stephanie susana sylvia tabata tabita taina tamara tania tatiana telma teodora teolinda teresa teresita thais tiare
+tomasa trinidad uberlina uberlinda ursula uvaldina valentina valeria valeska valquiria vanesa vanessa vania veronica
+victorina vilma violette virginia vitalia vivian viviana viviane wanda wendy wilma ximena yael yamile yanara yanet
+yaneth yanina yanira yarela yasmin yasna yazmin yazna yenny yesenia yesica yessenia yohana yolanda yoselin yvonne
+zahra zaida zenaida zoila zoraida zoraya zulay zulema zulma zunilda
+
+# Hombres (464)
+aaron abdon abel abelardo abraham adan adolfo adrian agustin alan alberto alcides aldo alejandro alejo alex alexander
+alexis alfonso alfredo alonso alvaro ambrosio americo anastasio andres angelo anibal anselmo antonio apolinario
+arcadio ariel aristides armando arnaldo arnoldo arsenio arturo atilio augusto aurelio avelino axel baltasar baltazar
+bartolome basilio bastian belisario benedicto benito benjamin bernabe bernardino bernardo beto boris brandon braulio
+brayan bruno bryan byron calixto camilo carlos carmelo casimiro cayetano ceferino celestino celso christian
+christopher cipriano ciro claudino claudio cleto conrado constantino cornelio cosme cristhian cristian cristobal
+cristofer cristopher dagoberto damaso damian daniel danilo dante dario david delmiro demetrio denis dennis desiderio
+diego dionisio donato edgar edgard edgardo edison edmundo eduar eduardo edwin efrain egidio eladio elber eleazar
+eleodoro eleuterio elias eliecer eliezer eliseo elmer eloy emanuel emerson emeterio emiliano emilio enrique enzo
+epifanio erasmo eric erick ermes ernesto erwin estanislao esteban eudocio eugenio eulogio eusebio eustaquio evaristo
+exequiel ezequiel fabian fabio fabriciano fabricio fabrizio facundo faustino fausto federico feliberto feliciano
+felipe felix fermin fernando fidel fidelino filiberto flavio florencio florentino florian florin fortunato francisco
+franklin freddy fredy fridolin froilan gabriel galvarino gaspar gaston gaudencio genaro gerardo geronimo gerson
+getulio gilberto gildardo gino giovanni giuliano gonzalo graciliano gregorio guido guillermino guillermo gumercindo
+gustavo hans harold haroldo hector heraclio heriberto hermenegildo hermes hermogenes hernaldo hernan hernando higinio
+hilario hipolito homero honorio horacio huberto hugo humberto ian ignacio ildefonso isaac isaias isaul isidoro isidro
+ismael israel italo ivan ivo iñaki iñigo jacinto jacob jaime jairo james jason javier jeremias jeronimo jerson
+jhonatan joaquin joel john johnny jonas jonatan jonathan jordan jorge jose josue jovino juan juanito julian justino
+juvenal kevin ladislao laureano lautaro lazaro leandro lenin leonardo leoncio leonel leonidas leopoldo liborio lionel
+lisandro lizardo lorenzo lucas luchito lucho luciano lucio luis lupercio macario maicol mamerto manuel marcelino
+marcelo marciano marcos mariano mario martin martiniano mateo matias mauricio mauro maximiliano maximino maykol
+medardo melchor meliton miguel milton misael moises nacho nahun napoleon nataniel nazario nelson nemesio nepomuceno
+nestor nibaldo nicanor nicasio nico nicolas nicomedes noel nolasco nolberto norberto obdulio octavio olegario omar
+onofre orestes orlandino orlando oscar osman osvaldo oswaldo otto ovidio pablo paco pancho pancracio pantaleon
+parmenio pascual patricio paulino paulo pedrito pedro pelayo pepe plutarco policarpo ponciano porfirio prudencio
+quintin rafael raimundo ramiro ramon raul reginaldo reinaldo remigio renato rene reynaldo ricardo richard rigoberto
+roberto robinson rodolfo rodrigo rogelio rolando roman romualdo romulo ronald ronny rosendo ruben rudy rufino ruperto
+sabino salomon samuel sandro saturnino saul sebastian secundino serafin sergio severino silvano silverio silvio simon
+sinforoso sixto socrates tadeo telmo teobaldo teodoro teodosio teofilo tiburcio timoteo tito tobias tomasito toribio
+toño tristan tulio ubaldo uldarico ulises valentin valeriano valerio vasco venancio vicente victor victoriano vinicio
+virgilio vitalino viterbo vladimir waldemar waldo walter washington wenceslao wilfredo wilhelm wilibaldo william
+wladimir yamil yerko zacarias zenon zoilo
+
+# Otros nombres de pila (331)
+agustino ahmed aisha aitana albertina alda aleida allison alondra alvin amaranta amparito anahi anahis analia anderson
+andrew aracely arantza aranza arlet ashley ashly aurelina barry bayron belarmino belinda benilde betsy braian britany
+brittany brunilda calvin celedonio chantal cindy cira citlali cleotilde clodomiro consuelito dagmar dalila danica
+dayanna deborah derek dieter dilan dimitri donald douglas dylan edward eladia elisea eloina elton elvis emerita emily
+emir enith estefani estefano estefany etelinda ethan fabrizzio felicita felicito fidela francesca francesco franchesca
+gael garry gemma geoffrey george gerardina giovanna gissella gonzala graciano grecia gregory gunther harry hassan
+heinz helga heriberta hilary hillary hilmar honorina horst ibeth idilia igor iker ilda ileana ingeborg irvin isaura
+ivana jackson jacquelin jahaira jazmina jeffrey jeison jeremy jerry jhoana jhonson jhoselyn joaquina jocelyne johnson
+josefo josep judy jurgen justin kamila karim karime katherin katherinne kathleen kathy kendall kendra kenneth ketty
+kiara klaus kurt kylie larry layla leila leslie lesly leyla liam lidya lisbet lisseth lizet lizeth ludmila lupe
+luzvenia maida maikel maikol malena manolo marceliano maricarmen marlon marvin matheo mathew matthew megan melanie
+melany melvin meryl michael mijail mirella mirta mirtha mitchell mohamed mohammed moira molly muhammad nadir nahuel
+nataly nathalia nathaly nayely neftali nehemias nela nelda nerea neri nery nicolle nikita nikol nikolai nilsa noris
+norka odalis odilia oksana olaf oleg olena omaira onesimo oralia paulita peggy percy peter petrona philip philippe
+polet polly rachid rafaella raimunda rainer ramona rayen raymond raymundo remigia renzo rodney rodolfa roger rolf
+rosie rosmarie rosy rufina saira sally salustio samara samir samira sandie sandy santino scarleth severiano shantal
+sharon sheila shelley shirley sidney sigrid sofie soraida stacey stacy stanley stephen steven sthefany stiven susy
+sven svetlana tamar tarcila tati tatyana taylor telesforo terry thiago thomas tiago tiffany tomasina trudy tyler ulda
+vanina velia vicenta victorino vidal vinka violetta vladimiro walther wendolyn werner wesley weslie wilber wilbert
+wilberto wilda wilfrido wilman wilmar wilmer wladislao wolfgang xiomara yadira yamila yaqueline yara yaritza yeison
+yenifer yessica yeyson yocelyn yosef yovanna yuliana yulieth yuri yussef yusuf zenobia zoe
+
+# Apodos y diminutivos (101)
+andresito betito carlitos carmencita cathy caty chabela chabelita charo chayito chela chepa chepo conchita coni dani
+danielito davicito dieguito elenita elsita emilita ernestito feña fran gabi gaby glorita goyo gracielita guicho
+inesita irmita isabelita javi jorgito josecito josefinita julita katy kike kiko lencho licha lili lily loli lucecita
+luisita luisito lulu manolito manuelito marcelita marianita mariita marquitos maruja marujita miguelito mincho
+monchita monchito moncho nachito nicolasito normita olguita pablito pancha panchita panchito paquita paquito pepa
+pepito pili pilita quela quique rafa raulito ritita robertito rosarito santi silvita sonita susanita tavo tencha tere
+titina toña toñito violetita xime yayo yola yoli yolita
+
+# Frecuentes en Venezuela, Colombia y el Caribe (224)
+adelmo adriangela albany alcira alirio angely angie anyela aracelly arelis argenis asdrubal beiker betania blanquita
+carelis carmelina cleiver coromoto damelis daniuska dariela darwin dayan daymar deiby deivid deivis deivy deyanira
+dilia dioselina dorelis duvan edickson edilma edinson eglee eglis eider eilyn elkin enyerbeth erlinda esneider
+euclides eudis faber fanny ferney flormaria frank franklyn franyer fredery gisell glendys graciliana greici greisy
+heidy heiner hendrick henry ingris ismaira isnardo jaider jair jarol jeferson jefferson jeisson jenaro jenifer jhair
+jhanet jhoan jhon jhonny jhoselin johan johander jonny jorgelis joselin juancarlos karelis karelys keiber keiler
+keiner kelvin kerly keyla kleiber leiber leidimar leidy leonela leovigildo leydi libardo ligia lisbeth liseth lizbeth
+luisana luzdary luzmarina luzmary luzmila maiker maira marbelis marialejandra mariangel marielys marisabel maryluz
+maryuri mayerlin mayerly maylen mildred mileidy miryam naileth nairobi nayeli nayibe neida nelcy nelsy neomar nerio
+neyla nilson nini nohemi nohora norbey norelys norkis oneida orfa oriannys orlanys osleidy osmary osmel oswald reinier
+ronal ronaldo rosalbina rosangel roselyn rosmary rosmery rubiela ruddy sirley sorangel stella sugey sulay suleima
+thalia ubaldina vianney wilkerson wilson wuilmer yackeline yajaira yamid yamileth yanetzy yasmira yeferson yefferson
+yeimy yeinson yeismar yelitza yender yenni yeny yeritza yerlis yesid yetsibel yhon yilbert yisela yohan yohander
+yohanna yolimar yonathan yordan yorgelis yorman yoselyn yosmar yuleidy yuleima yuleisy yulexi yulimar yulissa yumaira
+yuraima yurimar yurley yusbely yusleidy yusmary yusmelis yusneidy zuleica zuleima zuly
+
+# Haitianos (144)
+alcide antoine auguste augustin baptiste beauvoir bellevue cadet celestin cesaire charles cherilus chery cius clervil
+darline delva desir desrosiers dieudonne dieujuste dieula dieuseul dorcely dorismond dorvil dumas duverger emmanuel
+ernst etienne eugene evens exantus fabienne fleurimond florvil fontilus francois frantz fritz fritznel geffrard gelin
+georges gesner ginette guerda guerline guerrier hilaire honore hyppolite isidor islande jacques janvier jean jeanty
+jeudy joassaint johane jolicoeur joseph jules julien kerline lafleur laguerre lamour laurent laventure lindor lormil
+louis louissaint lubin magalie marcelin marie mathieu merilus mesidor metellus michel midouin mirlande moise myrlande
+nadege nadine occean orelus pascal petion phanor pierre pierrette placide polynice prophete reginald remy renaud ricot
+robert rodeline romain ronel rony roselaure roseline rosemene rosemond rosier saintil sainvil sanon senatus simeon
+suzette sylvain telfort thelusma theodore toussaint ulysse valcin vertus vilme vincent wesly widlene widline widmaer
+wildine wilner wislande wisly woodley yolette yvens yves yvrose
+
+# Andinos (Perú y Bolivia) (140)
+amaru apaza atahualpa ayca ayma bernaola blas cahuana callisaya canaviri carranza catacora ccahuana ccama ccori
+chacaltana challapa challco chambe chambi chambilla champi chipana chiri choquecallata choquehuanca choquehuayta
+choquetarqui chuquichambi chuquimia chura churata coaquira coila colque condori cusi cutipa fernandez gamarra guarachi
+gutierrez huacho huaita huallpa huaman huamani huanacuni huanca huarachi huaranga huarcaya huayhua huaylla huayna
+huaynoca huayta humire illanes illari inquiltupa inti jallasi janampa killa layme limachi luque mamani mendoza mollo
+nayra ninaja pacaje pachacute pachao pacheco palomino patzi paucar payi pezo phuro pinaya pumacahua purizaca quenta
+quino quinteros quispe quispecahuana quispehuanca rimachi sajama sami sarzuri sayri sifuentes sirpa siñani sonco sulca
+supanta suxo taipe tancara tapia tarqui taype ticlla ticona tineo tola tolaba tupa tupayachi ubillus urpi uturunco
+velarde vilca vilcapoma villca viza wayra yampara yanarico yapura yataco yatiri yucra yujra yupanqui zarate zegarra
+zenteno zevallos ñahui ñaupa ñaupari
+
+# Mapuche (338)
+ailen aillapan aillañir alcaman alihuen aliwen amankay ancaleo ancamil ancan ancao ancapan ancapi ankatu antilef
+antileo antiman antinao antipan antivil antiñir antu ayelen aylen calfil calfin calfucura calfulef calfuman calfunao
+calfuqueo caniulef caniullan caniupan carileo cariman carinao caripan cariqueo catril catrilaf catrileo catrillanca
+catriman catrimil caupolican cayul cayuleo cayumil cayun cayupi cayuqueo cañiupan cheuque cheuquepan cheuquian
+colihuinca colil coliman colipan colipi coliñir collinao collio collipal colocolo coñoepan coñuecar coñuepan cuminao
+curamil curaqueo curihuinca curilef curin curiqueo curivil curiñanco epul epulef epuñan huaiqui huaiquil huaiquilaf
+huaiquiman huaiquimil huaiquin huaiquinao huaiquiñir huala huaquinao hueche huechucura huechuman huenche huenchu
+huenchual huenchucoy huenchulaf huenchuleo huenchullan huenchumil huenchumilla huenchunao huenchupan huenchuñir
+huentecura huenteleo huentemil huenteo huenu huenul huenulef huenuman huenupi huenuqueo huequelef huequeman huerapil
+huichacura huichaqueo huilcaleo huilcaman huilcan huilipan huinao huinca huincaleo huircaman huirilef huiriman
+huitraqueo huitrañan imilqueo inaipil kallfu kuyen lefian leficura lefimil lefio lefipan lefiñir leftraru lemun
+lepicheo lepilaf levicoy levicura levil leviman levinao levio leviqueo lican licarayen liencura lienlaf lienqueo
+lientur liguempi lihuen likan lincoleo linconao lincopan lincoqueo llanca llancafil llancaleo llancaman llancan
+llancao llancapan llancaqueo llancavil llanquileo llanquiman llanquin llanquitruf llaupe llaupi lleufo lleuful
+loncomilla loncon loncopan maliqueo manque manquecoy manquel manquelef manqueo manquepi manquepillan marihuen marilaf
+marileo marillan mariman marinao maripan maripi mariqueo marivil melillan melillanca melin melinao melipil melipillan
+meliqueo melivilu meliñir millacura millahual millahueique millalen millaleo millalonco millanao millapan millape
+millapi millaqueo millavil millañir minchiqueo nahuelan nahuelcheo nahuelcoy nahuelcura nahuelfil nahuelhual nahuelpan
+nahuelquin nahuelñir namuncura nancupil necul neculman neculpan neculqueo neculñir nehuen newen pailahueque paillacar
+paillacheo paillacura paillafil paillal paillalef paillaleo paillali paillaman paillan paillanca paillao paillape
+paillaqueo paillavil painemal painemilla painen paineo painepan painequeo painevilo panguilef pehuen pichihueche
+pichincura pichulman pichun pilquil pilquiman pinchulef pirul puel puelpan queupul queupumil quidel quidulef quilaleo
+quilaman quilapan quilaqueo quilempan quillen quintrel quintremil quintriqueo quintul quintun quiñehual quiñelen
+quiñenao quiñimil raguileo railef raiman rain rapiman rayman relmu reucan reumay reuque rucal rucan rupayan sayen
+suyai suyay teiguel traipe tralma tranamil trangulao tranol traro trecaman treuquil tripailaf tripainao tureo vilugron
+wenche ñanco ñancucheo ñancufil ñancul ñanculef ñanculeo ñancupil ñancuvil
+
+# Apellidos (772)
+abarzua abello acevedo acosta acuña aguayo agudelo aguero aguilar aguilera aguirre ahumada alarcon albornoz alcaino
+alcantara alcaraz alcayaga alday aldunate alfaro aliaga allende almazan almeida almonacid altamirano alvarado alvares
+alvarez alvear alvial alzate amaro ampuero amunategui anabalon andaur andrade aniñir antunez apablaza aqueveque
+aracena arancibia aranda araneda aranguiz araos aravena araya ardiles arellano arevalo argandoña arias ariza armijo
+arredondo arriagada arriaza arrieta arroyave arrue arteaga asenjo astorga astudillo avalos avendaño avila aviles ayala
+aylwin azocar baeza bahamonde bahamondes balboa balbontin balmaceda baltierra baquedano barahona barboza barcelo
+barraza barrenechea barria barrientos barros barrueto bascuñan basoalto basualto batista bauer becerra becerril becker
+bedoya belmar beltran benavente benavides benitez berenguer bermudez bernal berrios betancourt betancur bezanilla
+bilbao bobadilla bolivar borquez boscan botero bracho briceño briones brito brizuela bucarey buenaventura bugueño
+burgos bustamante bustios bustos caamaño cabrera caceres cadiz calabrano calderon calquin camacho campillay campusano
+candia caniguante cano cantillana carcamo cardemil cardenas cardona cardozo carmona caroca carrasco carrasquero
+carrasquilla carreño carriel carrillo carrion carter cartes carvajal carvallo casanova casanueva castaneda castañeda
+castañon castellanos castellon castro cataldo cavieres cañete cea ceballos cedeño celedon cepeda cereceda ceron
+cespedes chacana chacon chamorro chandia chaparro chavez cheuquelaf chirinos chourio cid cifuentes cisternas codocedo
+collado collao colmenares coloma conejera conejeros contreras cordoba cordova cornejo cortez corvalan cotapos cousiño
+covarrubias crisostomo cristi cubillos cuellar cuitiño davila delgadillo diaz dominguez donoso droguett duarte dubo
+duran echenique echeverri echeverria edwards egaña elgueta encalada encina errazuriz escalante escalona escanilla
+escarate escares escobar escobedo esparza espindola espinola espinosa espinoza estay estevez etcheverry eyzaguirre
+fabrega fajardo farfan farias fariña faundez ferrari ferreira fica figueroa finol fischer flandez florido fonseca
+fontecha fontecilla fredes fritis fuenmayor fuentealba fuenzalida gacitua gaete gajardo galan galarce galaz galdames
+galindo gallardo gallegos galleguillos galvez gamboa garate garay garces garcia garnica garreton garrido gatica
+gavilanes gaviria gazitua gil gimenez giraldo godoy goicoechea gomez gonzalez gormaz goyeneche granados grandon grez
+guajardo gualda guanipa guedez guerrero guevara guiñez gumucio guridi guzman henao henriquez heredia hermosilla
+hernaez hernandez herrera herreros hevia hidalgo hincapie hinojosa holguin hormazabal huenante huidobro hurtado
+ibacache ibanez ibarra ibañez illesca infantas inostroza inzunza irarrazaval iriarte iribarren iturra iturriaga
+izaguirre jara jaramillo jauregui jaña jeldres jelvez jerez jeria jimenez jofre jorquera juarez keller klein krause
+labarca labbe labra landeros lara larenas larrain larrondo lasarte lastra lathrop latorre lavin lazcano lecaros leiton
+leiva lemus lepe leppe letelier leyton lillo linares lizama lizana llanos lobos londoño lopez lorca loyola lozada
+lozano luarte luco luengo lugo lujan luzardo lyon machado machuca mackenna madariaga maestre maldonado mancilla
+manosalva manriquez mansilla marambio marcano marchant mardones marin marquez martel martinez marulanda matamala
+matamoros mateluna matta maturana matus mayorga medel medina mejia mejias melendez melgarejo mellado melo mena menares
+mendez meneses merino mesina meyer meza mieres millan miranda molina moncada mondaca monreal monroy monsalve monsalves
+montalban montalva montealegre montecino montecinos montenegro montero montiel montilla montoya moraga morales moran
+morande mordan moreira morel morgado moscoso mosquera moya muga mujica muller munita munoz murillo muñiz muñoz naranjo
+narvaez navarrete navarro navas navea naveas negrete neira neumann norambuena novoa nunez nuñez obando ocampo ochoa
+ojeda olate olavarria olave olea olguin olivares olivari olivera olmedo olmos opazo ordoñez orellana ormazabal ormeño
+oropeza orostica orozco orrego ortega ortiz ortuzar osores osorio ospina ossa ossandon osses otarola oteiza ovalle
+oyarce oyarzo oyarzun oñate padilla paez palacios palavecino palavecinos palominos pantoja parraguez pasten pastene
+patiño pavez pedraza pedreros pellegrini peral peralta perdomo pereda pereira pereyra perez pezoa peñailillo peñaloza
+pincheira pinilla pinochet pirela pizarro piñango piñera piñones placencia placido poblete ponce prat puelma puga
+quevedo quezada quilodran quintana quintanilla quintero quiroga quiroz quiñones rada ramirez rangel ravanal rebolledo
+recabarren reinoso rendon restrepo retamal retamales reveco riesco riffo rioseco riquelme risopatron rivadeneira rivas
+rivero riveros roa rocha roco rodas rodriguez roldan rondon rosales rosselot rozas rubilar ruiz ruminot ruz saavedra
+saez sagredo sahli salamanca salazar salcedo saldarriaga saldaña saldias saldivia salfate salgado salvatierra
+samaniego sampedro sanabria sanchez sandoval sanhueza sanmartin santa-maria santana santander santelices santibañez
+santis sanzana sarmiento schmidt schneider segovia seguel sepulveda serey silva sobarzo solano solis soria sosa sotelo
+soto sotomayor stuardo suarez suazo subercaseaux subiabre tagle tamayo tejada tejeda tellez tello tiznado tobar toledo
+toloza torrealba torreblanca torrejon tovar trincado triviño troncoso trujillo ubilla ugalde ugarte ulloa umaña
+undurraga urbina urdaneta uribe urmeneta urquieta urra urrejola urrutia urzua uzcategui valbuena valdebenito
+valdenegro valdes valdez valdivia valdivieso valenzuela valero valladares vallejo vallejos vanegas varela vargas
+vasquez vazquez vejar velasco velasquez velazquez veliz velozo venegas verdejo vergara verges vicencio vicuña vielma
+vilches villablanca villagra villagran villalobos villalon villanueva villar villarroel villaseca villasmil
+villavicencio villegas vivallo vivanco vivar viveros vogel winkler yanez yañez yepez yevenes zambrano zamora zamorano
+zapata zapico zavala zelada zepeda zerpa zimmermann zuluaga zurbaran zurita zuñiga
+
+# De las listas de privacidad.py y del laboratorio (2)
+acuna zuniga
+
+# Apellidos, segunda tanda (299)
+abdala abufom abusleme acharan achondo adasme aedo agurto ahues albarracin allendes alliende almarza almuna altamira
+anacona anfossi anguita antilen antillanca apiolaza arismendi arratia ascencio astete atala auad avaria avello ayancan
+azua badilla balart balcazar balladares ballesteros bargas barrales bascur bassaletti bastias bazan becar beiza bertin
+betanzo bianchi biggs blamey boggiano bolados bolbaran bonilla borja bozo bozzo brahm brante bravari bruna brunet
+bruning bulnes bunster burgueño bustillos cadagan caiceo calfiqueo calisto camus cancino caneo canessa cantuarias
+carabantes cardone cardoso carvacho cassis castelblanco castellani cavada ceroni chaigneau chaura cheuqueman chible
+cisneros codoceo constanzo corbalan cossio cotal cozzi curinao curipan curiñir dahmen daza delano delpino devia
+dintrans diocares domeyko dosal elorza eluchans erices escaida escandon escare esquerre esquivel estefane fabres farah
+fernandois ferrer fierro figari figuera fontena frei freire fresno frez friz fuchslocher gandara garin gerli geywitz
+gidi giglio gonzales grandi grau guala gubbins guenul guichapani guineo hald hales harboe haro hasbun hein henrriquez
+hirmas hott huaiquimilla hube huentelaf huenupe huichalaf ibaceta iligaray inostrosa irarrazabal irribarra irribarren
+jadue jarpa jashes jeldes kast kramm kuncar kuschel ladino larraguibel larrere lausen lavandero liempi ljubetic
+lorenzini macaya mackay magaña mahana majluf malhue mallea mandiola marcoleta marihuan marinovic marripan martini
+masferrer matte mebold melej merello mertens michea miño molinet monardes monckeberg monge montt mourgues mundaca
+munizaga musalem nahmias nazar neghme negron novion obreque ocares orostegui ovando oviedo oyanedel ozimica pabst
+pailamilla paineman perello pietrantoni pineda poklepovic polanco pooley portilla pozas pradena pradenas prokurica
+provoste puebla pumarino rabat raby radic raglianti raipan recabal remolcoy reyno rifo rosende rumie sabag sabaj sabat
+saffie saieh salamero sariego schaulsohn schwarz sfeir sierralta simonetti solari sougarret soza stambuk stange
+tavolari tenorio teran tocornal toha tomic torretti traslaviña tressler turra uauy ubeda ureta valderas valderrama
+valech veloso vidaurre videla viel viñals yaconi yarur yovaniniz yunis yutronic zabala zalaquett zaldivar zanelli
+zegers zuloaga
+
+# De origen árabe, asiático, eslavo, alemán, italiano, inglés, francés y andino (548)
+abbas abdul abdullah adams alanoca albrecht alves amir amira andersen andersson andre andrews antonic araujo armstrong
+arnaud arnold austin aziz babic bailey barbier barbieri barbosa barnes bashir basile battaglia bellini benedetti
+benoit berg berger bergmann bernardi bertrand bianco bienaime bilal blanc blanchard bohm bonnet boyer bozic brandt
+braun brooks brun burns busch butler callata campbell canepa caputo carbone cariñanco carpenter carroll caruso
+carvalho catrin catripan cattaneo cayuman cañulef cañumir chen cheng chevalier chiesa chiguay choi choquetaxi
+christensen chuquimamani clark clement clerge collins colombo colpihueque coppola costantini crawford cunningham
+curilen curiman curimil cusicanqui damico dangelo daniels davis deluca deng derosa desantis destin dietrich dixon
+djokovic dmitri donati dorr dufour dumont duncan dupont durand duval elliott engel epuleo epuyao eriksson esposito
+exume fabbri fagundes faisal farid farina faure ferenc ferguson fernandes ferrara ferraro ferretti fiore fleurant
+fontana foster franke freeman freitas friedrich gabor gaillard galli gardner garnier gatti gauthier gautier gentile
+geoffroy giordano girard giraud giuliani glasinovic goic gomes goncalves gordon graf graham grant grassi grasso greco
+greene gross guaiquil guaquin guenante guentelican guerin guo haas haddad hahn hakim hamid hamza harris heinrich
+henderson hicks hoang hofmann hong horvat horvath howard huanaco huang huanqui huayllani huber hudson huenchuan
+huenchunir huentecol huentian huenuhueque hughes huiliche huilo huincache huircan hussein ibrahim illampu istvan
+ivanov ivanova jager jalil jamal janco jang jankowski jeanbaptiste jeanlouis jenkins jensen jeudi jeune jing joao
+johansson joly jovanovic jung juric kaiser kamal kaminski kang karlsson katalin kelley kennedy khalil khan khoury kim
+kobayashi kohler kohn kouri kovacic kovacs kowalczyk kowalewski kowalski kramer kraus kruger kuhn kumar kusanovic
+kuznetsov lange larissa larsen laszlo lawson lefebvre lefenda lefno legrand lehmann lemaire leroy leviñir lewandowski
+lewis liang lindberg ling llaitul llancafilo llancalahuen llaullen lombardi lombardo longo lopes lorenz luiz luo
+mahmoud maier mancini mansour mantovani marchand marchetti mariam mariani maric marini marinkovic maripillan markovic
+martinelli martinic martino martins marusic masson matthews matulic mayta mazur mazza mañao mcdonald melihuen mendes
+mercier messina meunier mihovilovic milani millapel miller milosevic ming mladinic moller montanari moreau morelli
+moretti morin morris murray mustafa myers nagy naim nakamura namoncura nascimento nassar nasser neculhueque negri
+nguyen nichols nielsen nikolic nilsson ninacondori nirian noor nour novak nowak nunes oliveira olsen olson osama
+ostojic owens paichil paillacan paillacho paillanao painevil palmieri palumbo panguinao parisi patterson paulemon
+pavlov pavlovic payne pañihual pedersen pellegrino perkins perrin peters peterson petrov petrova petrovic peñipil pham
+phillips philogene pierce pierrelouis pillco piras piutrin pohl popov powell qing quepul quintupil raimilla rashid
+rasmussen razmilic reed renin reynolds reñinao ribeiro ricci richardson richter riley rinaldi riva riviere rizzi rizzo
+roberts rodrigues rogers ross rossetti rossi roth rousseau roussel ruggiero russo said saintlouis saleh salem salman
+sanches sanders sanguinetti sanna santoro sartori sauer schafer schmitt scholz schreiber schroder schulz schumacher
+schuster scott seidel sergei serra sharma shaw sidorov silvestri simmons simpson simunovic singh smirnov snyder soares
+sokolov sommer sorensen sorrentino sousa souza spencer stankovic stein stephens stewart sullivan suzuki svensson szabo
+tadic takahashi tanaka tang tarek tariq teixeira thompson titicondo toth tran trehuin treumun tucker unquen valcourt
+valentini visalla vitale vitali vitoria vlahovic vogt voigt volkov vrsalovic vukovic walid wallace wang warren
+watanabe watkins watson weaver weiss wichaleo willis wisniewski wojcik xiao xiaoming xie yaitul yamamoto yamar yang
+yefi ying yong yoon youssef zaid zainab zambrana zapallon zhang zhao zheng zhou zhu ziad ziegler zielinski zoltan
+zunino ñancuan
+
+# Nombres de pila, segunda tanda (254)
+agnieszka akira aleksander aleksandra aleksei alessandro alessia alexei anastasiya andreas andrzej anke anton audolia
+aukan belarmina birgit carlo chiara christella chun clodomira colomba daiki daphnee dieunie dimitris djimy dolly
+domenico dong dragan dusan duver ekaterina eleni elisee elke ermelinda esaie esneda estiven evenson fang federica feng
+frandy fritzner galina gerhard giorgia giorgio giorgos giulia giuseppe gleidimar gleidys goran greisi greisly guang
+gudrun guerlande guirlene haruto heike helmut hildegard hiroshi hyun ioannis irina jameson jeanclaude jeanpierre jeff
+jelena jian jiho jihye jiri josef josip josselyn katarina katarzyna keiberth keiko keinner kender kenji kervens kerwin
+kleber kleider klever konstantinos larisa leidys leydimar lisbeidy liseidy loveline luca luiggi luigi luisangel
+luisyana luka lukas mackenson maikely maiten malgorzata manfred marbely marek mariannis mariannys marieange marielbis
+marija marilourdes marko marleny matteo matthias michele migdalia mikhail milexa milica milos minho mirian mirlene
+mishell monika moraima nahomie naoko naomie neidy neirys nerlande niko nikos nohelia noraima norelis ofelina ondrej
+osmaira osmar paolo pavel peng petra petros pietro piotr qiang ralf ricardson richar robenson rosangela roselor
+rosemika rosmaris rosmarys ruby ruthmary ruzica sabine sakura salvatore samson satoshi seojun shan sixta sofanor
+sorelis soyeon stalin stavros stefan stevenson sugeidy sulmira takeshi tegualda thaimara tihomir ting vaclav vesna
+viktor vincenzo wideline widson wilder wilfer wilguens wilna woodson wuilker wuilliam xiang yanetsi yanitza yarelis
+yaremis yeiker yeimi yelimar yenire yennifer yesenny yetzabeth yexon yiannis yilmar yohelis yoko yolene yonaiker
+yorgelys yormary yosmary yosmel yoxander yraida yubisay yudith yuki yuleidi yulianni yulianny yulitza yunior yurani
+yurbelis yuribel yurisbel yusbeli yuselis yusmely zaibeth zdenek zhen zoraima zoran
+
+# Apodos y diminutivos, segunda tanda (20)
+seba rorro checho mary meche trini sofi gonza benja mati tomi agus anto jesu consu pauli sofita lupita alejandrita patricita
+
+# Nombres y apellidos cortos de origen asiático (26)
+wu xu yu wei huan liu lin gao cao zeng tian jiang yuan shen jin mei xin jun hui bao yan rui lei jie hao lam

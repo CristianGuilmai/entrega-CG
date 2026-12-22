@@ -1,0 +1,18 @@
+{
+  "estudio": "EST-01",
+  "descripcion": "Estudio ficticio EST-01 (no es un protocolo real): personas con diabetes tipo 2.",
+  "fecha_referencia": "2026-12-16",
+  "inclusion": {
+    "edad": {"min": 40, "max": 75},
+    "diagnostico_dm2": {"min_anios": 1, "cie10": "E11"},
+    "hba1c_porcentaje": {"min": 7.5, "max": 10.0}
+  },
+  "exclusion": {
+    "embarazo": {"no_aplica_si_hombre": true, "no_aplica_si_edad_mayor_a": 50},
+    "renal": {"vfg_grave_menor_a": 30},
+    "insulina": {},
+    "otro_estudio": {"ventana_meses": 6}
+  },
+  "cie10_otros": {"diabetes_tipo_1": "E10"},
+  "aviso": {"max_palabras": 60}
+}

@@ -1,0 +1,241 @@
+# Palabras corrientes de una ficha clínica que no están en la lista de palabras frecuentes. Escritas de conocimiento
+# general, por área. Basta una forma: el motor reconoce solo el género, el plural y la conjugación («eupneica» sale de
+# «eupneico»). No pongas aquí palabras que también sean un nombre o un apellido. «#» abre un comentario. Ver FUENTES.md.
+
+# Estado general y examen físico
+afebril febril febrícula eupneico normocárdico taquicárdico bradicárdico normotenso hipertenso hipotenso hidratado
+deshidratado orientado desorientado lúcido vigil obnubilado soporoso sopor estuporoso comatoso somnoliento cooperador
+consciente inconsciente enflaquecido adelgazado caquéctico caquexia obeso sobrepeso eutrófico ictérico anictérico cianótico
+acianótico rubicundo sudoroso diaforético diaforesis mucosa mucosas escleras conjuntivas conjuntival turgor llene capilar
+perfundido perfusión pulso pulsos periférico ingurgitación yugular crépitos crepitación crepitantes sibilancias roncus
+estertores soplo soplos murmullo pulmonar pleural broncofonía egofonía matidez timpánico timpanismo sonoridad blando
+depresible indoloro doloroso sensible palpación palpable impalpable percusión auscultación inspección hidroaéreos
+hepatomegalia esplenomegalia visceromegalia masas adenopatía linfonodo tiroideo bocio nódulo fóvea edema edematoso
+perimaleolar pretibial maleolar anasarca ascitis hernia diástasis várices varicoso telangiectasia puñopercusión peritoneal
+peritonismo irritación defensa rebote globoso excavado simétrico asimétrico simetría móvil adherido induración indurado
+fluctuante bilateral unilateral ipsilateral contralateral proximal distal medial dorsal ventral plantar palmar tibial pedio
+poplíteo femoral radial cubital carotídeo inguinal axilar supraclavicular paravertebral lumbar cervical epigastrio
+hipogastrio hipocondrio mesogastrio flanco fosa periné genitales antropometría circunferencia signología semiología
+crepitar rotar signos vitales normal alterado conservado disminuido abolido presente ausente
+
+# Piel y heridas
+petequia equimosis hematoma eritema eritematoso exantema rash prurito pápula pústula vesícula ampolla escara úlcera ulcerado
+costra descamación xerosis hiperqueratosis queratosis callosidad heloma onicomicosis onicocriptosis paroniquia tiña intertrigo
+celulitis erisipela absceso flegmón fístula necrosis necrótico gangrena esfacelo granulación granulatorio epitelización
+exudado exudativo transudado secreción seroso serohemático purulento seropurulento hemático fétido perilesional maceración
+macerado fisura grieta cicatriz cicatrización dehiscencia desbridamiento debridamiento curación apósito alginato hidrogel
+hidrocoloide tull bactigras gasa vendaje compresivo suero fisiológico lavado aseo podología podólogo ortesis plantilla calzado
+descarga monofilamento diapasón neuropático vascular
+
+# Neurología y salud mental
+pupila isocoria isocórico anisocoria midriasis miosis fotorreactivo nistagmo diplopía ptosis parestesia disestesia
+hipoestesia alodinia hiperalgesia hiporreflexia arreflexia hiperreflexia osteotendíneo patelar aquiliano rotuliano marcha
+ataxia dismetría disdiadococinesia temblor rigidez bradicinesia acinesia discinesia distonía espasticidad espástico
+hipotonía hipertonía paresia plejia hemiparesia hemiplejia paraparesia paraplejia tetraparesia afasia disartria disfasia
+apraxia agnosia amnesia delirium confuso confusional desorientación convulsión convulsivo síncope presíncope lipotimia
+vértigo tinnitus acúfenos cefalea migraña fotofobia sonofobia fosfenos escotoma hemianopsia amaurosis focalización focalidad
+cognitivo cognición atención memoria lenguaje praxias eutímico hipotímico hipertímico disfórico anhedonia abulia apatía apático
+labilidad lábil irritabilidad irritable angustia ansioso ansiedad insomnio hipersomnia pesadilla rumiación ideación suicida
+autoagresión autolesión heteroagresividad psicosis psicótico alucinación delirante juicio insight psicoterapia psicoeducación
+psicosocial contención psicofármaco duelo ánimo anímico afecto conductual motivacional estresor
+
+# Respiratorio
+disnea ortopnea taquipnea bradipnea apnea tos expectoración mucopurulento mucoso hemoptisis disfonía odinofagia rinorrea
+epistaxis estridor tiraje aleteo retracción cianosis saturar saturación desaturación oximetría oxímetro oxigenoterapia
+oxígeno naricera mascarilla concentrador nebulización inhalador aerocámara espirometría flujometría broncodilatador
+broncoespasmo tabaquismo tabáquico cigarrillo ronquido basal bibasal hemitórax derrame atelectasia consolidación
+neumónico bronquial secreciones aspiración kinésico
+
+# Digestivo y urinario
+náusea vómito pirosis dispepsia meteorismo flatulencia constipación constipado estreñimiento diarrea deposición deposiciones
+tránsito evacuación hematoquecia melena rectorragia ictericia coluria acolia esteatorrea disfagia anorexia hiporexia
+saciedad regurgitación reflujo gástrico epigastralgia hemorroides divertículo disuria polaquiuria poliaquiuria tenesmo
+nicturia nocturia poliuria oliguria anuria hematuria incontinencia retención vejiga vesical cateterismo diuresis miccional
+micción genitourinario prostático enuresis pañal
+
+# Cardiovascular y metabólico
+angina anginoso precordial opresivo palpitación arritmia arrítmico fibrilación extrasístole claudicación hipertrofia
+estenosis isquemia isquémico infarto revascularización angioplastia marcapasos ergometría ecocardiograma electrocardiograma
+coronariografía coronario hemodinamia hemodinámico descompensación descompensado compensado regulado desregulado
+polidipsia polifagia hipoglicemia hiperglicemia hipoglucemia hiperglucemia glicémico glucémico normoglicemia cetoacidosis
+cetosis cetonemia cetonuria cetona insulinorresistencia insulinorresistente insulinorrequiriente insulinorequiriente
+insulinodependiente prediabetes prediabético dislipidémico hiperuricemia aterosclerosis metabólico endocrino riesgo
+
+# Exámenes
+hemograma procalcitonina bioquímico lipídico lipidograma creatinina uremia ureico nitrógeno electrolito sodio potasio cloro
+calcio fósforo magnesio bicarbonato ferritina transferrina ferremia cianocobalamina folato transaminasa bilirrubina
+fosfatasa alcalina albúmina prealbúmina albuminuria microalbuminuria proteinuria cociente glicemia glucemia hemoglucotest
+insulinemia péptido cortisol tirotropina paratohormona anticuerpo uricemia úrico orina uroanálisis sedimento urocultivo
+hemocultivo coprocultivo cultivo antibiograma tinción baciloscopia serología serológico arterial venoso lactato troponina
+dímero protrombina plaqueta leucocito leucocitosis neutrófilo linfocito eosinófilo hematocrito hemoglobina reticulocito
+frotis triglicérido colesterol glicosilada fructosamina ecografía ecotomografía radiografía tomografía resonancia cintigrama
+cintigrafía mamografía densitometría doppler ecodoppler escáner scanner contraste angiografía colonoscopia endoscopia
+biopsia citología histología histológico papanicolau prueba muestra laboratorio resultado imagenología imagen
+
+# Ojos, oídos y boca
+agudeza visual biomicroscopia tonometría campimetría fondoscopia oftalmoscopia retinografía papila excavación mácula macular
+vítreo retina retiniano microaneurisma drusa catarata pseudofaquia pseudofáquico afaquia facoemulsificación glaucoma presbicia
+miopía miope astigmatismo hipermetropía pterigión blefaritis panfotocoagulación fotocoagulación antiangiogénico intravítreo
+tropicamida cicloplejia optotipo estenopeico otoscopia otalgia otorrea hipoacusia audiometría audífono tímpano tapón cerumen
+amígdala faringe faríngeo congestivo periodontal periodontitis gingivitis caries exodoncia dental edéntulo prótesis desdentado
+
+# Movimiento y rehabilitación
+kinesioterapia kinesiterapia kinesiología ejercicio elongación estiramiento fortalecimiento propiocepción propioceptivo
+reeducación bipedestación bípedo sedestación sedente transferencia decúbito supino prono isométrico isotónico concéntrico
+excéntrico elástico ultrasonido electroterapia termoterapia crioterapia hidroterapia masoterapia taping bastón muleta andador
+órtesis articular goniometría dinamometría trofismo atrofia tono fuerza equilibrio deambulación deambular movilización
+movilizar lateralización flexión extensión abducción aducción rotación pronación supinación contractura espasmo tendinopatía
+esguince luxación fractura lumbago gonalgia omalgia artrosis rehabilitación rehabilitar funcionalidad funcional sesión
+
+# Enfermería, cirugía y hospital
+flebitis extravasación punción venopunción catéter bránula fleboclisis infusión goteo parenteral enteral nasogástrico
+nasoyeyunal gastrostomía colostomía ostomía traqueostomía drenaje hemovac balance hídrico contención posicionamiento barandas
+sonda sondaje foley vía venoso periférico aislamiento contacto gotita estada preoperatorio postoperatorio intraoperatorio
+perioperatorio anestesia anestésico raquídeo epidural sedación intubación extubación ventilación laringoscopia ayuno
+premedicación profilaxis tromboprofilaxis antibioterapia analgesia colecistectomía apendicectomía histerectomía mastectomía
+tiroidectomía prostatectomía nefrectomía hernioplastia laparotomía laparoscopia artroplastia osteosíntesis amputación
+muñón sutura puntos corchetes quirúrgico pabellón recuperación reingreso ingreso egreso epicrisis traslado interconsulta
+contrarreferencia derivación hospitalización domiciliario ambulatorio vacuna vacunación inmunización influenza neumocócica
+
+# Remedios
+adherencia adherente inadherente polifarmacia polimedicado conciliación reconciliación desprescripción interacción
+farmacológico farmacoterapéutico farmacovigilancia adverso secundario posología dosificación titulación bolo prandial
+preprandial postprandial rescate lápiz lapicera aguja jeringa lanceta cinta glucómetro glicómetro sensor pastillero blíster
+comprimido cápsula tableta jarabe suspensión gota ampolla frasco supositorio óvulo crema ungüento gel parche spray
+automedicación automonitoreo autocontrol autocuidado autoadministración lipodistrofia lipohipertrofia hipolipemiante
+antihipertensivo hipoglicemiante antidiabético anticoagulado antiagregante antibiótico analgésico corticoide diurético
+
+# Alimentación y actividad
+desayuno almuerzo once cena colación porción carbohidrato hidrato proteína lípido grasa fibra legumbre verdura fruta lácteo
+cereal integral azúcar azucarado edulcorante endulzante stevia sucralosa sacarina sal hiposódico hipocalórico normocalórico
+hiperproteico hipoproteico hipograso pliegue bioimpedancia malnutrición desnutrición nutricional alimentario alimentación
+bebida alcohol enolismo sedentario sedentarismo caminata bicicleta yoga pilates zumba gimnasio natación aeróbico pauta
+recordatorio encuesta horario ingesta hidratación
+
+# Cuidados, trámites y agenda
+autovalente autovalencia dependiente dependencia postrado postración institucionalizado cuidados sobrecarga vulnerabilidad
+pensión subsidio bono visita teleconsulta telemedicina telefónico presencial remoto agenda reagendar citación inasistencia
+inasistente pendiente vigente vencido consentimiento informado firma licencia reposo certificado formulario receta retiro
+despacho archivado entregado recibido realizado semestral trimestral bimensual mensual quincenal quincena trimestre semestre
+anual multidisciplinario interdisciplinario paliativo oncológico crónico agudo
+
+# Verbos con que se abre una indicación o una evolución
+indico solicito educo refuerzo recalco explico conversamos acordamos sugiero mantengo suspendo titulo derivo cito agendo
+entrego registro evalúo controlo realizo administro instalo reviso motivo oriento aconsejo recomiendo converso llamo
+coordino gestiono informo notifico constato observo palpo ausculto destaca impresiona evoluciona persiste persistiendo tolera
+tolerando niega refiere relata cursa presenta presentando mantiene evolucionando completa logra requiere impresionando
+reevaluar repetir citar rescatar ajustar iniciar continuar vigilar monitorizar pesquisar tamizar tamizaje
+
+# Enfermería y curaciones (segunda tanda)
+desbridar desbride esfacelado fibrina tunelizado tunelizada cavitada redón permeabilizar heparinizar cánula cánulas
+aspirativa aspirativas deglutir urostomía urinal lubricación lubricada lubricar clorhexidina betadine mupirocina
+bacitracina neomicina sulfadiazina oxigenada poloxamina iodo tul inmovilización semifowler reposicionar eutérmico
+hipotérmico
+
+# Terreno y social (segunda tanda)
+hacinamiento pensionado pensionada cesante cesantía impaga impago mediagua parafina sismo reajuste reajustes
+intercultural machi lawen mapudungun ruka chicha mudai zapallo lavandina exobrero exfumador exfumadora extabaquismo
+tabaqueo minusvalía invalidez telegráfico telegráfica viñeta viñetas notita participativo participativa instruye educa
+
+# Examen físico (segunda tanda)
+distendido distendida inspiratorio inspiratorios espiratorio espiratorios semihúmedas osteotendinosos normorreflexia
+hemicuerpo tándem compartimental condral meniscal ligamentario ligamentaria pesadez sobreesfuerzo excoriación
+excoriaciones papuloso papulosa papulosas vesiculosas costroso descamativo liquenificado semifluido semifluida
+semiformada
+
+# Laboratorio e imágenes (segunda tanda)
+calcemia fosfemia natremia kalemia magnesemia amilasa lipasa fibrinógeno tromboplastina gasometría reactante nitritos
+leucocituria microhematuria radiográfico radiográfica ecográfico ecógrafo electroencefalograma ecocardiografía
+biparietal cefalometría biometría fetometría oligoamnios polihidroamnios
+
+# Procedimientos (segunda tanda)
+toracocentesis paracentesis pleurostomía cricotiroidotomía laparoscópica laparoscópico herniorrafia legrado
+artroscopia colgajo safenectomía stent cardioversión ablación electrocoagulación fototerapia vitrectomía colirio
+colirios
+
+# Diagnósticos en palabras corrientes (segunda tanda)
+ictus colorrectal metastásico metastásica neumococo tinea melasma forúnculo panadizo ferinosa hidatidosis silicosis
+enfisematoso bronquítico empiema embolismo tromboembolismo ulceroso ulcerosa
+
+# Fármacos y cosas que se toman, en palabras corrientes (segunda tanda)
+opioide opioides antirretroviral antirretrovirales sobreanticoagulado antiespasmódico dextrosa multivitamínico
+emtricitabina lopinavir enalaprilato
+
+# Estudios y especialidades (segunda tanda)
+neumólogo neumóloga neumología reumatología hematología infectología fisiatría fisiatra geriatría podológico
+podoquímico fonoaudiología fonoaudiológica matronería endodoncia destartraje sellante sellantes
+
+# Verbos de la ficha (segunda tanda)
+prioriza correlacionar desescalar destetar destete rehidratar fluidoterapia monitoriza automedica semiindependiente
+férula férulas antiescaras alzarse
+
+# Odontología y otras (tercera tanda)
+escobilla escobillas escobillado clorhexidine enjuagante enjuagantes fosfocinasa creatina oclusal oclusales vestibular palatino mesial
+
+# Situación social, trámites y oficios (tercera tanda)
+domiciliado domiciliada domiciliados domiciliadas arrendatario arrendataria semidependiente temporera temporero feriante garzona garzones parvularia prais
+isapres triage triaje empadronada empadronado bodeguero bodeguera estibador gasfitero gasfíter carabinero carabinera copago solicitante
+internación habitabilidad interdisciplinar incumplidora incumplidor biográfica
+
+# Equipos e insumos (tercera tanda)
+lancetero tensiómetro nebulizador nebulizadores inhalocámara espaciador picc portaagujas báscula tomógrafo gasómetro amalgama povidona
+
+# Examen y laboratorio (tercera tanda)
+apgar urea tiroxina prolactina queratina bacteriología micología virología parasitología histopatología fluoroscopia dosaje muestreo monitorización
+venoclisis bioseguridad cérvix fórnix coroides incisivo incisivos esternocleidomastoideo cerebroespinal
+
+# Cómo está el paciente (tercera tanda)
+afebrile disneica disneico anémico anémica ascítico ascítica bradipneico taquipneico emaciado emaciada escamoso escamosa esclerótica
+flemático friable laxo laxa letárgico letárgica murmurante opaco opaca palidez purúrico rugoso rugosa sibilante
+tumefacto tumefacta tumefacción quemazón ronquera entumecimiento somnolencia bradicardia gastritis queratitis seroma rechina ingiere paranoia
+bipolaridad ludopatía somatización automatismo automatismos
+
+# Rehabilitación (tercera tanda)
+deglución fonación vocalización entonación masticación motricidad psicomotricidad grafomotricidad prensión ergonomía resiliencia socialización cotidianidad psicopatología
+expulsivo postparto pretérmino saprofita saprofitas saprofito descalcificación
+
+# Comidas (tercera tanda)
+anticucho charqui choclo humitas hallulla longaniza marraqueta ultraprocesados sopaipilla sopaipillas
+
+# Vistas en el quinto examen
+posparto puerperal puerperales mijito mijita rehabilitador rehabilitadora epidermoide
+
+# Chile: casa y vida diaria (cuarta tanda)
+guagua guaguas guagüita remedito tecito tacita añito ojito azuquita tiita tiito piecita calcetita bacinica block botica calefón
+calefactor cobertor chalón guatero living kerosene velador tablet tarjetón antejardín parrón caleta bingo aluvión
+hospedería montepío onces ampolleta brasero cocinilla closet cotona escobillón hervidor lavaza parka polera polerón
+trapero aljibe ruca pololea pololean pololeo pituto copucha copuchenta cahuín cachai fome flojera latero latera enojón
+enojona regalón regalona regalonea regaloneo mañas charchazo guatazo zamarreo zamarreado copete consuegra comadre
+tataranieto criancero evangélico evangélica adventista gendarmería damnificado damnificada moroso morosa interdicto
+afrodescendiente atacameño pascuense kawésqar lawentuchefe meica componedor componedora yerbatera santiguar santiguó
+
+# Chile: comidas y hierbas (cuarta tanda)
+acelga betarraga camote charquicán cholgas choritos jurel merluza palta quesillo vienesa espesante ají ceviche
+chuchoca churrasca churrasco cochayuyo consomé frica kuchen mazamorra navajuela pebre picorocos piure purés queque
+ulpo aloe bailahuén boldo cúrcuma eucalipto ginkgo ginseng graviola linaza chía llantén matico moringa murta natre
+noni ortiga pasiflora toronjil
+
+# Cuerpo y molestias en palabras corrientes (cuarta tanda)
+roncha ronchas achacado achacada adormecimiento agrura agruras bajoneado bajoneada calofrío calofríos carraspera
+garraspera costalazo desganado desganada estreñido estreñida flema flemas guatón guatona hincada hincadas lagrimeo
+legaña legañas lloroso llorosa orzuelo perrilla pichí porfiado porfiada pucho puchos quejumbroso renguea romadizo
+sabañón tiritón tiritones trastabilla uñero úvula afónico afónica agarrotado agarrotada engarrotado aguachento
+aguachenta amarillento amarillenta verdoso verdosa apunado apunada bizca cerviz cogote chueco chueca coceduras
+paspadura comisura congestionado congestionada churrete churretera eccema empachado empachada empacho empeine encamado
+encamada entumido entumida escaldado escaldada espinazo expectora flato flatos gargajo gargajos indigestado
+indigestada lerdo lerda liendre liendres manca mocosidad mucosidad mollera omóplato paletilla pediculosis peladura
+peladuras peo peos pinchadura poto puntazo rabadilla raspón raspones retortijón retortijones sobaco soltura sudamina
+tajos tiritaba transpira tupido tupida tábano zancudo zancudos ñurdo ñurda cateterizado colostomizado gastrostomizado
+ostomizado traqueostomizado oxigenodependiente dializado dializada postergado postergada
+
+# Propuestas por el modelo local y revisadas a mano (quinta tanda)
+pachucho pachucha maluco maluca convaleciente agudizado persistió reitera reiteró cesó surge brotó decrementa
+retorcedura atragantado atragantada picoteo pesao palidecido mopa mouse choripán reineta ostiones caldillo carbonada
+alfajor paila coxis arrendador locatario aseador gastrónomo barista freelance pensionista cédula leasing mejoramiento
+cotización legalización agendamiento friaje esparadrapo desinfección escoriación torundas serosidad insumo reposición
+linfocitosis emaciación flacidez desánimo burnout impulsividad pasividad retraimiento introversión extroversión
+psicosomático ansiolítico disociación flashback desorganización neurodesarrollo bullying cinesiterapia tonus coxalgia
+biofeedback sarro brackets sobremordida bruxismo obturación incrustación frenillo épulis afta muco linfa supuración
+fluorado premolar deciduo postnatal puericultura colostro amnios pastizal potrero anafilaxia agravamiento
+intramuscular cronicidad astenia adinamia mensualmente esporádico reiterado chanchito muña decocción cataplasma
+emplasto frotación hierbabuena pudrición

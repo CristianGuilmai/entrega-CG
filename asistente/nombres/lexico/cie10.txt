@@ -1,0 +1,494 @@
+# Palabras sueltas, sin tildes, de las descripciones de la lista tabular CIE-10 del DEIS, Ministerio de Salud de Chile (versión
+# de agosto de 2026; códigos principales y con asterisco). Solo palabras de 4 letras o más, sin epónimos ni nombres de persona:
+# no reproduce la clasificación ni sus códigos. CIE-10 © OMS/OPS. Ver FUENTES.md.
+abandonado abandono abdomen abdominal abdominales abduccion abductores abertura aberturas abierto abortadora aborto
+abortus abrasion abscedens absceso abscesos absorcion abstinencia abuso acalasia acantamebiasis acantolitica
+acantolitico acantoliticos acantosis acariasis acceso accesoria accesorias accidental accidentalmente accidente accion
+aceites acentuacion aceptacion acetabulo acetonuria acidas acidez acido acidos acidosis acne acnes acomodacion
+acompaña acondicionador acondrogenesis acondroplasia acortamiento acreciones acrodermatitis acromegalia
+acromioclavicular actinica actinico actinomicetoma actinomicosis actinomicotica actitud activa actividad actividades
+activo actos actualmente acueducto acuerdo acustico adaptacion addisoniana adecuados adenoides adenomatosa
+adenomegalia adenosina adenovirus adherencias adherente adherida adhesiva adhesivos adictivas adiestramiento
+adiposidad adiposo administracion administrada administradas administrado administrativos admision adolescencia
+adolescente adquirida adquiridas adquirido adquiridos adrenergicos adrenocortical adrenogenital adrenogenitales
+aductor adultas adulto adultos adversa adverso adversos aereas aeruginosa afaquia afaquica afasia afeccion afecciones
+afecta afectacion afectada afectado afectados afectan afectando afectiva afectivo afectivos afines aflatoxina afonia
+africana aftosa agalactia agenesia agente agentes agitacion agnosia agonistas agorafobia agotamiento agrandamiento
+agranulocitosis agricultura agua aguda agudas agudo agudos agujeros ahogamiento ainhum aire aislada aisladas aislados
+aislamiento ajena ajuste akari alarma albinismo albumina alcalinas alcalis alcalosis alcohol alcoholes alcoholica
+alcoholico alcoholismo alejamiento alergenos alergia alergica alergicas alesqueriasis aleteo alexia alfa
+alfabetizacion alfafetoproteina alfafetoproteinas algoneurodistrofia algun algunos alifaticos alimentacion alimentaria
+alimentarias alimentarios alimenticias alimento alimentos almacenamiento alopecia alopecias alta alteracion
+alteraciones alterada altitud alto alucinaciones alucinogenos alucinosis aluminio aluminosis alveolar alveolares
+alveolitis alveoloparietales amarilla amarillo amaurosis ambas ambientales ambiente ambliopia ambos amebiana amebiano
+amebiasis ameboma amenaza amenorrea amielia amigdala amigdalas amigdalina amigdalino amigdalitis amiloide amiloidosis
+aminoacidos aminoderivados aminoglucosidos amiotrofia amnesia amnesico amniocentesis amniotica amniotico amplitud
+ampolla amputacion amputaciones anabolicos anaerobios anafilactico anagena anal analepticos analfabetismo analgesia
+analgesico analgesicos analogos anancastico anaplasico anartria anastomosis anastomotica anatomico ancho androgena
+androgenas androgenica androgenos anemia anemias anencefalia anestesia anestesico anestesicos anetodermia aneurisma
+aneurismatico anexos angiitis angina angiodisplasia angioestrongiliasis angioinmunoblastico angioneurotico angiopatia
+angioplastia angiosarcoma angiotensina angulo anhidrasa anhidrosis anhidrotica anhidrotico anillo animal animales
+anisaquiasis aniseiconia anisometropia anodoncia anoftalmias anogenital anogenitales anomala anomalia anomalias
+anoniquia anopsia anorexia anormal anormales anormalidad anormalidades anormalmente anorrectal anosmia anoxica
+anquiloglosia anquilosante anquilosis anquilostomas anquilostomiasis ansiedad ansiosa antagonistas antebrazo
+antecedentes anteojos anteparto anterior anteriores anterograda antes anti antiacidas antialergicas antiandrogenos
+antiarritmicas antiarterioscleroticas antiasmaticos antibioticos anticoagulantes anticolinergicos anticolinesterasa
+anticoncepcion anticonceptivas anticonceptivo anticonceptivos anticuerpos antidepresivos antidiabeticas antidiarreicas
+antidiuretica antidotos antiemeticas antiepilepticos antiestrogenos antigeno antigonadotrofinas antigua antiguo
+antihelminticos antihipertensivas antiinfecciosas antiinfecciosos antiinflamatorias antilipemicas antimicobacterianas
+antimicoticas antimicoticos antimicrobianas antimuscarinicos antineoplasicas antinflamatorias antipaludicos
+antiparasitarias antiparasitarios antiparkinsonianas antipireticos antiprotozoarias antipruriticos antipsicoticos
+antirreumaticos antitiroideas antituberculosas antitusigenos antivaricosas antivirales antrax antro anular anuria
+aorta aortica aortico aortitis aortocoronaria aortopulmonar aparato aparecen apariencia apatia apendice apendices
+apendicitis apendiculares apetito apical apiogena aplasia aplasias aplastamiento aplastica aplasticas aplicacion
+aplicadas apnea apneas apocrina apocrino apocrinos apofisis aponeurosis apoplejia apopleticos apositos apoyo apraxia
+apropiada apropiadamente apuestas aquiliana arañas arco arcos area areata areatas arena arenavirus areola
+aritenoepiglotico aritmeticas arlequin armadas aromaticos arriba arrinencefalia arritmia arritmias arsenico arteria
+arterial arteriales arterias arteriolas arterioso arteriovenosa arteritis articulacion articulaciones articular
+articulares artificial artificiales artritis artrodesis artrogriposis artropatia artropatias artropodos artrosis
+asbesto asbestosis ascariasis ascendente ascitis ascorbico aseptica asesoramiento asesoria asfixia asiatica asimetria
+asintomatica asistencia asistenciales asistido asistidos asma asmatico asociada asociadas asociado asociados asocial
+aspergilosis aspiracion aspirador astenico astigmatismo astragalo astringentes ataque ataques ataxia ataxias ataxica
+atelectasia atelectasias atemorizantes atencion atenciones aterosclerosis aterosclerotica atica aticoantral atipica
+atipico atlanto atopica atopicas atresia atresias atricion atrofia atrofias atrofica atroficas atrofico atroficos
+atrofoderma audicion audifono audifonos auditivas auditivo auditivos aumento aural aureus auricula auricular
+auriculares auriculoventricular ausencia ausente australiana australis autismo autoanticuerpos autoctono autoestima
+autoinfligida autoinmune autoinmunes autonoma autonomica autonomo autopsia autoridad autosensibilizacion autosomas
+autosomico aversion avulsion axila axilar axoidea axoideas ayuda azotado azufrados azul añosa babesiosis bacillus
+bacilo bacteriana bacterianas bacterianos bacterias bacteriologica bacteriologico bagazosis baja bajo bajos balance
+balanitis balanopostitis balantidiasis bancrofti barba barbituricos barotrauma bartonelosis basadas base basico
+basilar bauxita bayas bazo benceno benigna benignas benigno benignos benzodiazepinas benzotiazidas beriberi berilio
+beriliosis berloque beso beta betalactamasa betalactamicos biceps bicorne bienestar bifascicular bifida bifurcacion
+bilateral bilaterales bilharziasis biliar biliares bilirrubina bilis biliuria binocular binoculares biologicas
+biomecanica biomecanicas bioquimica bioquimico biotipo bipolar bipolares bisinosis bisulfuro blando blandos blastico
+blastomicosis blastos blee blefaritis blefarocalasia blefaroconjuntivitis blefaroptosis blefarospasmo bloqueadoras
+bloqueadores bloqueo boca bocio bocios bolsa bomba borde botulismo boveda boydii bradicardia branquial branquiales
+braquial brasileña brasileño brazo brazos bridas bromhidrosis broncomalacia bronconeumonia broncopulmonar
+bronquiectasia bronquio bronquiolitis bronquios bronquitis brucelosis bubonica bucal bucofacial bulimia bullosa
+bullosas bursitis bursopatia butirofenona caballo cabello cabelludo cabeza cadena cadera cadmio caer cafe cafeina
+cajones calacio calambre calambres calcaneo calcaneovalgus calcaneovarus calcificacion calcificaciones calcificada
+calcificante calcinosis calcio calcitonina calculo calculos calidad callos callosidades calloso calor calorias
+calorico camara camaras cambio cambios caminar campo canabinosis canal candidiasica candidiasis cangrejo canis
+cannabinoides cannabis cantonensis capacitante capacitantes capas capilar capilares capilariasis capitis capitulos
+capsulatum capsulitis caput caquectico caquexia cara caracterizada caracterizadas carbamatos carbohidratos carbon
+carbonico carbono carbunco carcinoide carcinoma carcinomas cardiaca cardiacas cardiaco cardiacos cardias cardio
+cardiogenico cardiomegalia cardiomiopatia cardiomiopatias cardiopulmonares cardiorrenal cardiotonicos cardiovascular
+cardiovasculares carditis caries cariotipo carotida carotidea carotideo carpiano carpo carpometacarpiana cartilago
+cartilagos caruncula casa caseros casi catalasa cataplexia catarata cataratas catarro catastrofica catatonica
+catatonico cateter causa causada causadas causalgia causan causas causticos cava cavidad cavus cayado cefalalgia
+cefalea cefalica cefalohematoma cefalorraquideo cefalosporinas ceguera celiaca celiacas celiaco celular celularidad
+celulas celulitis celulocutanea cemento central centrales centrifugo centro centroeuropea centrolobular cercarias
+cerebelo cerebelosa cerebelosas cerebeloso cerebral cerebrales cerebro cerebrovascular cerebrovasculares cereus
+ceroide cerrado certificado cerumen cervical cervicales cervicalgia cervicobraquial cervicocraneal cervicofacial
+cesarea cestodos cetoacidosis cetonas chalazion chancro chasquido cholerae cianhidrico cianosis cianotico cianuro
+ciatica ciatico cicatrices cicatricial cicatriciales cicatriz ciclitis ciclo ciclotimia ciega ciego ciertas ciertos
+cifoscoliotica cifosis cifra cigomicosis ciguatero ciliar cintura circulacion circulantes circular circulatorias
+circulatorio circuncision circunscrita circunstanciales circunstancias cirrosis ciruela cirugia cirugias cisticercosis
+cistitis cistocele cistostomia citologico citologicos citomegalico citomegalovirica citomegalovirus civiles clamidias
+clase clasica clasico clasicos clasificables clasificada clasificadas clasificado clasificados clavicula cleptomania
+climatericos clinica clitoris cloaca cloacogenica cloasma clonico clonorquiasis cloramfenicol cloro
+clorofluorocarburos cloroformo clostridium coagulacion coagulantes coagulo coanas coartacion cobre cocaina
+coccidioidomicosis coccix coclear codo cognoscitiva cognoscitivo coinfeccion cola colagenosis colangitis colapsada
+colapso colateral colecistitis coledoco colelitiasis colera colestasis colesteatoma colesterolosis coli colico
+coliflor colinergica colinergicos colitis coloboma colon color colorantes colostomia columna coma combinacion
+combinaciones combinada combinadas combinado combinados comienzo comisura como comparacion compañeros compensatorio
+competencias complejo complejos complemento completa completas completo complica complicacion complicaciones
+complicada complicado complicados complican comportamiento compresion compresiones comprimida compromete comprometen
+compromiso compromisos compuesta compuestos compulsivo compulsivos comun comunes comunicante concentrica concernientes
+conciencia concomitante concreciones concusion condensante condicion condiciones condrocalcinosis condrocostal
+condrodisplasia condroectodermica condrolisis condromalacia conduccion conducir conducta conductiva conducto conductos
+conectivo conexion conexiones confirmacion confirmada confirmadas confirmado conflicto congelamiento congelamientos
+congeneres congenita congenitas congenito congenitos congestion congestiva conglobado conjugacion conjuntiva
+conjuntival conjuntivales conjuntivitis conjuntivo conocidas conociendo conorii consanguinidad consciente consecuencia
+consecutiva consecutivas consecutivo consecutivos consejeros consejo consolidacion constipacion constitucional
+constituyentes constrictiva consulta consultas consuntiva contacto contagioso contaminaciones contaminada contaminado
+contaminante contaminantes contexto contienen contiguos continua continuidad contra contracciones contractura
+contracturas contraido contraindicacion contralateral control controles contusion convalecencia convergencia
+convergente conversion convertidora convulsiones coordinacion corazon cordon corea coreas corioamnionitis
+coriomeningitis coriorretiniana coriorretinianas coriorretinianos coriorretinitis cornea corneal cornetes coroidea
+coroides coronaria coronarias coronarios coronavirus corporal corporis correcto corriente corrosion corrosiones
+corrosiva corrosivas corrosivos corta corte corteza cortical corticosuprarrenal corticosuprarrenales corto cortos
+cosmeticos costilla costillas covid coxa coxartrosis craneal craneales craneo craneofacial craneofaringeo
+craneorraquisquisis craneosinostosis crecimiento creencia crepitante cresta crianza crimen criminales crioglobulinemia
+criptococosis criptosporidiosis crisis cristales cristalina cristalino cristalinos cromafines cromatica cromhidrosis
+cromo cromomicosis cromosoma cromosomas cromosomica cromosomicas cromosomico cromosomicos cronica cronicas cronico
+cronicos crup crural cruris cruzado cuadrante cuadriceps cuadriplejia cuadriplejica cuadro cuadruple cualitativos
+cualquier cuando cuarto cubital cubito cuello cuerda cuerdas cuero cuerpo cuerpos cuidado cuidados culpabilidad
+cultivo cultural cupula curvatura cutanea cutaneas cutaneo cutaneos cutis dacrioadenitis dacriocistitis datos daño
+deaminasa debajo debida debidas debido debidos decalvante decision decubito dedo dedos defecto defectos defectuosa
+defectuoso deferente deferentes deficiencia deficiencias deficiente deficit definidas definidos deformante deformantes
+deforme deformes deformidad deformidades degeneracion degeneraciones degenerativa degenerativas degenerativos
+deglucion degradacion dehiscencia dejada dejado deletreo delirante delirantes delirio delirios delta demasiado
+demencia demencias demulcentes dendriticas dengue densidad densos dental dentales dentaria dentarios dentina
+dentofacial dentofaciales dentro denuncia dependencia dependiente deplecion deportivas deportivos deposito depositos
+depresion depresivo depresivos depresores derecha derecho derivacion derivados dermatitis dermato dermatoartritis
+dermatofitosis dermatografica dermatomiositis dermatopolimiositis dermatosis derrame desacuerdo desafiante
+desaparicion desarreglo desarreglos desarrollo desastre desavenencias descanso descarga descendente descendido
+descompresion desconocidas desconocido descortezador descrita descrito descuido desdentado deseado desempleo
+desensibilizacion deseo desequilibrio desfibrinacion desgarro desgarros desgaste deshidratacion deshidrogenasa
+desigual desinhibida desintegrativo deslizamiento desmielinizacion desmielinizaciones desmielinizante desmielinizantes
+desmoralizacion desnutricion desorientacion despersonalizacion desplazamiento desplazamientos despolarizacion
+desprendimiento desprendimientos desproporcion despues destilado destruccion destructiva desuso desvanecimiento
+desviacion desvinculacion detalles detencion detenida detergentes deterioro deterioros dextrocardia diabetes diabetica
+diabetico diafisaria diafisis diafragma diafragmatica diagnostico diagnosticos dialisis diarrea dias diastasis
+diastematomielia dicentrico dicloroetano dicrocoeliasis diente dientes dieta dietetica dieteticas difficile dificultad
+dificultades difilobotriasis difteria difterias difusa difuso difusos digestivas digestivo digestivos digital
+dilatacion dilatada dinamica dinamicas dintel dioxido dipilidiasis diplejia diplejica diplopia directa disartria
+disautonomia discapacidad discapacidades discinetica discitis disco discoide discontinuidad discordancia discos
+discriminacion disecante diseccion diseminada diseminadas diseminado disenteria disenterica diseritropoyetica disfagia
+disfasia disfonia disfuncion disfunciones disgenesia dishidrosis dishormogenetico dislexia dislocacion dismenorrea
+disminucion dismorfico dismorfismo disnea disociativa disociativas disociativo disociativos disolventes disostosis
+dispareunia dispepsia displasia displasias displasicas disponible disponibles dispositivo dispositivos disquinesia
+disreflexia disritmia distal distension distimia distocia distonia distonias distrofia distrofica disuria disyuncion
+diureticos diutinum divergente diverticular diverticulo divorcio doble dobles documentado dolicocefalia dolor dolorosa
+domiciliaria domicilio dominante donante dorsal dorsalgia dorsalgias dorsopatia dorsopatias dracontiasis drenaje
+drepanocitico droga drogadiccion drogadicto drogas dual duboisii duodenal duodenitis duodeno duplicacion duplicaciones
+durante duro duros dysenteriae eclampsia economicas ecrino ecrinos ectasia ectodermica ectopia ectopica ectopico
+ectopicos ectropion eczema edad edema edemas edentula educacion educacional educativas efecto efectos efelide
+egodistonica ejercicio elaboracion elastosis electiva electivo electrica electroliticas electrolitico electrolitos
+electronico elemento elementos elevacion elevada elevados elevatum eliminacion eliptocitosis elongacion elusiva
+embarazo embarazos embolia embolias embrion embrionario embriones emergencia emergente emeticos emocional emocionales
+emocionalmente emociones emolientes empleo enanismo encarcelamiento encarnada encefalico encefalicos encefalitis
+encefalo encefalocele encefalomielitis encefalopatia encia enclaustramiento encondromatosis encopresis encordamiento
+encuentra encuentran endemico endocapilar endocardica endocardio endocarditis endocervix endocrina endocrinas
+endocrino endocrinos endoftalmitis endometrio endometriosis endomiocardica enferma enfermedad enfermedades enfermo
+enfisema enfriamiento engrosamiento engrosamientos enoftalmia enojo enquistado enredos enteritis enterobacterias
+enterobiasis enterocele enterococica enterococo enterococos enterocolitica enterocolitis enterohemorragica
+enteroinvasiva enteropatia enteropaticas enteropatogena enteroptosis enterostomia enterotoxigena enteroviral
+enterovirica enterovirus entesopatia entesopatias entrada entre entropion enuresis envenenamiento envenenamientos
+enzima enzimas enzimatica enzimaticos eosinofila eosinofilia eosinofilica eosinofilo epicondilitis epicraneal
+epidemica epidemico epidermica epidermico epidermicos epidermolisis epididimitis epididimo epidural epifisario
+epifisis epifora epiglotis epiglotitis epilepsia epilepsias epileptico epilepticos episcleritis episodica episodio
+episodios epispadias epistaxis epitelio equilibrada equilibrado equilibrados equilibrio equimosis equina equinococosis
+equinovaro equinovarus equipos erisipela erisipeloide eritema eritemas eritematosa eritematosas eritematoso
+eritematosos eritrasma eritrocitos eritrocitosis eritrodermia eritroide eritropoyetica eritrosedimentacion erosion
+erosiva erupcion erupciones escabiosis escafoides escaldada escapular escarlatina escherichia esclerema escleritis
+esclerodactilia escleroderma esclerosante esclerosantes esclerosis escleroso esclerotica escolar escolares escoliosis
+escombroideo escorbutica escorpion escrotal escrotales escroto esencial esenciales esencias esfenoidal esferocitosis
+esferofaquia esfingolipidosis esfinter esfuerzo esguince esguinces esmalte esofagicas esofagitis esofago espacio
+espalda esparganosis espasmo espasmodica espasmofemia espasmoliticos espasmos espastica especial especiales especies
+especifica especificacion especificada especificadas especificado especificados especificas especifico especificos
+espectro espera esperado esperando espermatico espermatocele espesa espina espinal espinales espirilosis espiroqueta
+espiroquetas esplenica esplenico esplenomegalia espolon espondilitis espondiloepifisaria espondilolisis
+espondilolistesis espondilopatia espondilopatias espondilosis espontanea espontaneo espontaneos esporotricosis esposos
+esprue esputo esqueleticos esqueleto esquistosomiasis esquizoafectivo esquizoafectivos esquizofrenia esquizofrenias
+esquizofrenico esquizofreniforme esquizoide esquizotipico estacional estado estados estafilococica estafilococico
+estafilococo estafilococos estar estatura estaño estañosis este esteatocistoma esteatorrea estenosis estereotipados
+esteres esterilidad esterilizacion esternoclavicular esternocleidomastoideo esternon esteroideas esteroides esteticas
+estilo estiloides estimulador estimulantes estival estoma estomago estomatitis estornudo estrabismo estrabismos
+estrecheces estrechez estrecho estreptobacilosis estreptococica estreptococicas estreptococo estreptococos estres
+estresante estresantes estriado estrias estricnina estridor estrogenos estrongiloidiasis estructura estructural
+estructurales estructuralmente estructuras estudios estupor etanol etapa etiologia etmoidal eumicetoma eustaquiana
+evasiva evasividad eventos evidencia evidencias evidentes exacerbacion exagerada examen examenes exantema exantematica
+excavado excepcionalmente excepto excesiva excesivas excesivo exceso excluido exclusion exclusiva exclusivas excoriado
+exfoliacion exfoliativa exhibicionismo exitosa exocervix exoftalmia exoftalmicas exogenas exonfalos exostosis
+expectorantes experiencia experiencias explicacion explicada exposicion expresivo expulsion extendido extension
+extensor extensores externa externas externo externos extraccion extracorporea extractora extradural extrahepaticas
+extraintestinal extramedular extranodal extrapiramidal extrapiramidales extrarrenal extratoracica extravasacion
+extraña extraño extraños extrema extremadamente extremidad extremidades extrofia eyaculacion facial faciales facies
+facilitar facomatosis facticia facticio factor factores falciforme falciformes falciparum falla fallas fallidos falso
+falta faltas familia familiar familiares faneras fantasma farfulleo faringe faringea faringeo faringitis
+faringoamigdalitis faringoconjuntivitis fascia fasciculacion fascicular fascioliasis fasciolopsiasis fascitis fatiga
+febril febriles fecal fecales fecundacion fecundado femenina femeninas femenino femeninos femoral femorocutaneo femur
+fenilcetonuria fenol fenotiacinicos fenotipo feomicotico ferina fertilizacion fetal fetales fetichismo fetichista feto
+fetopelviana fibras fibrilacion fibrinolisis fibroadenosis fibroblastico fibroblasticos fibroelastosis fibroesclerosis
+fibromatosis fibromialgia fibromuscular fibrosa fibrosclerosis fibrosis fibrotorax fiebre fiebres figurados fijacion
+fijo filariasis filarica fimosis fines fisica fisicas fisico fisicos fisiologicas fisiologico fistula fistulas fisura
+fisuras flacida flatulencia flebectasia flebitis flebotomos flebotrombosis flexion flexneri flexor flexores
+flictenular flictenulares flotante fluor fluorosis fluoruro fobias fobica fobico fobicos focal focales focomelia fogo
+folatos foliaceo folicular foliculares foliculitis fondo forceps forma formacion formaldehido formas fosa fosfatasa
+fosfato fosforilasa fosforo fotoalergica fotocontacto fototoxica fracaso fracasos fractura fracturas fragil fragilis
+fragmentos frambesia frambesicas frecuencia frecuente frenico frente frio frontal frotis fructosa fuera fuerzas fuga
+fugaz fulminante funcion funcional funcionales funcionamiento fundamentalmente fundus fungicidas fungoide furunculo
+fusion fusionado fusiones galactorrea galactosa gambiense gamma gammopatia ganglio ganglion ganglionares ganglionitis
+ganglios gangliosidosis gangosa gangrena gangrenoso garganta garra garrapatas gaseosa gaseoso gases gastrica gastricas
+gastrico gastrina gastritis gastroduodenitis gastroenteritis gastroenteropatia gastroesofagicas gastroesofagico
+gastrointestinal gastrointestinales gastrosquisis gastrostomia gastroyeyunal gatillo gato gemelar gemelo gemelos
+general generales generalizada generalizado generalizados genero geneticas genetico geniculada genital genitales
+genitourinaria genitourinarias genitourinario genitourinarios geografica geotricosis gestacion gestacional giardiasis
+gigante gigantes gigantismo ginecologico gingival gingivitis gingivoestomatitis glande glandula glandulas glaucoma
+glaucomas glicina glicoles global globo globulina glomerular glomerulares glomerulonefritis glositis glosodinia
+glosofaringeo glotis glucagon glucocorticoides glucogeno glucoliticas gluconeogenesis glucoproteinas glucosa
+glucosaminoglicanos glucosidos glucosuria glutation gluteo gluteos gnatostomiasis goce golpe goma gonartrosis
+gonococica gonococicas gonococos gonorrea gordo gota gotas gotosa grado grafito gramnegativas gramnegativos gran
+grande grandes granjero granuloma granulomatosa granulomatosis granulomatoso granulomatosos granulosus grasa grasas
+grasos grave graves gravidica gravido gravis gripe grueso grupo gusto guttata habilidades habitos habitual
+habitualmente habla hace hacia haemophilus halitosis hallazgo hallazgos hallux halogenados hambre hantavirus
+heamatobium hebefrenica hechos helicobacter helmintiasis helmintos hemangioma hemartrosis hematemesis hematocolpos
+hematogena hematogenas hematologicas hematologico hematologicos hematoma hematometra hematopoyetico hematopoyeticos
+hematosalpinx hematuria hemifacial hemiplejia hemiplejica hemisferico hemisferio hemofagocitica hemofagocitico
+hemofilica hemofilos hemoglobina hemoglobinopatia hemoglobinopatias hemoglobinuria hemolisis hemolitica hemoliticas
+hemolitico hemoneumotorax hemopericardio hemoperitoneo hemoptisis hemorragia hemorragias hemorragica hemorragicas
+hemorragico hemorroides hemotorax hendido hendidura hendiduras hepatica hepaticas hepatico hepaticos hepatitis
+hepatoblastoma hepatoesplenico hepatomegalia hepatorrenal herbicidas hereditaria hereditarias hereditario hereditarios
+heredofamiliar herida heridas hermafrodita hermafroditismo hermanos hernia hernias heroina herpes herpetica herpeticas
+herpetico herpetiforme herradura heterocigotos heterocromatina heteroforia heterotropia heterotropias hiatal
+hidantoina hidatiforme hidradenitis hidrartrosis hidrocarburos hidrocefalia hidrocefalico hidrocefalo hidrocefalos
+hidrocele hidroceles hidrogeno hidrolitico hidromielia hidronefrosis hidropesia hidroureter hidroxiapatita
+hidroxilisina hierro hifema higado higiene himen himenolepiasis hiperactividad hiperactivo hiperaldosteronismo
+hiperalimentacion hipercarotinemia hipercementosis hipercinetico hipercineticos hipercolesterolemia hiperemesis
+hipereosinofilico hiperesplenismo hiperestesia hiperestimulacion hiperfagia hiperfenilalaninemias hiperfuncion
+hiperfunciones hipergammaglobulinemia hiperglicemia hipergliceridemia hiperhidrosis hiperinmunoglobulina
+hiperinmunoglobulinemia hiperlipidemia hipermetropia hipermovilidad hipernasalidad hipernatremia hiperosmolaridad
+hiperostosis hiperparatiroidismo hiperpigmentacion hiperplasia hiperpotasemia hiperprolactinemia hiperqueratosis
+hiperquilomicronemia hipersecrecion hipersecreciones hipersensibilidad hipersomnio hipersomnios hipertelorismo
+hipertension hipertensiones hipertensiva hipertensivos hipertermia hipertiroidea hipertiroidismo hipertonia
+hipertonicas hipertricosis hipertrofia hipertrofica hipertroficas hipertrofico hipertroficos hiperuricemia
+hiperventilacion hipervitaminosis hipnotico hipnoticos hipo hipoacusia hipoacusias hipoalimentacion hipocalcemia
+hipocondriaco hipoesplenismo hipoestesia hipofaringe hipofaringea hipofisario hipofisis hipofuncion hipogalactia
+hipogammaglobulinemia hipoglicemia hipoglicemias hipoglicemico hipogloso hipoglucemiantes hipoinsulinemia
+hipomagnesemia hipomania hipomaniaco hiponasalidad hiponatremia hipoparatiroidismo hipopituitarismo hipoplasia
+hipoplasicas hipopotasmia hiposmolaridad hipospadias hipostatica hipotalamica hipotension hipotermia hipotermias
+hipotiroidismo hipotiroidismos hipotonia hipoventilacion hipovolemico hipoxia hipoxico hirsutismo hirudiniasis
+histamina histerectomia histiocitico histiociticos histiocitos histiocitosis histocompatibilidad histologica
+histologicamente histologico histologicos histoplasmosis historia histrionico hogar holoprosencefalia hombre hombro
+hombros homologos hongos horario horas hormona hormonal hormonas hospital hostilidad hostilidades hubo hueco
+huesecillos hueso huesos huesped huevo humana humanas humano humanus humero humidificador humo humor humos hurto
+ictericia icterohemorragica ictiosiforme ictiosis ideas identidad identificado identificados idiopatica idiopaticas
+idiopatico idiopaticos igne ileo ileon ileostomia iliaca iliaco iliacos imagen imbricada imbricata iminostilbenos
+impactado impactados imperfecta imperforado impetiginizacion impetigo implantado implantados implante implantes
+importado impotencia impulso impulsos inaccesible inaccesibles inadaptacion inadecuada inadecuadas inadecuado
+inadecuados inapropiada inapropiadas inapropiados incapacidades incapacitantes incidental incierto incipiente
+incisional incluida incluido incluidos inclusive incluyendo incompatibilidad incompatible incompetencia incompleta
+incompleto incontinencia incontinencias incoordinadas incremento incumplimiento indebida independientes indeterminada
+indeterminado indiferenciada indiferenciado indirecta individuo individuos induccion inducida inducidas inducido
+inducidos induracion industrias inercia inercias inespecifica inespecificas inestabilidad inestabilidades inestable
+inexplicable infancia infantil infarto infartos infeccion infecciones infecciosa infecciosas infeccioso infecciosos
+infectado infelicidad inferior inferiores infertilidad infestacion infestaciones infiltrativos inflamacion
+inflamaciones inflamatoria inflamatorias inflamatorio inflamatorios infligida influencias influenza influenzae
+informado infrarrotuliano infratentorial infundibulo infusion ingerida ingeridas ingeridos ingesta ingestion ingresos
+inguinal ingurgitacion inhalacion inhiben inhibida inhibidor inhibidores iniciacion inicial iniciales inicio
+iniencefalia injerto injertos inmaturidad inmediatamente inmediatas inmersion inmovilidad inmune inmunidad inmunitario
+inmunizacion inmunodeficiencia inmunodeficiencias inmunoglobulina inmunoglobulinas inmunologicas inmunologico
+inmunologicos inmunoproliferativa inmunoproliferativas inmunorreguladores inmunosupresoras inmunoterapia innominada
+inocentes inorganica inorganicas inorganicos inquietud inquilinos insecticidas inseminacion insercion insipida
+insociable insolacion insomnio insomnios instantanea institucion instituciones instruccion instrumental insuficiencia
+insuficiencias insuficiente insuficientemente insuficientes insulina integrantes intemperie intencional
+intencionalmente intento intentos intercostal intercostales interdigital interespinosa interfalangica interfalangicos
+intermedias intermenstrual intermitente interna interno internos internuclear intersticial intersticiales intertrigo
+intervenciones intervertebral intervertebrales intestinal intestinales intestino intestinos intolerancia intoxicacion
+intoxicaciones intraabdominal intraabdominales intraamniotica intracanalicular intracardiaca intracerebral
+intracraneal intracraneales intraencefalica intraencefalicas intraesfinteriano intrahepaticas intrahepaticos
+intramural intraocular intraoculares intraparto intrarraquidea intrarraquideo intratable intratoracico intratoracicos
+intrauterina intrauterinas intrauterino intrauterinos intravascular intravenosos intraventricular intrinseco
+intrinsecos introduccion intubacion inusualmente invaginacion invasiva inversion inversus investigacion involucran
+involuntarios inyeccion ionizante iridociclitis irradiacion irregular irregulares irrestricta irritabilidad irritable
+irritantes irritativa isoinmunizacion isomerismo isosporiasis isquemia isquemias isquemica isquemico isquiorrectal
+istmo izquierda izquierdo jabones japonesa japonicum jarabe jefe jirovecii joven juego juvenil juveniles kernicterus
+klebsiella kwashiorkor laberintitis laberinto labial labilidad labio labios laboratorio laceracion laceraciones
+lacrimogeno lactamicos lactancia lactantes lactasa lactica lactosa lacunar lacunares lado lagoftalmos lagrimal
+lagrimales lambliasis lamelar langosta lanuginosa larga largo largos laringe laringea laringeo laringitis laringocele
+laringofaringitis laringomalacia laringotraqueitis larva lata latente lateral laterales latido laxa laxantes leche
+lectura legales legionarios leiomioma leishmaniasis lengua lenguaje lentes lentitud leporino lepra lepromatosa
+leptospirosis lesion lesiones letal leucemia leucemias leucocitos leucodermia leucoencefalitis leucoencefalopatia
+leucoma leucomalacia leuconiquia leucoplasia leve leves levocardia liberacion licencia licor ligada ligamento
+ligamentos limitacion limitada limitadas limitado limitrofe linea lineal lineas linfadenitis linfadenopatia
+linfangioma linfangitis linfatico linfaticos linfedema linfoblastica linfoblastico linfocitica linfocitico linfocito
+linfocitopenia linfocitos linfocutanea linfogranuloma linfohistiocitosis linfoide linfoides linfoma linfomas
+linfonodular linfoproliferativos linfotropico lingual linguales lino lipidica lipidos lipodistrofia lipofuscinosis
+lipoide lipomatosis lipomatoso lipoproteinas liquen liquenes liquenoide liquido liquidos lisergico lisina lisis lisos
+lisosomales listeriana listeriosis livedoide llevaron loaiasis lobar lobomicosis lobulado lobular lobulo lobulos local
+locales localizaciones localizada localizadas localizado localizados longitud longitudinal lordosis lugar lumbago
+lumbar lumbares lumbosacra lumbosacro lupus luxacion luxaciones macrocefalia macroftalmia macroglobulinemia
+macroglosia macrolidos macroqueilia macrostomia macrotia macula maculosa maculosas madre maduracion maduras maestros
+magnesio magnetico mala malabsorcion malar malaria malariae malayi maleolo malestar malformacion malformaciones
+maligna malignas maligno malignos maloclusion malta maltrato mama mamaria mamarias mamario mancha manchas mandibula
+manganeso manguito mania maniaco maniacos manifestaciones manipulacion manipulador mano manos mansoneliasis mansoni
+mantenimiento manto maquina maquinas marasmatico marasmo marcadas marcador marcadora marcadores marcapaso marcas
+marcha mareo marginado marginal marginales marinos mariscos martillo masa masculino masculinos masiva mastitis
+mastocitos mastocitosis mastodinia mastoidectomia mastoides mastoiditis mastopatia materna maternas materno maternos
+maxilar maxilares maxilobasilar maxilofacial mayor mayores mecanica mecanico mecanismo meconial meconio media mediana
+mediano medias mediastinal mediastino medica medicaciones medicamento medicamentos medicas medicinal medico medicos
+medida medidas medio medios medir medula medular megacarioblastica megacolon megaesofago megalencefalia
+megaloblasticas megaloureter megavitamina meiotica mejilla mejorar melanina melanocitico melanodermica melanoma melena
+melioidosis melitensis mellitus membrana membranas membranosa mencion mencionadas meningeo meninges meningismo
+meningitis meningococemia meningococica meningococo meningoencefalitis meningomielitis menisco meniscos menopausia
+menopausico menopausicos menor menos menstruacion menstruaciones menstrual mental mentales menton meralgia mercurio
+mesangial mesangiocapilar mesenterica mesentericas mesentericos mesotelial mesotelioma metabolica metabolicas
+metabolico metabolicos metabolismo metacarpiano metacarpianos metacarpofalangica metadona metafisaria
+metahemoglobinemia metahemoglobinemias metal metales metaneumovirus metanol metatarsalgia metatarso metatarsus
+meticilina metodos mialgia miasis miastenia miastenicos miccion micetoma micobacteria micobacterias micoplasma micosis
+micotoxinas microangiopatia microbiologico microbiologicos microcefalia microftalmia micromelico microorganismo
+microorganismos microqueilia microscopica microscopico microstomia microtia mielinolisis mielitis mieloblastica
+mielodisplasica mielodisplasico mielodisplasicos mielofibrosis mieloide mieloides mieloma mielomatosis mielomonocitica
+mielopatia mielopatias mieloproliferativa miembro miembros migrans migratoria migraña migrañas migrañoso miliar
+miliares miliaria mineral minerales mineralocorticoides mineros minima minimo miocardica miocardio miocarditis
+mioclonia mioglobinuria miometrio miopatia miopatias miopia mioquimia miositis miotonicos mirabilis mirada miringitis
+mitocondrica mitotica mitral mixedema mixedematoso mixta mixtas mixto mixtos moco moderada moderado modificacion modo
+mola molar molibdeno molusco moniliforme monitoreo monoaminoxidasa monoartritis monoblastica monocitica monociticas
+monoclonal monocular mononeuritis mononeuropatia mononeuropatias mononucleosis monoplejia monos monosomia monostotica
+monoxido morbilidad mordedura morfea morfologica morfologicas morgagnian morganii mortal mortalidad mosaico mosquito
+mosquitos moteados motivos motor motora motoras motores motriz movilidad movimiento movimientos mucinosa mucinosis
+mucocele mucocutanea mucocutaneo mucoide mucopolisacaridosis mucopurulenta mucormicosis mucosa mucosas mucositis
+muermo muerte muerto muertos muesca muestras mujer multifocal multiforme multiformes multilinaje multilocularis
+multinodular multiparidad multiple multiples multisistemica multisistemico muscular musculares musculo musculocutaneo
+musculoesqueleticos musculos muslo mutilacion mutilante mutismo muñeca muñon mycoplasma nacer nacido nacidos
+nacimiento nacimientos naegleriasis nalgas narcolepsia narcotico narcoticos nariz nasal nasales nasofaringe
+nasofaringea nasofrontal naturales nausea navicular necatoriasis necesidad necesitado necrobiosis necrolisis necrosis
+necrotizante necrotizantes nefritico nefritis nefrogena nefropatia nefrotico negativa negativas negativo negativos
+negligencia negra neonatal neonatales neoplasica neoplasicas neoplasico neovascularizacion nervio nervios nerviosa
+nerviosas nerviosismo nervioso nerviosos neumocistosis neumococica neumoconiosis neumomediastino neumonia neumonias
+neumonica neumonitis neumopericardio neumotorax neural neuralgia neuralgica neurastenia neuritis neurofibromatosis
+neurogenico neuroleptico neurolepticos neurologicas neurologico neuroma neuromielitis neuromiopatia neuromuscular
+neuromusculares neuronal neuronales neuronas neuronitis neuropatia neuropatias neuropatica neurosensorial neurosifilis
+neurotico neuroticos neutrofila neutrofilos neutropenia nevo niacina nicotina nictameral nigricans ningun nistagmo
+nitido nitricos nitroderivados nitrogeno nitroglicerina nivel niveles niñez niño niños nocardiosis nociva nocivas
+nocivo nocturna nocturnos nodal nodular nodulo nodulos nombre normal normales normalmente notada nuca nuclear nucleos
+nucleotidos nudosa nudoso nulo numero numular nutricion nutricional nutricionales nyong obesidad oblicua obliterante
+observacion obsesivas obsesivo obsesivos obstetrica obstetricas obstetrico obstetricos obstruccion obstrucciones
+obstructiva obstructivas obstructivo obstructivos obstruido obtencion ocasionada ocasionadas occipital oclusion
+oclusiones oclusiva ocular oculares oculoglandular oculomaxilar oculopatia oculta ocupa ocupacional ocurre
+odontoclasia odontogenicos odontologico oeste ofiasis oftalmicas oftalmologicas oftalmoplejia oido oidos ojos
+olecranon olfato olfatorio oligohidramnios oligomenorrea oliguria omoplato oncocercosis onfalitis onicogriposis
+onicolisis ooforitis opacidad opacidades operacion operatoria opiaceas opiaceos opio opistorquiasis oportunistas
+opositor optica opticas optico opticoseptal oral orales orbita orbitario oreja organica organico organicos organismo
+organismos organo organofosforados organos orgasmica orientacion orificio orificios origen origina originada
+originadas originado originados orina ornitina ornitofilo orofaringe orquiepididimitis orquitis ortodoncico ortografia
+ortopedia ortopedico ortopedicos ortopoxvirus ortoptico ortostatica orzuelo oscurecen osea oseas oseo oseos
+osificacion osificaciones osificante osmoticos osteitis osteo osteoartropatias osteocondritis osteocondrodisplasia
+osteocondrodisplasias osteocondropatia osteocondropatias osteocondrosis osteodistrofia osteofito osteogenesis
+osteolisis osteomalacia osteomalacias osteomielitis osteomielofibrosis osteomuscular osteomusculares osteonecrosis
+osteopatia osteopetrosis osteoporosis otalgia oticos otitico otitis otorragia otorrea otorrinolaringologicas
+otosclerosis ototoxica otra otras otro otros oval ovale ovarica ovaricas ovarico ovaricos ovario ovarios ovulacion
+oxazolidina oxidos oxitocicas pabellon paciente padres paladar paliativa palidez palindromico palmar palpebral
+palpitaciones paludismo paludismos pancolitis pancreas pancreatica pancreatico pancreatitis pandemico panencefalitis
+panico paniculitis panlobular panmielosis pansinusitis papilar papilas papiledema papilomatosas papilomavirus
+papiraceo papular papulas papuloescamoso papuloescamosos paquete paquidermoperiostosis paquipleuritis para
+paraaminofenol paracoccidioidomicosis paraestomal parafaringeo parafimosis parafolicular parageusia paragonimiasis
+parahaemolyticus parainfluenza paralisis paralitica paraliticas paralitico paraliticos parametrio parametritis
+paranasal paranasales paraneoplasica paranoide parapertussis paraplejia paraplejico parapsoriasis parasimpaticoliticos
+parasimpaticomimeticos parasitaria parasitarias parasitologicamente parasitos parasitosis paratifoidea paratiroides
+parauretrales parcial parciales pared pareja parestesia parestesica parietal parkinsoniana parkinsonismo paro parosmia
+parotida parotiditis paroxistica paroxistico parpado parpados parte partes participacion parto partos parvovirus pasa
+pasiva paso pasteurelosis patetico patologica patologico patron pauciarticular pañal peces pecho pediculo pediculosis
+pedis pedofilia pedunculo pelagra peligro peliosis pelo pelviana pelvianas pelviano pelvianos pelvica pelvicas pelvico
+pelvicos pelviperitoneo pelviperitonitis pelvis pendulo pene peneana penetran penetrante penfigo penfigoide
+penfigoides penfigos penicilina penicilinas penicilosis penoscrotal pensamientos peptica pequeñas pequeño percepciones
+percibidas perdida perdidas perdurable perdurables perforacion perforaciones perforante perfringens periamigdalino
+perianal periapical periartritis peribucal pericardico pericardio pericarditis pericervical pericondritis periferica
+perifericas periferico perifericos perifoliculitis perimenopausico perimenopausicos perinatal perinatales perineal
+perineo periocular periodica periodo periodontal periodontales periodontitis periodonto periodontosis periostitis
+perirrenal peristalsis peritoneales peritoneo peritonitis periuretral periventriculares permeable pero perone peronea
+peroneal peroneo peroxidasa persecucion persistencia persistente persistentes persona personal personales personalidad
+personas pertrocanteriana perturbacion pertussis pesada pesadillas pesados pescado pescados peso pesquisa pesquisas
+peste pesticidas petroleo petrositis pezon phthiriasis pica piedra piel pielonefritis piemica pierna piernas pies
+pigmentacion pigmentaciones pigmentada pigmentaria pigmentoso pilaris pilonidal pilorica pilorico piloro pilosa pineal
+pinta pinturas pinza pioderma piogena piogeno piojos pionefrosis piotorax pirazolona pirexia piridoxina piriforme
+pirimidinas piromania piruvato piso pitiriasis placa placas placenta placentaria placentarios plagiocefalia plaguicida
+plaguicidas plana plano planos planta plantar plantas planus plaquetas plasmatica plasmaticas plasmocitoma plasmodios
+plastica plasticas plegada pleura pleural pleuresia plexo plexos pliegue plomo pluriglandular pneumoniae pobre pobreza
+podalica poiquilodermia polen poli poliangiitis poliarteritis poliartritis poliartropatia poliartrosis policitemia
+policlonal policondritis polidactilia polidipsia polifagia poliglandular poliglandulares polihidramnios polimialgia
+polimiositis polimorfa polimorfo polimorfonucleares polineuropatia polineuropatias polio poliomielitis poliostotica
+poliploidia polipo polipoide polipos poliquistico polisindactilia politicos politriquia poliuria polo polvo polvos
+ponfolix pontina poplitea popliteo porcion porciones porfiria porfirias porta portador portal posesion posicion
+positivo positivos postcardiotomia postcirugia postcoito postcolecistectomia postconcusional postcontacto
+postcricoidea postdisenterica postencefalitico posterior posteriores postermino posteruptivos postesquizofrenica
+posthemorragica postherpes postinfeccion postinfecciosa postinfecciosas postinfeccioso postinflamatoria
+postinmunizacion postlaminectomia postmastectomia postmeningococica postmenopausica postooforectomia postoperatoria
+postoperatorias postparto postpolio postquirurgica postquirurgicos postradiacion postraslacional postraumatica
+postraumaticas postraumatico postrombotico postura postural postviral potable potasio potencial potencialmente
+preauricular precerebral precerebrales precipitado precoces precordial precoz predominantemente predominio
+preeclampsia preempleo preexcitacion preexistente preferencia prematura prematuridad prematuro prematuros
+premenopausico premenstrual prenatal prenatales preocupacion preocupaciones preparaciones preparatoria preparatorios
+prepucio prerrotulianas presbiacusia presbicia presencia presenil presentacion presentaciones presente presentes
+presion presiones prestador presunta presuntas pretermino previa previo priapismo primaria primariamente primarias
+primario primarios primavero primer primera primigesta principal principalmente prision privacion problema problemas
+procedencia procedimiento procedimientos procreacion proctitis produccion producen producto productos profilactica
+profilacticas profunda profundas profundo profundos progestogenos programa progresiva progresivo prolapso prolapsos
+proliferativa proliferativas prolinfocitica prolongacion prolongadas prolongado prometafase promielocitica prominencia
+prominente pronunciacion propanol propia propias propios proporcionar propositos prostata prostatitis prostatocistitis
+protectores proteicocalorica proteinas proteinuria protesica protesico protesicos protesis proteus protozarios
+protozoarios protrusion prowazekii prueba pruebas prurigo prurigos prurito pruritos pseudocoxalgia
+pseudohipoparatiroidismo pseudomonas psicoactivas psicodislepticos psicoestimulantes psicologicas psicologico
+psicologicos psicosexual psicosis psicosociales psicoterapia psicotico psicoticos psicotropica psicotropicas
+psicotropicos psiquiatrica psiquiatrico psittaci psoas psoriasica psoriasicas psoriasis pterigion pubertad pubis puede
+puerperal puerperales puerperio pulga pulgar pulmon pulmonar pulmonares pulmones pulpa pulpar pulpitis puncion
+punctata pupilar pupilares pura purinas purinonucleosida puro purpura purpuras purpurica purulenta pustulosa
+pustulosis pylori quelantes queloide quemadura quemaduras queratitis queratoconjuntivitis queratocono queratoderma
+queratodermia queratoliticos queratomalacia queratopatia queratoplasticos queratosis quiasma quien quilla quilotorax
+quiluria quimera quimica quimicas quimicos quimioterapia quinolonas quinta quirurgica quirurgico quiste quistes
+quistica quisticas quistico rabia racimos radiacion radial radicular radiculopatia radio radiodermatitis radiologico
+radioterapia raices raiz rama ramificada rapidamente rapido raquideas raquitismo rasgo rasgos rasguño rata rayo razon
+razones reabsorcion reaccion reacciones reactiva reactivas realidad realizada realizado reborde recepcion receptor
+recesivo receta rechazo recidivante recien reclutamiento reconstitucion recrudescente rectal recto rectocele
+rectosigmoidea rectosigmoiditis rectovaginal recurrente recurrentes redondo reduccion reducida redundante reemplazado
+reemplazos reentrada refleja reflejos reflujo refraccion refractaria regimen region regional regiones regulacion
+regular regurgitacion regurgitado rehabilitacion reinsercion reinsertadas relacion relacionada relacionadas
+relacionado relacionados relajacion relajantes relativos reloj remision renal renales rendimiento renovascular
+reordenamiento reordenamientos reovirus reparacion repeticion reprobacion reproductiva reptiles requiere resfriado
+reside residenciales residentes residual residuales resistencia respiracion respirador respirar respiratoria
+respiratorias respiratorio respiratorios respuesta restrictivas resucitacion resulta resultados resultante resultantes
+retardada retardo retencion retenida retenido reticulada reticular reticuloide retiforme retina retiniana retinianas
+retinianos retinopatia retinopatias retinosquisis retraccion retrasado retraso retrobulbar retrofaringeo retrograda
+retromolar retroperitoneo retrovirus reumatica reumaticas reumatico reumaticos reumatismo reumatoide reumatoidea
+reumatoideas reumatoides rhesus rhodesiense riboflavina rickettsii rickettsiosis rico riesgo rifamicinas rigidez
+rigidus rinitis rinocerebral rinofaringitis rinofima rinosporidiosis rinovirus ritmo ritual rituales rivalidad riñon
+rodenticidas rodilla roja rojo romboidal romboidea rosacea rosaceas rosada rotacion rotatorio rotavirus rotula
+rotuliana rotulofemorales rubeola rubor rubra ruedas ruido rumiacion rumiaciones ruptura rusa rutina sabañon saco
+sacra sacro sacrococcigea sacrococcigeos sacroiliaca sacroiliitis sadomasoquismo safena saginata sales salicilatos
+salinos salival salivales salpingitis salpullido salud saludable salvaje sana sangre sanguinea sanguineo sanguineos
+sanos sarampion sarcoidosis sarcoma sarcomas saturnina sean seborrea seborreica seborreicas seca seco secrecion
+secuelas secuestro secundaria secundarias secundario sedantes seduccion segmental segmentarias segmento seguimiento
+segunda segundo seguridad seguros selectiva selenio selvagem selvatica semanas semejantes seminal seminales senil
+seniles senilidad seno senos sensaciones sensibilidad sensibilizacion sensitivo sensorial sentidos separacion sepsis
+septal septica septico serie serologica seronegativa seropositiva seropositivas serosa seroso serpiente serpiginosa
+servicio servicios sesion seudo seudoartrosis seudofoliculitis seudohermafroditismo seudopelada seudoquiste
+seudosarcomatosa severa severo sexo sexta sexual sexuales shigelosis sialadenitis sialolitiasis siameses siberica
+sideroblastica sideroblasticas sideroblastos sideropenica siderosis sifilis sifilitica sifon sigmoide significado
+significativo signos silbido silente silice silla simbolicas similar similares simios simpatico simpaticos simple
+simples simulacion simulador sincicial sincitial sincope sindactilia sindrome sindromes sinequias sinfisis singamiasis
+sinovia sinovial sinoviales sinovitis sinteticos sintomas sintomatica sintomaticas sintomatico sintomaticos sinusal
+sinusitis siringobulbia siringomielia sistema sistemas sistemica sistemicamente sistemicas sistemico sistemicos sitio
+sitios situ situacion situs sobre sobrecarga sobrepeso sobreproteccion sociable social sociales sodio sola solamente
+solar solares solicitado solicitud solidos solitario solium solo somatica somatizacion somatomorfa somatomorfo
+somatomorfos somnolencia sonambulismo sonidos sonnei soplo soplos sordera sordomudez sospecha sosten sostenimiento
+staphylococcus streptococcus subaguda subagudas subagudo subaortica subaponeurotica subaracnoidea subaracnoideas
+subclases subclavia subclinico subcorneal subcortical subcutanea subcutaneo subdural subendocardico suberosis
+subglotica subinvolucion subita subito subjetivas sublingual sublinguales subluxacion subluxaciones submaxilar
+submucosa submucoso subpoblaciones subsecuente subseroso subtrocanteriana succedaneum succinamidas sucesos sudoriparo
+sudoriparos suelo suero sueño sufrimiento suis sulfonamidas sulfuro sumergidos sumersion suministro superficial
+superficiales superficie superinfeccion superior superiores supernumeraria supernumerario supernumerarios superpuesta
+superpuesto superpuestos supervision suplementarios supraglotica suprahioidea supranuclear suprarrenal suprarrenales
+supratentorial supraventricular supresion supresiones supurativa supurativas suspicacia sustancia sustancias
+sustitutos sutura suturas tabaco tabaquismo tabique tabiques talasemia talasemias talasemico talco talipes talla tallo
+tamaño tanatoforico tanto tapon taquicardia taquipnea tardia tardias tardio tarso tartamudez tejido tejidos
+telangiectasia telogena temblor teme temperatura temporal temporomandibular temporomaxilar temprana temprano tendencia
+tendinitis tendinosa tendinosas tendinoso tendinosos tendon tendones tenesmo teniasis teno tenosinovitis tension
+tensor tentorial terapeutica terapeutico terapeuticos terapia terapias tercer tercera tercero tercio tercios
+terminacion termino terrores terrorismo testicular testiculares testiculo testiculos tetania tetanos tetraciclicos
+tetraciclinas tetracloroetileno tetracloruro tetralogia textura tiamina tibia tibial tics tiempo tifoidea tifus timo
+timori timpanica timpano timpanosclerosis tinnitus tioxantenicos tipico tipo tipos tiroidea tiroideas tiroideo
+tiroides tiroiditis tirosina tirosinemia tirotoxica tirotoxicosis tisular titulacion tiña tobillo todos tofacea
+tolerancia tomadas tono topicamente topicos toracica toracico toracicos toracoabdominal toracogenica torax torcedura
+torceduras tormenta torsion torticolis total toxica toxicas toxico toxicos toxinas toxoplasma toxoplasmosis
+trabajadores trabajo traccion tracoma tracto trance transaminasas transepidermica transexualismo transferencia
+transfusion transiciones transitoria transitorias transitorio transitorios translocacion transmisibles transmision
+transmitida transmitidas transmitido transmural transporte transposicion transversa transverso transvestismo traquea
+traqueitis traqueobronquial traqueoesofagica traqueomalacia traqueostomia trascobalamina trasplantado trasplantados
+trasplante trastorno trastornos tratamiento tratamientos trauma traumas traumatica traumaticas traumatico traumaticos
+traumatismo traumatismos trayecto trematodos tres triauricular triceps triciclicos tricloroetileno tricodermico
+tricoestrongiliasis tricomoniasis tricorrexis tricotilomania tricuriasis tricuspide trifascicular trigemino trigonitis
+trigono trincheras tripanosomiasis triple triploidia triquiasis triquinosis trisomia trisomias trocanter
+tromboangeitis trombocitopenia trombocitopenias trombocitopenica trombocitopenicas trombofilia tromboflebitis
+trombosis trombotica trompa tronco tropical tsutsugamushi tubarico tuberculina tuberculoide tuberculoma tuberculosa
+tuberculosis tuberculoso tuberculosos tuberosa tubo tuboplastia tubotimpanica tubular tubulointersticial
+tubulointersticiales tularemia tumefaccion tumor tumoral tumores tunel tungiasis tunica typhi ulcera ulceracion
+ulceras ulcerativa ulcerativas ulceroglandular uleritematosa ultrasonico ultrasonido ultravioleta umbilical
+umbilicales ungueal unicas unico unicorne unicos unifocal unilateral union unisistemica universal uraco urbana urea
+uremia uremico ureter ureteral uretero uretra uretral uretrales uretritis uretrocele urico urinaria urinarias urinario
+urinarios urogenital urogenitales uropatia uropatias urticaria urticarias usados usando uterina uterinas uterino
+uterinos utero uterovaginal uvula uñas vaca vacaciones vacuna vacunas vagina vaginal vaginales vaginismo vaginitis
+vago vaina valecula valgo valgus valvula valvular valvulares valvulas vanadio vancomicina vapeo vapores variable
+variables variacion variantes varicela varices varicosas varioliforme varo varon varus vasa vascular vasculares
+vasculitis vasculopatia vasculopatias vaso vasodilatadores vasomotora vasoplastia vasos vecinos vegetante vejiga
+vellonodular vellosas velocidad vena venas veneno venenoso venenosos venerea venereas venereo venezolana veno venosa
+venosas venoso venosos ventana ventilacion ventosa ventral ventrales ventricular ventriculo ventriculoarterial
+ventriculos verbosidad verdadero verrugas versicolor vertebra vertebral vertebrales vertebras vertebro vertical
+vertice vertiginosos vertigo vertigos vesical vesico vesicointestinal vesicoureteral vesicovaginal vesicula vesicular
+vesiculas vestibular vestibulo viable vias vibracion vibratoria vibrio victima vida vigilancia vigilia vinculacion
+violacion violencia viral virales virica viricas viruela virus visceral viscosidad visible visibles vision visual
+visuales vital vitamina vitaminas vitiligo vitreas vitreo vitro vivax vive vivienda vivo vivos vocacional vocal
+vocales volatiles volumen volvulo vomito vomitos voyeurismo vulgar vulnificus vulva vulvar vulvitis vulvovaginal
+vulvovaginitis warfarina welchii xantelasma xenogenica xeroderma xeroftalmicas xerosis yatrogenica yersiniosis yeyuno
+yodo yugular zambo zinc zona zoonotica zoonoticas zoonotico zoster

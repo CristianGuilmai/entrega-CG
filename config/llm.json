@@ -1,0 +1,8 @@
+{
+  "url": "http://127.0.0.1:11434",
+  "modelo": "gemma4:12b",
+  "candidatos": ["gemma4:12b", "medgemma2:e4b", "ministral-3:8b"],
+  "opciones": {"temperature": 0, "seed": 42, "num_ctx": 4096, "num_predict": 900},
+  "keep_alive": "15m",
+  "timeout_s": 600
+}

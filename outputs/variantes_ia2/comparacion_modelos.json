@@ -1,0 +1,263 @@
+{
+  "modelos": [
+    {
+      "criterios_modelo": {
+        "aciertos": 48,
+        "n": 49,
+        "por_criterio": {
+          "diagnostico": 7,
+          "edad": 6,
+          "embarazo": 7,
+          "hba1c": 7,
+          "insulina": 7,
+          "otro_estudio": 7,
+          "renal": 7
+        }
+      },
+      "digest": [
+        "6114515d63c17436a7c0417d82820ac65ad643e2806c5a3c89cb62846436ed0b"
+      ],
+      "doble": {
+        "aciertos": 3,
+        "candidatos_perdidos": [],
+        "costo_ponderado": 4,
+        "errores": [
+          {
+            "nota_id": "VAR-001",
+            "predicho": "revisar",
+            "real": "no_candidato"
+          },
+          {
+            "nota_id": "VAR-002",
+            "predicho": "revisar",
+            "real": "no_candidato"
+          },
+          {
+            "nota_id": "VAR-003",
+            "predicho": "revisar",
+            "real": "no_candidato"
+          },
+          {
+            "nota_id": "VAR-005",
+            "predicho": "revisar",
+            "real": "candidato"
+          }
+        ],
+        "n": 7
+      },
+      "lecturas_descartadas": 0,
+      "modelo": "gemma4:12b",
+      "ollama": [
+        "0.40.25"
+      ],
+      "respuestas_invalidas": 0,
+      "segundos": {
+        "mediana": 5.29,
+        "notas": 7,
+        "p90": 15.49,
+        "total": 47.3
+      },
+      "solo_modelo": {
+        "aciertos": 6,
+        "candidatos_perdidos": [],
+        "costo_ponderado": 1,
+        "errores": [
+          {
+            "nota_id": "VAR-005",
+            "predicho": "revisar",
+            "real": "candidato"
+          }
+        ],
+        "f1_macro": 0.619,
+        "n": 7
+      },
+      "vias": {
+        "coinciden": 44,
+        "completa_modelo": 2,
+        "discrepan": 0,
+        "modelo_no_descarta_solo": 3,
+        "solo_reglas": 0
+      }
+    },
+    {
+      "criterios_modelo": {
+        "aciertos": 34,
+        "n": 49,
+        "por_criterio": {
+          "diagnostico": 7,
+          "edad": 0,
+          "embarazo": 6,
+          "hba1c": 0,
+          "insulina": 7,
+          "otro_estudio": 7,
+          "renal": 7
+        }
+      },
+      "digest": [
+        "a08adf230cf205b677ec3576a29975a94e3d0d5ddf449725cd3fec9bb5a8c987"
+      ],
+      "doble": {
+        "aciertos": 3,
+        "candidatos_perdidos": [],
+        "costo_ponderado": 4,
+        "errores": [
+          {
+            "nota_id": "VAR-001",
+            "predicho": "revisar",
+            "real": "no_candidato"
+          },
+          {
+            "nota_id": "VAR-002",
+            "predicho": "revisar",
+            "real": "no_candidato"
+          },
+          {
+            "nota_id": "VAR-003",
+            "predicho": "revisar",
+            "real": "no_candidato"
+          },
+          {
+            "nota_id": "VAR-005",
+            "predicho": "revisar",
+            "real": "candidato"
+          }
+        ],
+        "n": 7
+      },
+      "lecturas_descartadas": 13,
+      "modelo": "medgemma2:e4b",
+      "ollama": [
+        "0.40.25"
+      ],
+      "respuestas_invalidas": 0,
+      "segundos": {
+        "mediana": 4.85,
+        "notas": 7,
+        "p90": 13.37,
+        "total": 42.2
+      },
+      "solo_modelo": {
+        "aciertos": 3,
+        "candidatos_perdidos": [],
+        "costo_ponderado": 4,
+        "errores": [
+          {
+            "nota_id": "VAR-004",
+            "predicho": "revisar",
+            "real": "candidato"
+          },
+          {
+            "nota_id": "VAR-005",
+            "predicho": "revisar",
+            "real": "candidato"
+          },
+          {
+            "nota_id": "VAR-006",
+            "predicho": "revisar",
+            "real": "candidato"
+          },
+          {
+            "nota_id": "VAR-007",
+            "predicho": "revisar",
+            "real": "candidato"
+          }
+        ],
+        "f1_macro": 0.3333,
+        "n": 7
+      },
+      "vias": {
+        "coinciden": 30,
+        "completa_modelo": 2,
+        "discrepan": 0,
+        "modelo_no_descarta_solo": 3,
+        "solo_reglas": 14
+      }
+    },
+    {
+      "criterios_modelo": {
+        "aciertos": 48,
+        "n": 49,
+        "por_criterio": {
+          "diagnostico": 7,
+          "edad": 6,
+          "embarazo": 7,
+          "hba1c": 7,
+          "insulina": 7,
+          "otro_estudio": 7,
+          "renal": 7
+        }
+      },
+      "digest": [
+        "1922accd5827ebe6829e536369195db25eaf664528dc66206d646ea3bb386b71"
+      ],
+      "doble": {
+        "aciertos": 3,
+        "candidatos_perdidos": [],
+        "costo_ponderado": 4,
+        "errores": [
+          {
+            "nota_id": "VAR-001",
+            "predicho": "revisar",
+            "real": "no_candidato"
+          },
+          {
+            "nota_id": "VAR-002",
+            "predicho": "revisar",
+            "real": "no_candidato"
+          },
+          {
+            "nota_id": "VAR-003",
+            "predicho": "revisar",
+            "real": "no_candidato"
+          },
+          {
+            "nota_id": "VAR-005",
+            "predicho": "revisar",
+            "real": "candidato"
+          }
+        ],
+        "n": 7
+      },
+      "lecturas_descartadas": 1,
+      "modelo": "ministral-3:8b",
+      "ollama": [
+        "0.40.25"
+      ],
+      "respuestas_invalidas": 0,
+      "segundos": {
+        "mediana": 7.43,
+        "notas": 7,
+        "p90": 14.71,
+        "total": 58.6
+      },
+      "solo_modelo": {
+        "aciertos": 6,
+        "candidatos_perdidos": [],
+        "costo_ponderado": 1,
+        "errores": [
+          {
+            "nota_id": "VAR-005",
+            "predicho": "revisar",
+            "real": "candidato"
+          }
+        ],
+        "f1_macro": 0.619,
+        "n": 7
+      },
+      "vias": {
+        "coinciden": 44,
+        "completa_modelo": 2,
+        "discrepan": 0,
+        "modelo_no_descarta_solo": 3,
+        "solo_reglas": 0
+      }
+    }
+  ],
+  "n_etiquetadas": 7,
+  "ranking": [
+    "gemma4:12b",
+    "ministral-3:8b",
+    "medgemma2:e4b"
+  ],
+  "version_prompt": "8053bac27308"
+}

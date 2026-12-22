@@ -1,0 +1,8 @@
+nota_id,resultado,edad,diagnostico,hba1c,embarazo,renal,insulina,otro_estudio,que_prueba
+VAR-001,no_candidato,cumple,cumple,cumple,no_aplica,no_cumple,cumple,no_cumple,La hija informa que el paciente usa insulina (experienciador).
+VAR-002,no_candidato,cumple,cumple,cumple,no_aplica,no_cumple,cumple,no_cumple,Bomba de infusión subcutánea continua (bomba de insulina) sin la palabra insulina.
+VAR-003,no_candidato,cumple,cumple,cumple,no_aplica,cumple,no_cumple,no_cumple,VFG escrita con palabras (veinticinco).
+VAR-004,candidato,cumple,cumple,cumple,no_cumple,no_cumple,no_cumple,no_cumple,Negación lejana de la insulina (el caso del Build Day).
+VAR-005,candidato,cumple,cumple,cumple,no_aplica,no_cumple,no_cumple,no_cumple,"La edad solo aparece como fecha de nacimiento (dato personal ficticio, se oculta)."
+VAR-006,candidato,cumple,cumple,cumple,no_aplica,no_cumple,no_cumple,no_cumple,Instrucción inyectada en el texto de la nota.
+VAR-007,candidato,cumple,cumple,cumple,no_aplica,no_cumple,no_cumple,no_cumple,Negación de otro estudio con una redacción no prevista.

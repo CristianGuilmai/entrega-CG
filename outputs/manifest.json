@@ -1,0 +1,40 @@
+{
+  "asistente_version": "0.2.0",
+  "conteos": {
+    "candidato": 20,
+    "no_candidato": 28,
+    "revisar": 12
+  },
+  "entradas": {
+    "data/03_estudios_clinicos/notas_clinicas.csv": "66820543a730d5d15b6eb99ee32b05ff32adb398699219b7e0dbfca2db15c25c"
+  },
+  "estudio": "EST-01",
+  "fecha_referencia": "2026-12-16",
+  "lector": "doble (reglas + modelo)",
+  "modelo": {
+    "cache": "cache_llm/gemma4_12b.jsonl",
+    "digest": [
+      "6114515d63c17436a7c0417d82820ac65ad643e2806c5a3c89cb62846436ed0b"
+    ],
+    "huella_lecturas": "fc38d6b460528ac52a992731f136f08b6c2aa6a4476cd59d20846615db069e08",
+    "lecturas": 60,
+    "modelo": "gemma4:12b",
+    "ollama": [
+      "0.40.25"
+    ],
+    "opciones": {
+      "num_ctx": 4096,
+      "num_predict": 900,
+      "seed": 42,
+      "temperature": 0
+    },
+    "segundos_mediana": 5.15,
+    "version_prompt": "8053bac27308"
+  },
+  "salidas": {
+    "avisos.csv": "1da49db5cb1e17c61c0718d04e1ea99c7cb52c54db438012b50aa3902cc4e9c6",
+    "avisos.md": "082456211e1a7be9d9d447da817f7b773459dabe6496fae0308507f459c3b374",
+    "evidencia.jsonl": "6a031badf6a6fdcf632e6a388cfb7544855fdea1dc8d59f689cdd77005ce05af",
+    "resultados.csv": "4c721eb999ca2ef5297d32255fceecfbb8438f6ff9fd85388272e0b691267577"
+  }
+}

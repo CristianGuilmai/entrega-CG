@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asistente EST-01 · aviso al médico</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body data-pestana="medico">
+<header>
+  <h1>Asistente EST-01</h1>
+  <div role="tablist" aria-label="Vistas">
+    <button role="tab" id="tabMedico" data-pestana="medico" aria-controls="pMedico" aria-selected="true">Médico</button>
+    <button role="tab" id="tabFlujo" data-pestana="flujo" aria-controls="pFlujo" aria-selected="false">Cómo funciona</button>
+  </div>
+  <span id="estadoOllama"></span>
+</header>
+
+<main id="pMedico" role="tabpanel" aria-labelledby="tabMedico">
+  <aside id="bandeja" class="tarjeta" aria-label="Pacientes">
+    <button id="nueva" class="principal">＋ Nota nueva</button>
+    <label class="rotulo">Médico tratante <select id="medico"></select></label>
+    <div class="segmentos" id="filtro"><button data-v="aviso" aria-pressed="true">Con aviso</button><button data-v="sin" aria-pressed="false">Sin aviso</button></div>
+    <div class="meta" id="cuenta"></div>
+    <div id="lista"></div>
+  </aside>
+  <div>
+    <div id="anclaMedico">
+      <section id="editor" class="tarjeta" aria-label="Nota nueva" hidden>
+        <div class="fila">
+          <h2>Nota nueva</h2>
+          <select id="elegir" aria-label="Elegir un caso" style="max-width:290px"></select>
+          <button id="alAzar">🎲 Al azar</button>
+          <button id="vaciar">Escribir desde cero</button>
+          <button id="cerrarEditor">Cerrar</button>
+        </div>
+        <textarea id="texto" aria-label="Texto de la nota" placeholder="Escriba la nota como en la ficha: edad, diabetes y desde cuándo, HbA1c, VFG, insulina, embarazo si corresponde y otros estudios. Puede agregar un nombre o un teléfono para ver cómo se ocultan."></textarea>
+        <p id="queMuestra" class="meta"></p>
+        <div class="fila">
+          <label class="rotulo">Sexo biológico <select id="sexo"></select></label>
+          <button id="evaluar" class="principal">Evaluar esta nota</button>
+          <span class="meta" id="comoLee"></span>
+        </div>
+        <div id="comparacion" role="status"></div>
+      </section>
+    </div>
+    <article id="ficha" class="tarjeta" aria-label="Ficha del paciente"><p class="vacio">Leyendo las 60 notas…</p></article>
+  </div>
+</main>
+
+<main id="pFlujo" role="tabpanel" aria-labelledby="tabFlujo" hidden>
+  <div class="fila-h" id="controles">
+    <label class="rotulo">Notas <select id="fuente"></select></label>
+    <label class="rotulo">Nota <select id="nota_id" style="max-width:215px"></select></label>
+    <label class="rotulo">Modelo <select id="modelo"></select></label>
+    <label class="rotulo">Lectura
+      <select id="modo">
+        <option value="replay">desde la caché (instantáneo)</option>
+        <option value="live">en vivo con Ollama</option>
+        <option value="reglas">sin modelo (solo reglas)</option>
+      </select>
+    </label>
+    <button id="procesar" class="principal">▶ Procesar</button>
+    <button id="verEditor">✎ Nota nueva</button>
+    <span class="rotulo">Velocidad</span>
+    <span class="segmentos" id="velocidad">
+      <button data-v="paso" title="Avanza solo con ⏭ o la flecha →">Paso a paso</button>
+      <button data-v="lento">Lenta</button>
+      <button data-v="normal" class="activo">Normal</button>
+      <button data-v="rapido">Rápida</button>
+      <button data-v="instantaneo">Instantánea</button>
+    </span>
+    <button id="pausa" disabled title="Pausa (barra espaciadora)">⏸</button>
+    <button id="paso" disabled title="Siguiente etapa (flecha →)">⏭</button>
+  </div>
+  <div id="anclaFlujo"></div>
+  <section class="tarjeta" id="tArbol">
+    <h2>Árbol del flujo <span class="vivo-txt" id="espera"></span> <span class="meta" style="text-transform:none;letter-spacing:0;font-weight:400">· clic en una caja para verla en el inspector</span></h2>
+    <svg id="grafo" viewBox="0 0 1040 300" role="img" aria-label="Árbol del flujo del asistente"></svg>
+    <div class="leyenda">
+      <span style="--c:var(--a)">lector A · reglas</span>
+      <span style="--c:var(--b)">lector B · modelo local</span>
+      <span style="--c:#7f8b99">camino recorrido</span>
+      <span style="--c:#3b4754">dato personal sellado</span>
+    </div>
+  </section>
+
+  <section class="tarjeta" id="tCorazon">
+    <h2>El corazón · 7 criterios, dos lectores, una decisión</h2>
+    <div id="corazon">
+      <div class="rama" id="ramaInclusion"><h3>Inclusión <small>debe cumplir las 3</small></h3></div>
+      <div class="rama" id="ramaExclusion"><h3>Exclusión <small>ninguna puede estar presente</small></h3></div>
+      <section class="tarjeta" id="veredicto">
+        <div class="convergen" id="convergen"></div>
+        <div class="rotulo">Decisión</div>
+        <div id="vGrande" class="vacio">esperando…</div>
+        <div id="vPrioridad"></div>
+        <div id="vMotivo" class="meta">Un criterio que descarta → no candidato. Si no, uno sin información → revisar. Si no → posible candidato. «No aplica» nunca bloquea.</div>
+        <div id="vAlertas"></div>
+        <div class="pantalla-medico" id="vPantalla" style="display:none">
+          <div class="barra"><span id="vPara">Aviso al médico tratante</span><span id="vPalabras"></span></div>
+          <div id="vAviso"></div>
+          <div class="medidor"><div id="vBarra"></div></div>
+        </div>
+        <button id="verMedico" disabled>Ver en la pantalla del médico →</button>
+      </section>
+    </div>
+  </section>
+
+    <section class="tarjeta" id="tNota">
+      <h2>La nota
+        <span class="segmentos" id="vista"><button data-v="nota" class="activo">Nota (datos sellados)</button><button data-v="modelo">Lo que recibe el modelo</button></span>
+      </h2>
+      <div class="sellos">
+        <span class="sello-info">🔒 <b id="nOcultos">–</b> datos personales sellados antes de leer</span>
+        <span class="sello-info">Solo <b>127.0.0.1</b>: nada sale del equipo</span>
+        <span class="sello-info">Costo: <b>$0</b> por nota (modelo local)</span>
+      </div>
+      <div id="nota" class="vacio">Aquí aparece la nota cuando empieza a procesarse.</div>
+      <div class="meta" style="margin-top:8px"><span style="color:var(--a)">▬ citas de las reglas</span> · <span style="color:var(--b)">▬ citas del modelo</span> · clic en un criterio para ver su tramo</div>
+    </section>
+    <section class="tarjeta" id="tInspector">
+      <h2>Inspector</h2>
+      <div id="detalle"></div>
+      <div id="linea"></div>
+    </section>
+</main>
+
+<script src="comun.js"></script>
+<script src="editor.js"></script>
+<script src="medico.js"></script>
+<script src="flujo.js"></script>
+</body>
+</html>

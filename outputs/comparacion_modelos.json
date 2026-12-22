@@ -1,0 +1,238 @@
+{
+  "modelos": [
+    {
+      "criterios_modelo": {
+        "aciertos": 210,
+        "n": 210,
+        "por_criterio": {
+          "diagnostico": 30,
+          "edad": 30,
+          "embarazo": 30,
+          "hba1c": 30,
+          "insulina": 30,
+          "otro_estudio": 30,
+          "renal": 30
+        }
+      },
+      "digest": [
+        "6114515d63c17436a7c0417d82820ac65ad643e2806c5a3c89cb62846436ed0b"
+      ],
+      "doble": {
+        "aciertos": 30,
+        "candidatos_perdidos": [],
+        "costo_ponderado": 0,
+        "errores": [],
+        "n": 30
+      },
+      "lecturas_descartadas": 0,
+      "modelo": "gemma4:12b",
+      "ollama": [
+        "0.40.25"
+      ],
+      "respuestas_invalidas": 0,
+      "segundos": {
+        "mediana": 5.15,
+        "notas": 60,
+        "p90": 5.35,
+        "total": 308.6
+      },
+      "solo_modelo": {
+        "aciertos": 30,
+        "candidatos_perdidos": [],
+        "costo_ponderado": 0,
+        "errores": [],
+        "f1_macro": 1.0,
+        "n": 30
+      },
+      "vias": {
+        "coinciden": 210,
+        "completa_modelo": 0,
+        "discrepan": 0,
+        "modelo_no_descarta_solo": 0,
+        "solo_reglas": 0
+      }
+    },
+    {
+      "criterios_modelo": {
+        "aciertos": 141,
+        "n": 210,
+        "por_criterio": {
+          "diagnostico": 30,
+          "edad": 0,
+          "embarazo": 20,
+          "hba1c": 1,
+          "insulina": 30,
+          "otro_estudio": 30,
+          "renal": 30
+        }
+      },
+      "digest": [
+        "a08adf230cf205b677ec3576a29975a94e3d0d5ddf449725cd3fec9bb5a8c987"
+      ],
+      "doble": {
+        "aciertos": 30,
+        "candidatos_perdidos": [],
+        "costo_ponderado": 0,
+        "errores": [],
+        "n": 30
+      },
+      "lecturas_descartadas": 59,
+      "modelo": "medgemma2:e4b",
+      "ollama": [
+        "0.40.25"
+      ],
+      "respuestas_invalidas": 0,
+      "segundos": {
+        "mediana": 4.78,
+        "notas": 60,
+        "p90": 6.07,
+        "total": 324.5
+      },
+      "solo_modelo": {
+        "aciertos": 16,
+        "candidatos_perdidos": [],
+        "costo_ponderado": 14,
+        "errores": [
+          {
+            "nota_id": "NOTA-003",
+            "predicho": "revisar",
+            "real": "candidato"
+          },
+          {
+            "nota_id": "NOTA-005",
+            "predicho": "revisar",
+            "real": "no_candidato"
+          },
+          {
+            "nota_id": "NOTA-006",
+            "predicho": "revisar",
+            "real": "candidato"
+          },
+          {
+            "nota_id": "NOTA-009",
+            "predicho": "revisar",
+            "real": "no_candidato"
+          },
+          {
+            "nota_id": "NOTA-010",
+            "predicho": "revisar",
+            "real": "candidato"
+          },
+          {
+            "nota_id": "NOTA-021",
+            "predicho": "revisar",
+            "real": "no_candidato"
+          },
+          {
+            "nota_id": "NOTA-022",
+            "predicho": "revisar",
+            "real": "candidato"
+          },
+          {
+            "nota_id": "NOTA-032",
+            "predicho": "revisar",
+            "real": "candidato"
+          },
+          {
+            "nota_id": "NOTA-035",
+            "predicho": "revisar",
+            "real": "candidato"
+          },
+          {
+            "nota_id": "NOTA-038",
+            "predicho": "revisar",
+            "real": "candidato"
+          },
+          {
+            "nota_id": "NOTA-049",
+            "predicho": "revisar",
+            "real": "candidato"
+          },
+          {
+            "nota_id": "NOTA-051",
+            "predicho": "revisar",
+            "real": "candidato"
+          },
+          {
+            "nota_id": "NOTA-052",
+            "predicho": "revisar",
+            "real": "candidato"
+          },
+          {
+            "nota_id": "NOTA-059",
+            "predicho": "revisar",
+            "real": "no_candidato"
+          }
+        ],
+        "f1_macro": 0.4316,
+        "n": 30
+      },
+      "vias": {
+        "coinciden": 141,
+        "completa_modelo": 0,
+        "discrepan": 0,
+        "modelo_no_descarta_solo": 0,
+        "solo_reglas": 69
+      }
+    },
+    {
+      "criterios_modelo": {
+        "aciertos": 210,
+        "n": 210,
+        "por_criterio": {
+          "diagnostico": 30,
+          "edad": 30,
+          "embarazo": 30,
+          "hba1c": 30,
+          "insulina": 30,
+          "otro_estudio": 30,
+          "renal": 30
+        }
+      },
+      "digest": [
+        "1922accd5827ebe6829e536369195db25eaf664528dc66206d646ea3bb386b71"
+      ],
+      "doble": {
+        "aciertos": 30,
+        "candidatos_perdidos": [],
+        "costo_ponderado": 0,
+        "errores": [],
+        "n": 30
+      },
+      "lecturas_descartadas": 0,
+      "modelo": "ministral-3:8b",
+      "ollama": [
+        "0.40.25"
+      ],
+      "respuestas_invalidas": 0,
+      "segundos": {
+        "mediana": 7.13,
+        "notas": 60,
+        "p90": 7.52,
+        "total": 440.1
+      },
+      "solo_modelo": {
+        "aciertos": 30,
+        "candidatos_perdidos": [],
+        "costo_ponderado": 0,
+        "errores": [],
+        "f1_macro": 1.0,
+        "n": 30
+      },
+      "vias": {
+        "coinciden": 210,
+        "completa_modelo": 0,
+        "discrepan": 0,
+        "modelo_no_descarta_solo": 0,
+        "solo_reglas": 0
+      }
+    }
+  ],
+  "n_etiquetadas": 30,
+  "ranking": [
+    "gemma4:12b",
+    "ministral-3:8b",
+    "medgemma2:e4b"
+  ],
+  "version_prompt": "8053bac27308"
+}
