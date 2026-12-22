@@ -2,6 +2,8 @@
 
 **UC CHRISTUS · PRISMA IA · Problema 3: aviso al médico de un posible candidato**
 
+**[Abrir la demo en línea](https://entrega-cg.vercel.app)**, sin instalar nada.
+
 > **Datos 100 % ficticios.** EST-01 es un estudio de ejemplo del desafío, no un protocolo real.
 
 El asistente lee notas clínicas, las compara con los 7 criterios del estudio y avisa al médico tratante cuando un paciente podría ser candidato, con la frase exacta de la nota que respalda cada criterio. Nunca contacta al paciente y nunca toma la decisión final.
@@ -43,7 +45,7 @@ Se abre con `python -m asistente pantalla`, en `http://127.0.0.1:8790`. Tiene do
 
 Con **Nota nueva** se pone a prueba: un caso elegido, una nota de las bases, una inventada al azar (la pantalla dice si acertó) o una escrita a mano. Sin el modelo instalado, una nota al azar o propia la leen solo las reglas, y la pantalla lo avisa; los casos y las notas de las bases ya traen la lectura del modelo.
 
-**En línea.** [`demo/`](demo/) es la misma pantalla como página web, para probarla sin instalar nada. Las notas de las bases ya vienen leídas por las reglas y el modelo. Una nota propia la lee este mismo código dentro del navegador, sin enviarla a ningún servidor; ahí no corre el modelo, y la página indica que para usarlo hay que correr el proyecto en el equipo ([detalle](docs/uso.md#la-demo-en-línea)).
+**En línea.** La misma pantalla está en [entrega-cg.vercel.app](https://entrega-cg.vercel.app), para probarla sin instalar nada; sus archivos son los de [`demo/`](demo/). Las notas de las bases ya vienen leídas por las reglas y el modelo. Una nota propia la lee este mismo código dentro del navegador, sin enviarla a ningún servidor; ahí no corre el modelo, y la página indica que para usarlo hay que correr el proyecto en el equipo ([detalle](docs/uso.md#la-demo-en-línea)).
 
 ## Arquitectura
 

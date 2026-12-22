@@ -44,7 +44,7 @@ Todo se ejecuta desde la carpeta del proyecto. Requiere Python 3.10 o superior (
 
 ## La demo en línea
 
-[`demo/`](../demo/) es la misma pantalla como página estática: se publica sin servidor. La arma `python -m asistente publicar`, y un test avisa si quedó vieja.
+Está en [entrega-cg.vercel.app](https://entrega-cg.vercel.app). Es la misma pantalla como página estática, sin servidor: lo publicado es la carpeta [`demo/`](../demo/). La arma `python -m asistente publicar`, y un test avisa si quedó vieja.
 
 | Nota | Quién la lee en la demo |
 |---|---|
@@ -62,7 +62,7 @@ Todo se ejecuta desde la carpeta del proyecto. Requiere Python 3.10 o superior (
 python -m http.server 8792 --bind 127.0.0.1 --directory demo
 ```
 
-**Para publicarla en Vercel,** importa el repositorio y pulsa «Deploy». No hay nada que configurar: [`vercel.json`](../vercel.json) indica que se publica solo `demo/` y agrega las cabeceras de seguridad. La dirección del repositorio va en [`config/demo.json`](../config/demo.json); después hay que correr `publicar` otra vez, para que la página enlace estas instrucciones.
+**Para publicar una copia en Vercel,** importa el repositorio y pulsa «Deploy». No hay nada que configurar: [`vercel.json`](../vercel.json) indica que se publica solo `demo/` y agrega las cabeceras de seguridad. La dirección del repositorio va en [`config/demo.json`](../config/demo.json); después hay que correr `publicar` otra vez, para que la página enlace estas instrucciones.
 
 **Por qué la demo no usa un modelo en la nube,** como los que ofrece gratis Groq. Las bases lo permiten si la nota va sin datos personales. Se descartó por tres razones:
 
