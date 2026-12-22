@@ -10,11 +10,12 @@ Por criterio:
 |---------------------|------------------------------|----------------------------------------------------|---------------------------|
 | X                   | X (o ambos favorables)       | X                                                  | coinciden                 |
 | decide              | sin dato o no verificable    | lo de A                                            | solo_reglas               |
-| sin dato            | decide y NO descarta         | lo de B, marcado «leído por el modelo»             | completa_modelo           |
+| sin dato            | decide y NO descarta         | lo de B, marcado «lo leyó la IA»                   | completa_modelo           |
 | sin dato            | decide y descartaría         | sin información, con la cita de B: B no descarta solo | modelo_no_descarta_solo |
 | decide              | decide otra cosa             | sin información, con las dos citas: duda → revisar | discrepan                 |
 | dato contradictorio | decide y NO descarta         | sin información: B no resuelve solo una contradicción | discrepan              |
 
+Si ninguno lo resuelve pero solo B encontró la frase, se muestra esa frase: decir «la nota no lo dice» sería falso.
 «Dato contradictorio» es una nota que dice dos cosas a la vez («VFG 34» y «dializada»), un número partido o imposible,
 o una pregunta («usa insulina? no»). Consecuencia: el modelo nunca descarta a nadie por sí solo, nunca aprueba lo que la
 nota contradice y, en el peor caso, agrega trabajo humano.
@@ -63,21 +64,23 @@ def unir_citas(*grupos: tuple[Cita, ...]) -> tuple[Cita, ...]:
 def adjudicar(reglas: Evaluacion, modelo: Evaluacion) -> tuple[Evaluacion, str]:
     """Evaluación final de un criterio y la vía por la que se llegó (ver la tabla del módulo)."""
     if reglas.estado == modelo.estado or (favorable(reglas) and favorable(modelo)):
+        if not _decide(reglas) and modelo.citas and not reglas.citas:
+            return replace(modelo, motivo=f"{modelo.motivo} Lo leyó la IA.", cie10=reglas.cie10 or modelo.cie10), "coinciden"
         return reglas, "coinciden"
     if not _decide(modelo):
         return reglas, "solo_reglas"
     if not _decide(reglas):
         if favorable(modelo) and reglas.conflicto:
-            return replace(reglas, motivo=f"{reglas.motivo} El modelo lee: {modelo.motivo} Revisar.",
+            return replace(reglas, motivo=f"{reglas.motivo} La IA lee: {modelo.motivo} Revisar.",
                            citas=unir_citas(reglas.citas, modelo.citas)), "discrepan"
         if favorable(modelo):
-            return replace(modelo, motivo=f"{modelo.motivo} Dato leído por el modelo (las reglas no lo resolvieron)."), \
+            return replace(modelo, motivo=f"{modelo.motivo} Lo leyó la IA: las reglas no lo resolvieron."), \
                 "completa_modelo"
         return Evaluacion(reglas.criterio, "sin_info",
-                          f"Posible exclusión según el modelo: {modelo.motivo} Las reglas no la confirman: "
+                          f"Posible exclusión según la IA: {modelo.motivo} Las reglas no la confirman: "
                           "revisar antes de descartar.",
                           unir_citas(reglas.citas, modelo.citas), reglas.valor, reglas.cie10 or modelo.cie10), \
             "modelo_no_descarta_solo"
     return Evaluacion(reglas.criterio, "sin_info",
-                      f"Las lecturas no coinciden. Reglas: {reglas.motivo} Modelo: {modelo.motivo} Revisar.",
+                      f"Las lecturas no coinciden. Reglas: {reglas.motivo} IA: {modelo.motivo} Revisar.",
                       unir_citas(reglas.citas, modelo.citas), reglas.valor, reglas.cie10 or modelo.cie10), "discrepan"

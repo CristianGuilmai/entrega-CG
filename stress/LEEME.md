@@ -7,6 +7,8 @@ Objetivo: medir si el asistente generaliza fuera de las plantillas del paquete. 
 | `ronda1_*.csv` | 25 notas a ciegas, con sus etiquetas |
 | `cache_ronda1/` | Lo que leyó el modelo en esas 25 notas |
 | `variantes_ia2_*.csv` | 7 notas difíciles escritas por Claude, que conocía los errores de las reglas (no son ciegas) |
+| `redacciones_*.csv` | 55 notas con frases que nadie previó, para medir [cuánto aporta la IA](../docs/validacion.md#redacciones-que-nadie-previó) |
+| `cache_redacciones/` | Lo que leyó la IA en esas 55 notas, en la primera y única corrida |
 | `examen_nombres.json` | 295 notas para medir solo si se tapan los nombres |
 
 ## Prueba a ciegas
@@ -50,4 +52,4 @@ Con notas nuevas, quita `--llm replay` y usa otra carpeta en `--cache`, para no 
 python -m tests.test_examen_de_nombres
 ```
 
-Quien escriba la Ronda 2 no debe leer `examen_nombres.json` ni `docs/`: traen frases que el asistente ya vio.
+Quien escriba la Ronda 2 no debe leer `examen_nombres.json`, `redacciones_notas.csv` ni `docs/`: traen frases que el asistente ya vio.

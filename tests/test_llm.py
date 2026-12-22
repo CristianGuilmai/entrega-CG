@@ -187,6 +187,16 @@ def test_discrepancia_muestra_las_dos_citas():
     assert via == "discrepan" and [q.texto for q in final.citas] == ["usa insulina NPH", "Sin insulina"]
 
 
+def test_si_nadie_lo_resuelve_se_muestra_la_frase_que_encontro_la_ia():
+    """«La nota no dice si participa» era falso ante «hasta abril estuvo en un ensayo clínico»: la IA sí vio la frase."""
+    frase = (Cita("hasta abril estuvo en un ensayo clínico", 0, 39),)
+    ia = Evaluacion("otro_estudio", "sin_info", "No se pudo interpretar cuándo terminó el estudio («hasta abril»).", frase)
+    final, via = adjudicar(_e("otro_estudio", "sin_info"), ia)
+    assert (final.estado, final.citas, via) == ("sin_info", frase, "coinciden") and final.motivo.endswith("(«hasta abril»). Lo leyó la IA.")
+    reglas = replace(_e("otro_estudio", "sin_info"), citas=(Cita("ensayo", 33, 39),))
+    assert adjudicar(reglas, ia) == (reglas, "coinciden")                 # si las reglas ya traen una frase, vale la suya
+
+
 def test_de_punta_a_punta_la_negacion_lejana_la_completa_el_modelo():
     """El caso del Build Day: las reglas no entienden la negación lejana; el modelo sí, con cita verificada."""
     reglas, _ = evaluar_criterios(NOTA, SAN, ESTUDIO)

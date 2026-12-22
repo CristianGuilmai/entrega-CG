@@ -122,7 +122,7 @@ def trazar(nota: Nota, estudio: Estudio, sexos: dict[str, str], tipos: dict[str,
     if lector is not None:
         clave = lector.clave(san.texto)
         en_cache = lector.modo != "live" and lector.cache.obtener(clave) is not None
-        yield ev("lector_b_envio", "Se envía al modelo local solo el texto sanitizado", {
+        yield ev("lector_b_envio", "Se le envía a la IA local solo el texto sanitizado", {
             "modelo": lector.modelo, "servidor": lector.config.url, "modo": lector.modo,
             "origen": f"caché ({_relativa(lector.carpeta_cache)}/)" if en_cache else "llamada en vivo a Ollama",
             "version_prompt": VERSION_PROMPT, "opciones": lector.config.opciones,
@@ -130,10 +130,10 @@ def trazar(nota: Nota, estudio: Estudio, sexos: dict[str, str], tipos: dict[str,
         try:
             lectura = lector.leer(san.texto, nota.nota_id)
         except ErrorModelo as error:
-            yield ev("lector_b_respuesta", "El modelo no respondió: deciden solo las reglas", {"error": str(error)})
+            yield ev("lector_b_respuesta", "La IA no respondió: deciden solo las reglas", {"error": str(error)})
             lector = None
         else:
-            yield ev("lector_b_respuesta", "Respuesta del modelo (JSON con esquema fijo)", {
+            yield ev("lector_b_respuesta", "La IA responde: una cita y una lectura por criterio", {
                 "respuesta": lectura.respuesta, "error": lectura.error, "segundos": lectura.segundos,
                 "origen": "caché" if en_cache else "en vivo"})
             modelo, rechazos = interpretar(lectura, nota, san, estudio)
@@ -174,6 +174,7 @@ def trazar(nota: Nota, estudio: Estudio, sexos: dict[str, str], tipos: dict[str,
         "resultado": decision.resultado, "etiqueta": ETIQUETA_RESULTADO[decision.resultado],
         "prioridad": decision.prioridad, "descartan": list(decision.descartan), "faltan": list(decision.faltan),
         "estados": {c: criterios[c].estado for c in CRITERIOS}, "alertas": alertas,
+        "sin_ia": decidir(reglas).resultado,                    # lo que habría salido con las reglas solas
         "regla": "Un criterio que descarta → no candidato. Si no, uno sin información → revisar. Si no → posible candidato. «No aplica» nunca bloquea."})
 
     # 7. Aviso -----------------------------------------------------------------------------------------------

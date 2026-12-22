@@ -81,7 +81,7 @@ def _versiones(paciente: str, estudio: str, decision: Decision, criterios: dict[
     cumple = f"Cumple: {', '.join(logros)}." if logros else "Ningún criterio confirmado."
     # Un dato que solo leyó el modelo (las reglas no lo resolvieron) se dice en el aviso mismo, en todas las versiones.
     if por_modelo:
-        cumple += f" Confirme {', '.join(_FALTA_CORTO[c] for c in por_modelo)}: lo leyó solo el modelo."
+        cumple += f" Confirme {', '.join(_FALTA_CORTO[c] for c in por_modelo)}: lo leyó solo la IA."
     if decision.resultado == "candidato":
         cabeza = f"{estudio}: {paciente} es posible candidato."
         aviso_modelo = cumple[cumple.index(" Confirme"):] if por_modelo else ""

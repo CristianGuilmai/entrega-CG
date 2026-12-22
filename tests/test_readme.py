@@ -55,7 +55,23 @@ def test_el_aviso_de_ejemplo_es_el_de_las_salidas():
     assert set(re.findall(r"«(.+?)»", ejemplo)) == citas
 
 
+def test_lo_que_aporta_la_ia_coincide_con_la_evaluacion(redacciones):
+    """La tabla sale de outputs/redacciones/, y cada frase de ejemplo la resolvió solo la IA."""
+    seccion = README.split("## Qué aporta la IA", 1)[1].split("\n## ", 1)[0]
+    filas = [[c.strip(" *") for c in l.strip("|").split("|")] for l in seccion.splitlines() if l.startswith("|")]
+    m = json.loads((RUTA_SALIDA / "redacciones" / "metricas.json").read_text(encoding="utf-8"))
+    for clave, nombre in (("b0", "Regla simple"), ("reglas", "Solo las reglas"), ("modelo", "Solo la IA"), ("asistente", "Las reglas y la IA")):
+        fila, d = next(f for f in filas if f[0].startswith(nombre)), m[clave]
+        assert fila[1:] == [f"{d['aciertos']}/{d['n']}", str(d["matriz"]["candidato"]["candidato"]), str(len(d["candidatos_perdidos"]))], fila
+    errores = m["asistente"]["errores"]
+    assert f"**Los {len(errores)} errores que quedan van a revisar.**" in seccion and {e["predicho"] for e in errores} == {"revisar"}
+    resueltas = {c.texto for r in redacciones[1] for k, v in r.vias.items() if v == "completa_modelo" for c in r.criterios[k].citas}
+    ejemplos = [f[0].strip("«»") for f in filas if f[0].startswith("«")]
+    assert len(ejemplos) >= 3 and set(ejemplos) <= resueltas
+
+
 @pytest.mark.parametrize("carpeta, fila", [("variantes_ia2", "7 variantes escritas para hacerlo fallar"),
+                                           ("redacciones", "55 notas con frases que nadie previó"),
                                            ("stress_ronda1", "Las mismas 25, después de corregir")])
 def test_las_cifras_de_fuera_del_paquete_estan_al_dia(carpeta, fila):
     m = json.loads((RUTA_SALIDA / carpeta / "metricas.json").read_text(encoding="utf-8"))

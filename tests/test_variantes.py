@@ -78,7 +78,7 @@ def test_el_aviso_dice_que_dato_leyo_solo_el_modelo(corrida):
     con_modelo = [r for r in resultados if "completa_modelo" in r.vias.values()]
     assert {r.nota_id for r in con_modelo} == {"VAR-004", "VAR-007"}
     for r in con_modelo:
-        assert r.aviso is not None and "lo leyó solo el modelo" in r.aviso.texto and r.aviso.palabras <= 60
+        assert r.aviso is not None and "lo leyó solo la IA" in r.aviso.texto and r.aviso.palabras <= 60
     for r in resultados:
         if r.aviso and "completa_modelo" not in r.vias.values():
-            assert "solo el modelo" not in r.aviso.texto
+            assert "solo la IA" not in r.aviso.texto

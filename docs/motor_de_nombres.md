@@ -55,7 +55,7 @@ Los verbos se reconocen por raíz más terminación («suspend» + er, ió, ido,
 
 ## Por qué está la CIE-10
 
-La capa 5 usa las palabras de la lista oficial de diagnósticos del MINSAL. Se probó con y sin ella: no deja ningún nombre más a la vista y evita tapar enfermedades poco corrientes. De 400 palabras de diagnóstico poco comunes, escritas con mayúscula, sin la lista se tapaban 295; con ella, ninguna.
+La capa 5 usa las palabras de la lista oficial de diagnósticos del MINSAL. Se probó con y sin ella: no deja ningún nombre más a la vista y evita tapar enfermedades poco corrientes. Con el motor de hoy, en «Paciente de 60 años con … en control» se tapa 1 de las 5.257 palabras de la lista escritas en minúscula («grafito») y 9 con mayúscula inicial, casi todas palabras que también son apellidos («Espina», «Cabello»). De los 558 remedios, en «Paciente toma … 10 mg al día» y «Se indica … y control en un mes», ninguno. De 400 palabras de diagnóstico poco comunes, escritas con mayúscula, sin la lista se tapaban 295; con ella, ninguna.
 
 ## Notas sin mayúsculas
 
@@ -75,6 +75,8 @@ Se midió con cinco exámenes a ciegas, es decir, con notas que el motor no hab�
 | **Total** | **295** | **1.971** | **1.194 (60,6 %)** | **51 (2,6 %)** | **116 de 16.004 (0,72 %)** |
 
 Después de cada examen se corrigieron los errores. Por eso las notas quedaron en [stress/examen_nombres.json](../stress/examen_nombres.json) como prueba permanente, pero lo que sale hoy con ellas ya no es a ciegas: la cifra honesta es la de la tabla.
+
+**Cuánto aporta la gramática.** Se vació el diccionario de nombres completo y se repitieron los cinco exámenes con el motor de hoy. Solo con forma, contexto y gramática oculta 1.647 de 1.971 palabras de nombre (83,6 %). Al revés, buscar solo en ese diccionario oculta entre 81,3 % (nombres sin otro significado) y 91,2 % (si también tapa los ambiguos, como «rosa»). Con todo junto oculta 99,5 %. Estas cifras no son a ciegas: el diccionario y las reglas se ampliaron después de cada examen. La primera la reproduce `test_la_gramatica_sola_encuentra_nombres_que_nadie_anoto`.
 
 En las notas del proyecto (60 oficiales, 7 variantes y 25 del stress-test) el motor no cambia ninguna palabra ni ningún resultado.
 

@@ -24,7 +24,28 @@ body > header { background: var(--panel); border-bottom: 1px solid var(--borde);
 .fila-h { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-bottom: 8px; }
 .fila-h:last-child { margin-bottom: 0; }
 h1 { font-size: 16px; margin: 0; }
-#estadoOllama { margin-left: auto; font-size: 12px; color: var(--suave); }
+#avisoDemo { margin-left: auto; font-size: 12px; color: var(--suave); }
+#enVivo { font-size: 13px; font-weight: 600; } #enVivo:empty { display: none; }
+
+/* ---------------- la IA: la señal de arriba y lo que hizo con cada nota */
+#senalIA { --c: var(--gris); position: relative; font-size: 13px; margin: 6px 0; }
+#senalIA.conectado { --c: var(--ok); } #senalIA.en_linea { --c: var(--b); } #senalIA.falta_modelo { --c: var(--rev); }
+#senalIA summary { list-style: none; cursor: pointer; border: 1px solid var(--c); border-radius: 99px; padding: 4px 12px; background: #fff; }
+#senalIA summary::-webkit-details-marker { display: none; }
+#senalIA summary::before { content: ""; display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--c); margin-right: 7px; }
+#senalIA.conectado summary::before { animation: respirar 2s ease-in-out infinite; }
+#senalIA summary b { color: var(--c); } #senalIA.apagado summary b { color: var(--suave); } #senalIA summary span { color: var(--suave); }
+#senalIA p { position: absolute; right: 0; top: calc(100% + 6px); z-index: 5; width: min(360px, 88vw); margin: 0; padding: 11px 13px; background: #fff; border: 1px solid var(--borde); border-radius: 9px; box-shadow: 0 6px 22px rgba(0,0,0,.13); }
+@keyframes respirar { 50% { box-shadow: 0 0 0 4px var(--ok-claro); } }
+.logo-ia { display: inline-block; background: var(--b); color: #fff; font-size: 11px; font-weight: 700; border-radius: 5px; padding: 1px 6px; margin-right: 7px; vertical-align: 1px; }
+.ia { border: 1px solid var(--b); border-left-width: 6px; border-radius: 8px; padding: 11px 14px; background: var(--b-claro); }
+.ia p { margin: 0; max-width: 78ch; } .ia button { margin-top: 9px; }
+.ia.sin { border-color: var(--borde); background: var(--fondo); } .ia.sin .logo-ia { background: var(--gris); }
+.ia.leyendo .logo-ia { animation: leer 1s ease-in-out infinite; }
+@keyframes leer { 50% { opacity: .35; } }
+.marca { font-size: 11px; font-weight: 600; color: var(--b); background: var(--b-claro); border-radius: 99px; padding: 1px 7px; margin-left: 6px; white-space: nowrap; }
+.marca.completa_modelo { color: #fff; background: var(--b); } .marca.discrepan, .marca.modelo_no_descarta_solo { color: var(--rev); background: var(--rev-claro); }
+.marca.solo_reglas { color: var(--suave); background: var(--gris-claro); }
 .rotulo { font-size: 12px; color: var(--suave); }
 label.rotulo { display: flex; align-items: center; gap: 6px; }
 .segmentos { display: inline-flex; border: 1px solid var(--borde); border-radius: 7px; overflow: hidden; }
@@ -82,7 +103,7 @@ svg#grafo { width: 100%; height: auto; display: block; }
 .arista.a.recorrida { stroke: var(--a); }
 .arista.solo-reglas { stroke-dasharray: 5 5; opacity: 0; }
 .arista.solo-reglas.visible { opacity: 1; }
-.rotulo-svg { font-size: 11px; fill: var(--suave); }
+.rotulo-svg { font-size: 11px; fill: var(--suave); } .rotulo-svg.de-ia { font-size: 12px; font-weight: 700; fill: var(--b); }
 circle.dato { transition: opacity .3s; }
 .leyenda { display: flex; gap: 14px; font-size: 12px; color: var(--suave); margin-top: 6px; flex-wrap: wrap; }
 .leyenda span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; background: var(--c); }
@@ -103,7 +124,7 @@ circle.dato { transition: opacity .3s; }
 .crit header b { font-size: 14px; }
 .crit header small { color: var(--suave); font-size: 11.5px; flex: 1; }
 .linea { display: flex; align-items: center; gap: 6px; min-height: 24px; flex-wrap: wrap; }
-.lector { font-size: 10.5px; font-weight: 700; width: 18px; height: 18px; border-radius: 5px; display: inline-flex; align-items: center; justify-content: center; color: #fff; flex: none; }
+.lector { font-size: 10.5px; font-weight: 700; min-width: 20px; height: 18px; border-radius: 5px; display: inline-flex; align-items: center; justify-content: center; color: #fff; flex: none; }
 .lector.a { background: var(--a); } .lector.b { background: var(--b); }
 .puntos { display: inline-flex; gap: 3px; margin-left: auto; }
 .puntos i { width: 9px; height: 9px; border-radius: 50%; background: #dfe3e8; display: inline-block; transition: background .25s; }
@@ -222,5 +243,5 @@ details summary { cursor: pointer; color: var(--suave); margin: 6px 0; }
 @media (max-width: 560px) {
   #pMedico { grid-template-columns: minmax(0, 1fr); }
   #bandeja { position: static; max-height: none; } #bandeja > #lista { max-height: 210px; }
-  #estadoOllama { margin-left: 0; padding-bottom: 8px; }
+  #avisoDemo { margin-left: 0; } #senalIA p { right: auto; left: 0; }
 }

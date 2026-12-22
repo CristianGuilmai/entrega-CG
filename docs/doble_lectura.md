@@ -38,11 +38,17 @@ texto sanitizado ┤                                                            
    |---|---|---|
    | Los dos lectores coinciden | Lo que dicen | `coinciden` |
    | El modelo no lo menciona o su lectura no se pudo verificar | Lo que dicen las reglas | `solo_reglas` |
-   | Las reglas no lo resuelven y el modelo, con cita verificada, lee algo a favor del paciente | Lo que lee el modelo, marcado «dato leído por el modelo» | `completa_modelo` |
+   | Las reglas no lo resuelven y el modelo, con cita verificada, lee algo a favor del paciente | Lo que lee el modelo, marcado «lo leyó la IA» | `completa_modelo` |
    | Las reglas no lo resuelven y el modelo lee una exclusión | *Revisar*, con la cita del modelo | `modelo_no_descarta_solo` |
    | Los dos lectores leen cosas distintas | *Revisar*, con las dos citas | `discrepan` |
 
-**Consecuencia: el modelo nunca descarta a nadie por sí solo.** Puede confirmar a las reglas, completar un dato a favor o mandar a revisar. Cuando completa un dato, el aviso mismo lo dice («Confirme insulina: lo leyó solo el modelo»), no solo la tabla de evidencia. Un test lo comprueba para toda combinación de lecturas y otro sobre las 60 notas.
+   Si ninguno resuelve el criterio pero el modelo encontró la frase, la evidencia la muestra en vez de decir que la nota no habla del tema.
+
+**Consecuencia: el modelo nunca descarta a nadie por sí solo.** Puede confirmar a las reglas, completar un dato a favor o mandar a revisar. Cuando completa un dato, el aviso mismo lo dice («Confirme insulina: lo leyó solo la IA»), no solo la tabla de evidencia. Un test lo comprueba para toda combinación de lecturas y otro sobre las 60 notas.
+
+## Cuánto aporta cada lector
+
+En las notas del paquete los dos leen igual de bien: 30/30 cada uno. La diferencia aparece cuando cambia la redacción. En [55 notas con frases que nadie previó](validacion.md#redacciones-que-nadie-previó), las reglas solas aciertan 18, el modelo solo 34 y los dos juntos 39, sin perder candidatos.
 
 ## Elección del modelo
 

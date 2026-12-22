@@ -17,8 +17,15 @@ from datetime import timedelta
 from .configuracion import Estudio
 from .extractor import CRITERIOS
 
-# Casos elegidos. Cada «esperado» lo comprueba un test: la pantalla no puede afirmar algo falso.
+# Casos elegidos. Cada «esperado» lo comprueba un test: la pantalla no puede afirmar algo falso. «solo_reglas» va cuando sin
+# el modelo el resultado es otro.
 CASOS = (
+    {"clave": "ia", "titulo": "La IA entiende lo que las reglas no", "sexo": "1", "esperado": "candidato", "solo_reglas": "revisar",
+     "texto": "Control ambulatorio del 10 de diciembre de 2026. Paciente hombre de 59 años. Diabetes mellitus tipo 2 "
+              "diagnosticada en abril de 2019. HbA1c 8,2 %. VFG estimada 81 mL/min. Se controla solo con pastillas: la "
+              "insulina no ha sido necesaria. Nunca ha sido voluntario en investigaciones.",
+     "muestra": "Las reglas no prevén «la insulina no ha sido necesaria» ni «nunca ha sido voluntario». La IA sí las entiende. "
+                "Quite «Con la IA» para ver la diferencia."},
     {"clave": "nombres", "titulo": "Trae nombres de personas", "sexo": "2", "esperado": "candidato",
      "texto": "Control ambulatorio del 2 de diciembre de 2026. Paciente mujer de 58 años. Yusneidy, la vecina, trae los "
               "exámenes. Dolores refiere dolores lumbares y vive con Kintu Huaiquipán. Se descarta enfermedad de Wilson. "

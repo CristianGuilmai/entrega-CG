@@ -50,10 +50,10 @@ async function evaluarNota() {
   const texto = $("texto").value.trim();
   if (!texto) { $("queMuestra").textContent = "Escriba una nota, elija un caso o pida una al azar."; $("texto").focus(); return; }
   if (!E.numero) E.numero = (E.usados++ % 299) + 1;                    // la misma nota, corregida, conserva su número
-  const pedido = {texto, sexo: $("sexo").value, numero: E.numero, modo: "auto"};
+  const flujo = pestana() === "flujo", enVivo = flujo && $("modo").value === "live";
+  const pedido = {texto, sexo: $("sexo").value, numero: E.numero, modo: !$("conIA").checked ? "reglas" : enVivo ? "live" : "auto"};
   $("comparacion").innerHTML = "";
-  if (pestana() === "flujo") procesar({...pedido, modelo: $("modelo").value, modo: $("modo").value === "replay" ? "auto" : $("modo").value});
-  else await evaluarEnMedico(pedido);
+  if (flujo) procesar({...pedido, modelo: $("modelo").value}); else await evaluarEnMedico(pedido);
 }
 // La respuesta del asistente frente a la correcta, y si quedó algún dato personal a la vista.
 function comparar(resultado, sanitizado) {
@@ -93,4 +93,5 @@ $("texto").addEventListener("input", () => {
 });
 $("sexo").addEventListener("change", () => { E.sexoElegido = true; notaCambiada(); });
 $("evaluar").addEventListener("click", evaluarNota);
+$("conIA").addEventListener("change", () => { pintarIA(); if ($("texto").value.trim()) evaluarNota(); });      // la misma nota, con y sin la IA
 $("cerrarEditor").addEventListener("click", () => { abrirEditor(false); if (pestana() === "medico") volverAlPaciente(); });

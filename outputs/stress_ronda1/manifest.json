@@ -33,8 +33,8 @@
   },
   "salidas": {
     "avisos.csv": "7b6d3842ba7ca814633731fa8543e04eaa782d8d2b1a58eff5ba8f603494db63",
-    "avisos.md": "f946b77f541702979720bf4d6640d05adcddf868851d1d331250ad8ca0360d43",
-    "evidencia.jsonl": "faba201b9b6796ded930f86bca1bc5d61cd0fde9c7e9c1ce0661fc4c0f9f1cda",
-    "resultados.csv": "84816050bf61b7a5fc571e6fdd4dd642ff9e2278c1449b68d9d5408d9cf0031b"
+    "avisos.md": "961420ec2903654175f6170dfcb954ddb489b255e424ae4680c8c3408cd9d5b6",
+    "evidencia.jsonl": "c84298ae417a1a061e7746a945d0546e928c7c5449493dd80f00b0053620bcbc",
+    "resultados.csv": "524a6c03b15496aee9edc538900720c405e8a06feecec178a2136b6e6c65c173"
   }
 }

@@ -47,6 +47,15 @@ def etiquetas():
 
 
 @pytest.fixture(scope="session")
+def redacciones(estudio):
+    """Las 55 notas que miden cuánto aporta la IA: (notas, resultados, etiquetas), con sus lecturas grabadas."""
+    cfg, carpeta = cargar_config_llm(), RAIZ / "stress"
+    lector = LectorModelo(cfg.modelo, cfg, modo="replay", carpeta_cache=carpeta / "cache_redacciones")
+    notas = leer_notas(carpeta / "redacciones_notas.csv")
+    return notas, procesar(notas, estudio, lector=lector), leer_etiquetas(carpeta / "redacciones_etiquetas.csv")
+
+
+@pytest.fixture(scope="session")
 def corrida(notas, estudio):
     return procesar_entrega(notas, estudio)
 

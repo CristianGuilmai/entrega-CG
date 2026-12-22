@@ -30,7 +30,7 @@ NOTA = "Paciente mujer de 47 años. DM2 diagnosticada en marzo de 2018. HbA1c 8,
 @pytest.fixture(scope="module")
 def pantalla():
     p = Pantalla()
-    p.ollama = lambda: None               # el resultado no puede depender de si Ollama está abierto en este equipo
+    p.llm = lambda modelo=None: {"estado": "apagado", "modelo": p.config.modelo, "ollama": None}   # aunque Ollama esté abierto aquí
     return p
 
 
@@ -97,6 +97,29 @@ def test_el_catalogo_trae_las_notas_los_modelos_y_los_casos(servidor):
     assert [c["clave"] for c in d["ejemplos"]] == [c["clave"] for c in CASOS]
 
 
+# ------------------------------------------------------------------------------------------- la IA
+def test_la_senal_solo_dice_que_el_llm_local_funciona_si_esta_conectado(servidor):
+    """La página pinta lo que contesta /api/llm. Los tres estados de llm.estado_llm() se prueban en test_abrir.py."""
+    assert _json(servidor + "/api/llm") == (200, {"estado": "apagado", "modelo": cargar_config_llm().modelo, "ollama": None})
+    js = (WEB / "comun.js").read_text(encoding="utf-8")
+    assert re.findall(r'^  (\w+): \["Funcionando con LLM local"', js, flags=re.M) == ["conectado"]
+    assert set(re.findall(r"^  (\w+): \[", js.split("const SENAL_IA = {")[1].split("};")[0], flags=re.M)) == {
+        "conectado", "falta_modelo", "apagado", "en_linea"}
+
+
+def test_la_ficha_cuenta_que_hizo_la_ia(servidor):
+    """El caso «ia»: dos frases que las reglas no entienden y el modelo sí, y qué habría pasado sin él."""
+    pedido = {"texto": CASOS[0]["texto"], "sexo": CASOS[0]["sexo"], "numero": 1}
+    con, sin = (_json(servidor + "/api/evaluar", pedido | {"modo": modo})[1] for modo in ("auto", "reglas"))
+    assert (con["resultado"], con["ia"]["sin_ia"], sin["resultado"], sin["ia"]) == ("candidato", "revisar", "revisar", None)
+    vias = {c["criterio"]: c["via"] for c in con["criterios"]}
+    assert {c for c, via in vias.items() if via == "completa_modelo"} == {"insulina", "otro_estudio"}
+    # Embarazo no se cuenta: en un hombre lo decide el código, no el modelo.
+    assert set(con["ia"]["citas"]) == set(CRITERIOS) - {"embarazo"} and con["ia"]["sin_mencion"] == con["ia"]["descartadas"] == []
+    faltante = _json(servidor + "/api/evaluar", {"fuente": "oficial", "nota_id": "NOTA-013", "modo": "replay"})[1]
+    assert faltante["ia"]["sin_mencion"] == ["otro_estudio"] and faltante["ia"]["sin_ia"] == faltante["resultado"] == "revisar"
+
+
 # ------------------------------------------------------------------------------------------- pacientes
 def test_la_bandeja_del_medico_es_la_de_las_salidas(servidor):
     """Los mismos 32 avisos que outputs/avisos.csv, con el mismo texto y en el mismo orden."""
@@ -130,7 +153,7 @@ def test_las_dos_pestanas_dicen_lo_mismo(servidor):
 # ------------------------------------------------------------------------------------------- nota nueva
 def test_una_nota_escrita_a_mano_sin_ollama_la_leen_las_reglas_y_se_dice(servidor):
     _, f = _json(servidor + "/api/evaluar", {"texto": NOTA + " Avisar a su hija Yusneidy, fono 9 5555 0123.", "sexo": "2", "numero": 4})
-    assert (f["nota_id"], f["paciente"], f["resultado"], f["faltan"], f["modelo"]) == ("PRUEBA-004", "PAC-004", "revisar", ["otro_estudio"], None)
+    assert (f["nota_id"], f["paciente"], f["resultado"], f["faltan"], f["ia"]) == ("PRUEBA-004", "PAC-004", "revisar", ["otro_estudio"], None)
     assert "Yusneidy" not in json.dumps(f, ensure_ascii=False) and "5555" not in json.dumps(f)
     eventos = _eventos(_abrir(servidor + "/api/flujo", {"texto": NOTA, "sexo": "2", "modo": "reglas"})[2])
     assert "lector_b_envio" not in {e["etapa"] for e in eventos} and eventos[-1]["etapa"] == "salida"
@@ -147,7 +170,7 @@ def test_un_caso_y_una_nota_de_las_bases_usan_la_lectura_guardada_del_modelo(ser
     for texto, sexo, esperado in ((caso["texto"], caso["sexo"], caso["esperado"]),
                                   (guardada["texto_sanitizado"], guardada["sexo_codigo"], guardada["resultado"])):
         _, f = _json(servidor + "/api/evaluar", {"texto": texto, "sexo": sexo, "numero": 1, "modo": "auto"})
-        assert (f["resultado"], f["modelo"]) == (esperado, cargar_config_llm().modelo)
+        assert (f["resultado"], f["ia"]["modelo"], f["ia"]["en_vivo"]) == (esperado, cargar_config_llm().modelo, False)
 
 
 def test_la_nota_al_azar_trae_su_respuesta(servidor):

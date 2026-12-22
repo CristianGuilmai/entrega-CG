@@ -14,7 +14,9 @@
     <button role="tab" id="tabMedico" data-pestana="medico" aria-controls="pMedico" aria-selected="true">Médico</button>
     <button role="tab" id="tabFlujo" data-pestana="flujo" aria-controls="pFlujo" aria-selected="false">Cómo funciona</button>
   </div>
-  <span id="estadoOllama"></span>
+  <span id="avisoDemo"></span>
+  <span id="enVivo"></span>
+  <details id="senalIA" hidden><summary></summary><p></p></details>
 </header>
 
 <main id="pMedico" role="tabpanel" aria-labelledby="tabMedico">
@@ -40,6 +42,7 @@
         <div class="fila">
           <label class="rotulo">Sexo biológico <select id="sexo"></select></label>
           <button id="evaluar" class="principal">Evaluar esta nota</button>
+          <label class="rotulo"><input type="checkbox" id="conIA" checked> Con la IA</label>
           <span class="meta" id="comoLee"></span>
         </div>
         <div id="comparacion" role="status"></div>
@@ -53,12 +56,12 @@
   <div class="fila-h" id="controles">
     <label class="rotulo">Notas <select id="fuente"></select></label>
     <label class="rotulo">Nota <select id="nota_id" style="max-width:215px"></select></label>
-    <label class="rotulo">Modelo <select id="modelo"></select></label>
+    <label class="rotulo">IA <select id="modelo"></select></label>
     <label class="rotulo">Lectura
       <select id="modo">
-        <option value="replay">desde la caché (instantáneo)</option>
-        <option value="live">en vivo con Ollama</option>
-        <option value="reglas">sin modelo (solo reglas)</option>
+        <option value="replay">grabada (instantánea)</option>
+        <option value="live">en vivo, con el LLM local</option>
+        <option value="reglas">sin IA (solo reglas)</option>
       </select>
     </label>
     <button id="procesar" class="principal">▶ Procesar</button>
@@ -79,15 +82,15 @@
     <h2>Árbol del flujo <span class="vivo-txt" id="espera"></span> <span class="meta" style="text-transform:none;letter-spacing:0;font-weight:400">· clic en una caja para verla en el inspector</span></h2>
     <svg id="grafo" viewBox="0 0 1040 300" role="img" aria-label="Árbol del flujo del asistente"></svg>
     <div class="leyenda">
-      <span style="--c:var(--a)">lector A · reglas</span>
-      <span style="--c:var(--b)">lector B · modelo local</span>
+      <span style="--c:var(--b)">la IA: un LLM local</span>
+      <span style="--c:var(--a)">reglas</span>
       <span style="--c:#7f8b99">camino recorrido</span>
       <span style="--c:#3b4754">dato personal sellado</span>
     </div>
   </section>
 
   <section class="tarjeta" id="tCorazon">
-    <h2>El corazón · 7 criterios, dos lectores, una decisión</h2>
+    <h2>El corazón · 7 criterios, leídos por las reglas y por la IA</h2>
     <div id="corazon">
       <div class="rama" id="ramaInclusion"><h3>Inclusión <small>debe cumplir las 3</small></h3></div>
       <div class="rama" id="ramaExclusion"><h3>Exclusión <small>ninguna puede estar presente</small></h3></div>
@@ -110,15 +113,15 @@
 
     <section class="tarjeta" id="tNota">
       <h2>La nota
-        <span class="segmentos" id="vista"><button data-v="nota" class="activo">Nota (datos sellados)</button><button data-v="modelo">Lo que recibe el modelo</button></span>
+        <span class="segmentos" id="vista"><button data-v="nota" class="activo">Nota (datos sellados)</button><button data-v="modelo">Lo que recibe la IA</button></span>
       </h2>
       <div class="sellos">
         <span class="sello-info">🔒 <b id="nOcultos">–</b> datos personales sellados antes de leer</span>
         <span class="sello-info">Solo <b>127.0.0.1</b>: nada sale del equipo</span>
-        <span class="sello-info">Costo: <b>$0</b> por nota (modelo local)</span>
+        <span class="sello-info">Costo: <b>$0</b> por nota (LLM local)</span>
       </div>
       <div id="nota" class="vacio">Aquí aparece la nota cuando empieza a procesarse.</div>
-      <div class="meta" style="margin-top:8px"><span style="color:var(--a)">▬ citas de las reglas</span> · <span style="color:var(--b)">▬ citas del modelo</span> · clic en un criterio para ver su tramo</div>
+      <div class="meta" style="margin-top:8px"><span style="color:var(--a)">▬ citas de las reglas</span> · <span style="color:var(--b)">▬ citas de la IA</span> · clic en un criterio para ver su tramo</div>
     </section>
     <section class="tarjeta" id="tInspector">
       <h2>Inspector</h2>

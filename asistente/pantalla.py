@@ -1,6 +1,7 @@
 """La pantalla del asistente: un servidor local mínimo (solo 127.0.0.1) con dos pestañas.
 
-    python -m asistente pantalla           # abra http://127.0.0.1:8790
+    python -m asistente abrir              # enciende el LLM local y la abre en el navegador (abrir.py)
+    python -m asistente pantalla           # solo la pantalla: abra http://127.0.0.1:8790
 
 - «Médico»: sus pacientes con aviso, la evidencia y los botones que registran su decisión (R7), con las mismas reglas que
   el comando `registrar`.
@@ -8,7 +9,8 @@
 
 Una nota elegida, al azar o escrita a mano pasa por el mismo camino que las del paquete. Si su lectura con el modelo ya está
 guardada, se usa esa; si no, se le pide a Ollama y queda en una carpeta temporal, nunca en cache_llm/: la pantalla no
-altera la corrida reproducible de la entrega. Con Ollama apagado, esas las leen solo las reglas, y la pantalla lo dice.
+altera la corrida reproducible de la entrega. Arriba dice siempre si el LLM local está conectado; si no lo está, esas notas
+las leen solo las reglas.
 
 Nada sale del equipo: el servidor escucha solo en 127.0.0.1, no atiende a otras páginas web y la suya tiene prohibido
 conectarse a otro sitio (Content-Security-Policy).
@@ -22,6 +24,7 @@ import sys
 import tempfile
 import threading
 import time
+from collections.abc import Callable
 from dataclasses import asdict
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -31,7 +34,7 @@ from .configuracion import RAIZ, RUTA_ETIQUETAS, RUTA_NOTAS, RUTA_REGISTRO, carg
 from .datos import Nota, codigos_n231, leer_etiquetas, leer_notas
 from .ejemplos import CASOS, nota_al_azar
 from .ficha import ficha
-from .llm import RUTA_CACHE_LLM, ClienteOllama, ErrorModelo, LectorModelo, cargar_config_llm
+from .llm import RUTA_CACHE_LLM, ErrorModelo, LectorModelo, cargar_config_llm, estado_llm
 from .privacidad import sanitizar
 from .registro import MOTIVOS_FRECUENTES, ErrorRegistro, registrar, ultimas, validar
 from .traza import trazar
@@ -70,22 +73,20 @@ class Pantalla:
                 self.notas[clave] = {n.nota_id: n for n in leer_notas(notas)}
                 self.etiquetas[clave] = leer_etiquetas(etiquetas) if etiquetas.exists() else {}
         self._fichas: list[dict] | None = None
-        self._ollama: tuple[float, str | None] | None = None
+        self._llm: dict[str, tuple[float, dict]] = {}
         self._candado = threading.Lock()
 
     # ------------------------------------------------------------------ modelo local
-    def ollama(self) -> str | None:
-        """Versión de Ollama, o None si está apagado. Se recuerda 15 s: en Windows, notar que está apagado tarda 2 s."""
-        if self._ollama is None or time.monotonic() - self._ollama[0] > 15:
-            try:
-                version = ClienteOllama(self.config.url, timeout_s=3).version()
-            except ErrorModelo:
-                version = None
-            self._ollama = (time.monotonic(), version)
-        return self._ollama[1]
+    def llm(self, modelo: str | None = None) -> dict:
+        """Si el modelo está conectado (llm.estado_llm). Se recuerda 5 s: en Windows, notar que está apagado tarda 2 s."""
+        modelo = modelo or self.config.modelo
+        if modelo not in self._llm or time.monotonic() - self._llm[modelo][0] > 5:
+            estado = estado_llm(self.config, modelo)
+            self._llm[modelo] = (time.monotonic(), estado)
+        return self._llm[modelo][1]
 
     def lector(self, nota: Nota, modo: str = "auto", modelo: str | None = None) -> LectorModelo | None:
-        """auto: la lectura guardada si existe; si no, Ollama; si está apagado, None (solo reglas)."""
+        """auto: la lectura guardada si existe; si no, el modelo en vivo; si no está conectado, None (solo reglas)."""
         modelo = modelo or self.config.modelo
         if modelo not in self.config.candidatos:          # solo los modelos locales evaluados
             raise PedidoInvalido(f"Modelo no permitido: {modelo}")
@@ -101,7 +102,7 @@ class Pantalla:
                     return guardado
             if modo == "replay":
                 return LectorModelo(modelo, self.config, modo="replay")      # la traza explica que falta en la caché
-            if self.ollama() is None:
+            if self.llm(modelo)["estado"] != "conectado":
                 return None
         return LectorModelo(modelo, self.config, modo="live", carpeta_cache=CACHE_EN_VIVO)
 
@@ -132,7 +133,7 @@ class Pantalla:
             {"id": i, "resultado_real": self.etiquetas[clave].get(i, {}).get("resultado"),
              "que_prueba": self.etiquetas[clave].get(i, {}).get("que_prueba")} for i in sorted(notas)]}
             for clave, notas in self.notas.items()}
-        return {"modelo": self.config.modelo, "ollama": self.ollama(), "modelos": modelos, "fuentes": fuentes, "ejemplos": CASOS,
+        return {"modelo": self.config.modelo, "llm": self.llm(), "modelos": modelos, "fuentes": fuentes, "ejemplos": CASOS,
                 "sexos": self.sexos}
 
     # ------------------------------------------------------------------ pacientes y registro (R7)
@@ -200,6 +201,8 @@ def manejador(pantalla: Pantalla):
                 return self._enviar(200, tipo, (WEB / nombre).read_bytes())
             if ruta == "/api/notas":
                 return self._json(pantalla.catalogo())
+            if ruta == "/api/llm":
+                return self._json(pantalla.llm())
             if ruta == "/api/pacientes":
                 return self._json(pantalla.bandeja())
             if ruta == "/api/azar":
@@ -250,18 +253,19 @@ class Servidor(ThreadingHTTPServer):
     allow_reuse_address = os.name != "nt"              # en Windows dejaría que dos programas compartan el puerto
 
 
-def servir(puerto: int = 8790, registro: Path = RUTA_REGISTRO) -> int:
+def servir(puerto: int = 8790, registro: Path = RUTA_REGISTRO, al_abrir: Callable[[str], object] | None = None) -> int:
     pantalla = Pantalla(registro)
     try:
         servidor = Servidor(("127.0.0.1", puerto), manejador(pantalla))
     except OSError:
         print(f"El puerto {puerto} ya está ocupado. Pruebe con otro: python -m asistente pantalla --puerto {puerto + 1}", file=sys.stderr)
         return 1
-    version = pantalla.ollama()
-    print(f"Pantalla en http://127.0.0.1:{puerto}  (Ctrl+C para cerrar)")
-    print(f"Modelo {pantalla.config.modelo}: " + (f"Ollama {version} encendido, lee también las notas nuevas" if version else
-                                                  "Ollama apagado; una nota al azar o propia la leen solo las reglas"))
-    sys.stdout.flush()
+    llm, direccion = pantalla.llm(), f"http://127.0.0.1:{puerto}"
+    print(f"Funcionando con LLM local: {llm['modelo']}, con Ollama {llm['ollama']}." if llm["estado"] == "conectado" else
+          f"LLM local sin conectar ({llm['modelo']}): una nota nueva la leen solo las reglas.")
+    print(f"Pantalla en {direccion}  (para cerrar: Ctrl+C o cierre esta ventana)", flush=True)
+    if al_abrir:
+        al_abrir(direccion)
     try:
         servidor.serve_forever()
     except KeyboardInterrupt:

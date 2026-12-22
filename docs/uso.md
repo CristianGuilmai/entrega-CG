@@ -15,13 +15,25 @@ Todo se ejecuta desde la carpeta del proyecto. Requiere Python 3.10 o superior (
 | `python -m asistente estado` | Estado de cada aviso: `pendiente`, `visto`, `acepto_evaluar` o `descarto` |
 | `python -m asistente verificar` | Rehace la corrida desde la caché, sin Ollama, y comprueba que reproduce byte a byte las salidas guardadas |
 | `python -m asistente comparar-modelos` | Corre cada modelo candidato con el mismo arnés y escribe `outputs/comparacion_modelos.md` |
-| `python -m asistente pantalla` | Abre [la pantalla](#la-pantalla) en `http://127.0.0.1:8790`. Con `--puerto` se cambia el puerto y con `--registro`, el archivo donde anota |
+| `python -m asistente abrir` | Lo mismo que `abrir.bat`: enciende Ollama si está cerrado, abre [la pantalla](#la-pantalla) en el navegador y, al terminar, apaga lo que encendió |
+| `python -m asistente pantalla` | Solo la pantalla, en `http://127.0.0.1:8790`, sin encender Ollama. Los dos comandos aceptan `--puerto` y `--registro`, el archivo donde anota |
 | `python -m asistente publicar` | Rehace `demo/`, [la pantalla en línea](#la-demo-en-línea) |
 
 ## La pantalla
 
+**La señal de arriba** dice si la IA está leyendo. Cambia sola, sin recargar la página, y al tocarla explica qué hacer:
+
+| Señal | Qué significa |
+|---|---|
+| Funcionando con LLM local | Ollama está abierto y tiene el modelo: la IA lee en vivo cada nota nueva |
+| Falta descargar el LLM local | Ollama está abierto, pero sin el modelo |
+| LLM local apagado | Ollama está cerrado: una nota nueva la leen solo las reglas |
+| IA: lecturas grabadas | Es [la demo en línea](#la-demo-en-línea) |
+
 **Pestaña «Médico».** Parte con los avisos de `MED-03`; en «Médico tratante» se elige otro, o todos.
 
+- El cuadro «La IA leyó esta nota» dice cuántas de sus citas se comprobaron, qué entendió que las reglas no y, si cambia, en qué habría quedado el paciente sin ella. «Ver qué respondió la IA» muestra su respuesta completa.
+- Junto a cada criterio, una marca dice si la IA coincidió con las reglas (`IA ✓`), lo leyó sola, no coincidió o no aportó.
 - Al tocar un criterio se marca su frase en la nota.
 - «Acepto evaluar», «Descartar» y «Visto» anotan en `registro/acciones_medico.csv`, el mismo archivo que usa el comando `registrar` y con las mismas reglas: el motivo de un descarte no puede traer datos personales, y un cambio de decisión queda como corrección. Para empezar de cero, borra ese archivo.
 - «¿Cómo se decidió?» abre la misma nota en la otra pestaña.
@@ -32,11 +44,12 @@ Todo se ejecuta desde la carpeta del proyecto. Requiere Python 3.10 o superior (
 
 | Forma | Qué trae |
 |---|---|
-| Un caso elegido | 8 notas que muestran algo: nombres raros, un dato que falta, una contradicción, una orden escondida |
+| Un caso elegido | 9 notas que muestran algo: frases que solo entiende la IA, nombres raros, un dato que falta, una contradicción, una orden escondida |
 | Una nota de las bases | Cualquiera de las 60, con los datos personales ya ocultos, para cambiarle algo y evaluarla otra vez |
 | Al azar | Una nota inventada. El generador sabe la respuesta y la pantalla dice si el asistente acertó |
 | A mano | La que escribas |
 
+- Al quitar la marca «Con la IA», la misma nota la leen solo las reglas. Así se ve la diferencia.
 - La respuesta a una nota de prueba no se guarda en el registro.
 - Los casos y las notas de las bases ya traen la lectura del modelo. Las demás las lee Ollama si está encendido; si no, solo las reglas, y la pantalla lo dice.
 - La pantalla solo se puede abrir desde este equipo, y otra página web no puede hablar con ella. Lo que el modelo lee en vivo se guarda, con los datos personales ya ocultos, en una carpeta temporal (`asistente_flujo_cache`) y no en `cache_llm/`.
@@ -48,8 +61,8 @@ Está en [entrega-cg.vercel.app](https://entrega-cg.vercel.app). Es la misma pan
 
 | Nota | Quién la lee en la demo |
 |---|---|
-| Las 60 de las bases, las 7 variantes y los 8 casos | Las reglas y el modelo, que ya las leyó antes en un equipo local |
-| Al azar o escrita a mano | Solo las reglas, dentro del navegador. La página indica que para usar el modelo hay que correr el proyecto en el equipo |
+| Las 60 de las bases, las 7 variantes y los 9 casos | Las reglas y la IA, que ya las leyó antes en un equipo local |
+| Al azar o escrita a mano | Solo las reglas, dentro del navegador. La página enlaza los pasos para que [la lea la IA en su equipo](../README.md#pruebe-la-ia-en-su-equipo) |
 
 - **La nota no sale del navegador.** La lee este mismo código Python, que ahí corre con [Pyodide](https://pyodide.org). De internet solo se baja el programa: unos 5 MB, una vez.
 - **Las notas originales del paquete no se publican,** porque traen datos personales. Se muestran con los datos ya ocultos.
@@ -82,15 +95,20 @@ Van antes del comando, por ejemplo `python -m asistente --lector reglas procesar
 | `--llm live` | Vuelve a llamar al modelo y actualiza la caché |
 | `--modelo NOMBRE` | Otro modelo de Ollama (por defecto, el de [`config/llm.json`](../config/llm.json)) |
 
-## Leer notas nuevas con el modelo
+## Leer notas nuevas con la IA
 
-Las lecturas de las 60 notas ya están en `cache_llm/`, así que **para revisar la entrega no hace falta instalar nada**. El modelo solo se llama si falta una lectura, por ejemplo con notas nuevas. Para eso:
+Las lecturas de las 60 notas ya están en `cache_llm/`, así que **para revisar la entrega no hace falta instalar nada**. La IA solo se llama si falta una lectura, por ejemplo con notas nuevas.
 
-1. instala [Ollama](https://ollama.com) (probado con 0.40.25);
-2. descarga el modelo (8 GB):
+**Una nota, en la pantalla.** Es lo más simple: [`abrir.bat`](../README.md#pruebe-la-ia-en-su-equipo) deja todo listo.
+
+**Un archivo de notas, en la consola.** Tiene que tener las mismas columnas que las notas del paquete, y Ollama tiene que estar abierto (probado con 0.40.25) y con el modelo:
 
 ```powershell
 ollama pull gemma4:12b
+```
+
+```powershell
+python -m asistente --notas mis_notas.csv --salida outputs/mis_notas --cache cache_mis_notas procesar
 ```
 
 ## Salidas
@@ -104,7 +122,9 @@ Están en [`outputs/`](../outputs/), ya generadas.
 | [`evidencia.jsonl`](../outputs/evidencia.jsonl) | Por nota y criterio: estado, motivo, citas `{texto, inicio, fin}` y la lectura de cada lector; de los datos personales solo `{tipo, inicio, fin}` |
 | [`metricas.md`](../outputs/metricas.md) | Evaluación completa, con cada lector por separado |
 | [`comparacion_modelos.md`](../outputs/comparacion_modelos.md) | Los 3 modelos candidatos con el mismo arnés |
+| [`redacciones/`](../outputs/redacciones/) | Evaluación sobre 55 notas con frases que nadie previó: [cuánto aporta la IA](validacion.md#redacciones-que-nadie-previó) |
 | [`variantes_ia2/`](../outputs/variantes_ia2/) | Evaluación sobre 7 variantes difíciles que el paquete no trae |
+| [`stress_ronda1/`](../outputs/stress_ronda1/) | Avisos y evaluación de las 25 notas a ciegas, después de corregir |
 | [`manifest.json`](../outputs/manifest.json) | sha256 de entradas y salidas, y el modelo exacto que leyó: digest, versión del prompt y huella de sus respuestas |
 
 ## Mapa del código
@@ -123,6 +143,7 @@ Están en [`outputs/`](../outputs/), ya generadas.
 | [`traza.py`](../asistente/traza.py) | Cuenta el recorrido de una nota etapa por etapa, con las mismas funciones que la corrida normal |
 | [`ficha.py`](../asistente/ficha.py) | Resume esa traza en la ficha que ve el médico |
 | [`pantalla.py`](../asistente/pantalla.py) y [`web/`](../asistente/web/) | El servidor local y la página, sin dependencias |
+| [`abrir.py`](../asistente/abrir.py) y [`abrir.bat`](../abrir.bat) | Encienden Ollama si hace falta, cargan el modelo, abren la pantalla y al final apagan lo que encendieron |
 | [`en_linea.py`](../asistente/en_linea.py) | Arma `demo/` y contesta dentro del navegador lo que en el equipo contesta `pantalla.py` |
 | [`ejemplos.py`](../asistente/ejemplos.py) | Los casos elegidos y el generador de notas al azar |
 | [`evaluacion.py`](../asistente/evaluacion.py) | Métricas, reglas B0 y B1, exactitud por criterio y por lector, y comparación de modelos |

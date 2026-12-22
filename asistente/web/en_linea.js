@@ -9,8 +9,8 @@ const bajar = (nombre) => (bajados[nombre] ??= fetch(`datos/${nombre}.json`).the
 const contestar = (codigo, texto) => new Response(texto, {status: codigo});
 const noCargo = () => contestar(503, JSON.stringify({error: "El asistente no pudo cargarse en este navegador. Las notas de las bases se pueden ver igual; para probar otra, corra el proyecto en su equipo."}));
 
-// Arriba a la derecha se ve si el asistente ya cargó.
-const estado = (texto) => { $("estadoOllama").textContent = `Demo en línea · datos ficticios · ${texto}`; };
+// Arriba se ve si el asistente ya cargó.
+const estado = (texto) => { $("avisoDemo").textContent = `Demo en línea · datos ficticios · ${texto}`; };
 estado("cargando el asistente…");
 
 const trabajador = new Worker("trabajador.js");

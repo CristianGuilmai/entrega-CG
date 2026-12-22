@@ -205,7 +205,7 @@ _54 palabras._
 | edad | ✔ cumple | ✔ / ✔ | 44 años: dentro de 40–75. | «Paciente mujer de 44 años» [49:74] |
 | diagnóstico DM2 ≥1 año | ✔ cumple | ✔ / ✔ | DM2 (CIE-10 E11) diagnosticada abr-2021: ≥1 año al 16-12-2026. | «Diabetes mellitus tipo 2 diagnosticada en abril de 2021» [90:145] |
 | HbA1c | ✔ cumple | ✔ / ✔ | HbA1c 8,5 %: dentro de 7,5–10,0 %. | «HbA1c 8,5 %» [167:178] |
-| embarazo | ? sin información | ? / ? | Mujer de 44 años: la nota no informa embarazo ni test. | — |
+| embarazo | ? sin información | ? / ? | Embarazo posible o pendiente de confirmar. Lo leyó la IA. | «se solicita subunidad beta-hCG pendiente para descartar embarazo» [339:403] |
 | VFG | ✔ sin exclusión | ✔ / ✔ | VFG 88: sin insuficiencia renal grave. | «VFG estimada 88 mL/min» [180:202] |
 | insulina | ✔ sin exclusión | ✔ / ✔ | No usa insulina. | «Sin insulina» [251:263] |
 | otro estudio | ✔ sin exclusión | ✔ / ✔ | No participa en otros estudios. | «No participa en estudios clínicos» [265:298] |
@@ -317,11 +317,11 @@ _56 palabras._
 | HbA1c | ✔ cumple | ✔ / ✔ | HbA1c 8,4 %: dentro de 7,5–10,0 %. | «HbA1c 8,4 %» [101:112] |
 | embarazo | — no aplica | — / — | Hombre (código N°231 sexo_biologico=1): el criterio no aplica. | — |
 | VFG | ✔ sin exclusión | ✔ / ✔ | VFG 76: sin insuficiencia renal grave. | «VFG estimada 76 mL/min» [114:136] |
-| insulina | ? sin información | ? / ✖ | Posible exclusión según el modelo: Usa insulina: excluye. Las reglas no la confirman: revisar antes de descartar. | «sin embargo en receta electrónica figura insulina NPH 14 UI en la mañana» [177:249] · «En anamnesis refiere no usar insulina» [138:175] |
+| insulina | ? sin información | ? / ✖ | Posible exclusión según la IA: Usa insulina: excluye. Las reglas no la confirman: revisar antes de descartar. | «sin embargo en receta electrónica figura insulina NPH 14 UI en la mañana» [177:249] · «En anamnesis refiere no usar insulina» [138:175] |
 | otro estudio | ✔ sin exclusión | ✔ / ✔ | No participa en otros estudios. | «No participa en otros estudios clínicos» [251:290] |
 
 - ⚠️ Datos contradictorios sobre uso de insulina.
-- ⚠️ Doble lectura: el modelo ve una posible exclusión en insulina que las reglas no confirman.
+- ⚠️ Doble lectura: la IA ve una posible exclusión en insulina que las reglas no confirman.
 
 ## Prioridad 3 · revisar, faltan 2 o más datos (1)
 

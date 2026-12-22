@@ -11,7 +11,7 @@ import pytest
 from asistente import pantalla as modulo
 from asistente.configuracion import RAIZ, RUTA_NOTAS
 from asistente.ejemplos import CASOS, nota_al_azar
-from asistente.en_linea import RUTA_DEMO, atender, publicar
+from asistente.en_linea import RUTA_DEMO, PantallaEnLinea, atender, publicar
 from asistente.ficha import ficha
 from asistente.pantalla import MAX_CUERPO, Pantalla
 from test_aceptacion import _sin_fugas, canarios
@@ -27,7 +27,7 @@ def recien_hecha(tmp_path_factory):
 @pytest.fixture(scope="module")
 def local():
     p = Pantalla()
-    p.ollama = lambda: None                                          # como en el navegador: sin modelo local
+    p.llm = PantallaEnLinea.llm.__get__(p)                           # como en el navegador: sin modelo local
     return p
 
 

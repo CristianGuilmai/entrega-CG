@@ -4,9 +4,16 @@ const M = {pacientes: [], registro: {}, motivos: [], pruebas: [], sel: null, pre
 const ESTADO = {pendiente: "Pendiente", visto: "Visto", acepto_evaluar: "Aceptó evaluar", descarto: "Descartado"};
 const ICONO = {ok: "✓", mal: "✗", rev: "?", na: "–"};
 const VIA_MEDICO = {
-  completa_modelo: "Este dato lo leyó solo el modelo: confírmelo con la cita.",
-  modelo_no_descarta_solo: "El modelo ve una posible exclusión que las reglas no confirman.",
-  discrepan: "Las reglas y el modelo no leyeron lo mismo.",
+  completa_modelo: "Confírmelo con la cita.",
+  modelo_no_descarta_solo: "La IA ve una posible exclusión que las reglas no confirman.",
+  discrepan: "Las reglas y la IA no leyeron lo mismo.",
+};
+const MARCA_IA = {                                          // junto a cada criterio, qué dijo la IA
+  coinciden: ["IA ✓", "La IA leyó la nota por su cuenta y llegó a lo mismo que las reglas"],
+  completa_modelo: ["lo leyó la IA", "Las reglas no entendieron esta frase; la IA sí"],
+  modelo_no_descarta_solo: ["IA ≠ reglas", "Ante la duda, a revisar: la IA nunca descarta sola"],
+  discrepan: ["IA ≠ reglas", "Ante la duda, a revisar"],
+  solo_reglas: ["solo reglas", "La IA no lo encontró, o su cita no se pudo comprobar en la nota"],
 };
 const accionDe = (f) => (f.prueba ? f.accion : M.registro[f.paciente]) || null;
 const cuando = (iso) => { const [f, h] = iso.split("T"); return `${f.split("-").reverse().join("-")} ${h.slice(0, 5)}`; };
@@ -63,8 +70,9 @@ function citasHtml(citas) { return citas.map((q) => `<q>${esc(q.texto)}</q>`).jo
 function criterioHtml(e) {
   const clase = claseEstado(e.estado, e.criterio), falta = e.estado === "sin_info";
   const dudosa = VIA_MEDICO[e.via] ? `<div class="dudosa">${esc(VIA_MEDICO[e.via])}</div>` : "";
+  const [marca, porque] = (e.estado !== "no_aplica" && MARCA_IA[e.via]) || [];       // «no aplica» lo decide el código por sexo o edad
   return `<li class="${clase}" data-c="${e.criterio}" tabindex="0"><span class="icono" aria-hidden="true">${ICONO[clase]}</span><div>
-    <div><b>${esc(INFO[e.criterio][0])}</b> <span class="meta">${esc(INFO[e.criterio][1])}</span></div>
+    <div><b>${esc(INFO[e.criterio][0])}</b> <span class="meta">${esc(INFO[e.criterio][1])}</span>${marca ? `<span class="marca ${e.via}" title="${esc(porque)}">${marca}</span>` : ""}</div>
     <div>${esc(e.motivo)}${falta && !e.citas.length ? " <b>Pida este dato.</b>" : ""}</div>${dudosa}${e.citas.length ? `<div class="citas">${citasHtml(e.citas)}</div>` : ""}</div></li>`;
 }
 function pintarNotaMedico() {
@@ -72,13 +80,33 @@ function pintarNotaMedico() {
   $("notaMedico").innerHTML = notaHtml(f.texto_tapado, f.datos_ocultos, marcas, M.foco);
   document.querySelectorAll("#ficha li[data-c]").forEach((li) => li.classList.toggle("foco", li.dataset.c === M.foco));
 }
+// Qué hizo la IA con esta nota, en palabras. Si no la leyó, por qué no y cómo hacer que la lea.
+function iaHtml(f) {
+  const ia = f.ia, modelo = esc(catalogo.modelo), caja = (titulo, detalle, texto, clase = "", boton = "") =>
+    `<section class="ia ${clase}"><h3><span class="logo-ia">IA</span>${titulo} <small>${detalle}</small></h3><p>${texto}</p>${boton}</section>`;
+  if (!ia) return caja("A esta nota le falta la IA", "la leyeron solo las reglas",
+    f.error_ia ? "El LLM local no respondió. Revise que Ollama siga abierto y evalúela otra vez." :
+    f.pedido?.modo === "reglas" ? "Se pidió leerla sin la IA. Marque «Con la IA» para comparar." :
+    catalogo.en_linea ? `En esta página no corre el modelo. ${enSuEquipo("Abra el proyecto en su equipo")}, que es un solo archivo, y ${modelo}, un LLM local, la leerá en vivo.` :
+    estadoIA() === "conectado" ? `${modelo} ya está conectado: evalúela otra vez.` : `Encienda el LLM local (${modelo}) y evalúela otra vez.`, "sin");
+  const de = (...vias) => f.criterios.filter((e) => vias.includes(e.via)).map((e) => e.criterio), n = ia.citas.length;
+  const soloIA = de("completa_modelo"), choca = de("discrepan", "modelo_no_descarta_solo");
+  const texto = [`Copió de la nota la frase que respalda ${n} ${n === 1 ? "criterio, y el código comprobó que está ahí" : "criterios, y el código comprobó que todas están ahí"}.`];
+  if (ia.sin_mencion.length) texto.push(`De ${esc(enFrase(ia.sin_mencion))} dice que la nota no habla.`);
+  if (ia.descartadas.length) texto.push(`Lo que leyó de ${esc(enFrase(ia.descartadas))} no se pudo comprobar, así que no se usa.`);
+  if (soloIA.length) texto.push(`<b>Entendió algo que las reglas no: ${esc(enFrase(soloIA))}.</b>`);
+  if (choca.length) texto.push(`<b>No leyó lo mismo que las reglas en ${esc(enFrase(choca))}</b>: queda para revisar, porque la IA nunca descarta sola.`);
+  if (ia.sin_ia !== f.resultado) texto.push(`<b>Sin la IA, esta nota quedaba en «${ETIQUETA[ia.sin_ia].toLowerCase()}».</b>`);
+  else if (!de("solo_reglas").length && !soloIA.length && !choca.length) texto.push("Coincide con las reglas en todo.");
+  const otra = soloIA.length ? "" : ' <button data-hacer="caso-ia">Ver una nota que solo la IA entiende</button>';
+  return caja("La IA leyó esta nota", `${esc(ia.modelo)}, un LLM local · ${num(ia.segundos)} s${ia.en_vivo ? " · en vivo" : " · lectura grabada"}`, texto.join(" "), "",
+              `<button data-hacer="ia">Ver qué respondió la IA →</button>${otra}`);
+}
 function pintarFicha() {
   const f = M.sel, caja = $("ficha");
   if (!f) { caja.innerHTML = `<p class="vacio">${E.abierto.medico ? "Elija un caso, pida una nota al azar o escriba la suya." : "No hay pacientes en esta lista."}</p>`; return; }
   const n = f.datos_ocultos.length, grupo = (t, pide, cs) => `<section><h3>${t} <small>${pide}</small></h3><ul class="criterios">${f.criterios.filter((e) => cs(e)).map(criterioHtml).join("")}</ul></section>`;
-  const demo = !!catalogo.en_linea;
-  const leida = f.modelo ? `Leída por las reglas y por ${esc(f.modelo)}, ${demo ? "que corrió antes en un equipo local" : "en este equipo"}.` :
-    `Leída solo por las reglas${demo ? `, dentro de su navegador. Para leerla también con el modelo local, ${enSuEquipo()}` : ""}. ${f.error_modelo ? "El modelo local no respondió." : demo || catalogo.ollama || f.pedido?.modo === "reglas" ? "" : "El modelo local está apagado."}`;
+  const demo = !!catalogo.en_linea, alertas = f.alertas.filter((a) => !a.startsWith("Doble lectura:"));     // eso ya lo cuenta iaHtml
   caja.innerHTML = `
     <header><div><h2>${esc(f.paciente)}</h2><p>${esc(f.sexo)}, ${esc(f.edad || "edad sin informar")}${f.cie10 ? ` · CIE-10 ${esc(f.cie10)}` : ""}</p>
       <p class="meta">${esc(f.nota_id)} · ${f.prueba ? "nota de prueba, sus respuestas no se guardan" : `médico tratante ${esc(f.medico_id)}${demo ? " · demo: su respuesta no se guarda" : ""}`} · ${n === 0 ? "no traía datos personales" : n === 1 ? "1 dato personal oculto" : `${n} datos personales ocultos`}</p></div>
@@ -86,9 +114,10 @@ function pintarFicha() {
     <section class="alerta ${f.resultado}"><h3>${ETIQUETA[f.resultado]} <small>${f.aviso ? `aviso de ${f.aviso.palabras} palabras, máximo ${f.aviso.limite}` : "no se envía aviso"}</small></h3>
       <p>${f.aviso ? esc(f.aviso.texto) : `${f.criterios.filter((e) => f.descartan.includes(e.criterio)).map((e) => esc(e.motivo)).join(" ")} Queda en la auditoría con su cita.`}</p>
       ${f.aviso ? `<div id="acciones">${accionesHtml(f)}</div><p id="errorAccion" class="error" role="alert"></p>` : ""}</section>
-    ${f.alertas.length ? `<ul class="alertas">${f.alertas.map((a) => `<li>${esc(a)}</li>`).join("")}</ul>` : ""}
+    ${alertas.length ? `<ul class="alertas">${alertas.map((a) => `<li>${esc(a)}</li>`).join("")}</ul>` : ""}
+    ${iaHtml(f)}
     <div class="grupos">${grupo("Inclusión", "debe cumplir las 3", (e) => INCLUSIONES.includes(e.criterio))}${grupo("Exclusión", "no puede tener ninguna", (e) => !INCLUSIONES.includes(e.criterio))}</div>
-    <section><h3>Nota clínica <small>toque un criterio para ver su frase</small></h3><div id="notaMedico"></div><p class="meta">${leida}</p></section>`;
+    <section><h3>Nota clínica <small>toque un criterio para ver su frase</small></h3><div id="notaMedico"></div></section>`;
   pintarNotaMedico();
 }
 
@@ -101,8 +130,9 @@ async function registrar(accion, motivo = "") {
     M.cambiando = M.descartando = false; pintarLista(); pintarFicha();
   } catch (error) { $("errorAccion").textContent = error.message; }
 }
-function verComoFunciona(f) {
-  E.abierto.flujo = !!f.prueba; cambiarPestana("flujo");
+// etapa: la que tiene que quedar abierta en el inspector al terminar. Si no se dice, la decisión.
+function verComoFunciona(f, etapa) {
+  E.abierto.flujo = !!f.prueba; cambiarPestana("flujo"); mostrarAlFinal = etapa;
   if (f.prueba) procesar(f.pedido);
   else {
     $("fuente").value = "oficial"; llenarNotas(); $("nota_id").value = f.nota_id; $("modelo").value = catalogo.modelo; $("modo").value = "replay";
@@ -113,14 +143,18 @@ function verComoFunciona(f) {
 // Una nota que no está en la lista (de prueba o una variante). Si ya se evaluó con el mismo número, se reemplaza.
 async function evaluarEnMedico(pedido) {
   $("evaluar").disabled = true; M.sel = null; pintarLista();
-  $("ficha").innerHTML = `<p class="vacio">Leyendo la nota${catalogo.ollama ? ". El modelo local puede tardar unos segundos" : catalogo.en_linea ? ". La primera vez, el asistente se carga en su navegador" : ""}…</p>`;
+  const conIA = estadoIA() === "conectado" && pedido.modo !== "reglas", inicio = Date.now();
+  $("ficha").innerHTML = conIA ? `<section class="ia leyendo"><h3><span class="logo-ia">IA</span>La IA está leyendo la nota… <small><span id="segundos">0</span> s</small></h3>
+      <p>${esc(catalogo.modelo)} corre en este equipo. La primera nota tarda más, porque el modelo se carga en la memoria.</p></section>` :
+    `<p class="vacio">Leyendo la nota${catalogo.en_linea ? ". La primera vez, el asistente se carga en su navegador" : ""}…</p>`;
+  const reloj = conIA && setInterval(() => { if ($("segundos")) $("segundos").textContent = Math.round((Date.now() - inicio) / 1000); }, 500);
   try {
     const f = Object.assign(await pedir("/api/evaluar", pedido), {prueba: true, pedido, accion: null});
     M.pruebas = [f, ...M.pruebas.filter((p) => p.nota_id !== f.nota_id)].slice(0, 12);
     abrirPaciente(f);
     if (pedido.texto) comparar(f.resultado, f.texto_sanitizado);
   } catch (error) { $("ficha").innerHTML = `<p class="error" role="alert">${esc(error.message)}</p>`; }
-  $("evaluar").disabled = false;
+  clearInterval(reloj); $("evaluar").disabled = false;
 }
 function verEnMedico(pedido) {
   cambiarPestana("medico");
@@ -150,6 +184,8 @@ $("ficha").addEventListener("click", (ev) => {
   if (li) { M.foco = M.foco === li.dataset.c ? null : li.dataset.c; pintarNotaMedico(); }
   if (motivo) { $("motivo").value = motivo; $("motivo").focus(); }
   if (hacer === "flujo") verComoFunciona(M.sel);
+  else if (hacer === "ia") verComoFunciona(M.sel, "lector_b_respuesta");
+  else if (hacer === "caso-ia") { abrirEditor(true); $("conIA").checked = true; pintarIA(); ponerCaso("ia"); evaluarNota(); scrollTo(0, 0); }
   else if (hacer === "acepto_evaluar" || hacer === "visto") registrar(hacer);
   else if (hacer) {
     M.descartando = hacer === "descartar"; if (hacer !== "descartar") M.cambiando = hacer === "cambiar";

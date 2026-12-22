@@ -73,6 +73,38 @@ def test_examen(examen, forma):
     assert de_mas.total() <= tope_mas, f"palabras tapadas de más: {dict(de_mas)}"
 
 
+def test_la_gramatica_sola_encuentra_nombres_que_nadie_anoto(monkeypatch):
+    """Sin ningún diccionario de nombres, la forma, el contexto y la gramática ocultan 83,6 % (la cifra del README)."""
+    from asistente import nombres, privacidad
+    motor = nombres.Motor()
+    for clase in ("nombres_frecuentes", "nivel3_ambiguas", "lugar_y_nombre"):
+        motor.voc.clases[clase] = set()
+    monkeypatch.setattr(nombres, "cargar_motor", lambda: motor)
+    monkeypatch.setitem(globals(), "detectar",
+                        lambda t: [privacidad.SpanPII("NOMBRE", s.inicio, s.fin) for s in nombres.sellar(t)])
+    a_la_vista = total = 0
+    for examen in range(1, 6):
+        vista, _, palabras, _ = medir(examen, "como se escribió")
+        a_la_vista, total = a_la_vista + vista.total(), total + palabras
+    assert (total - a_la_vista, total) == (1647, 1971)
+
+
+def test_no_tapa_los_diagnosticos_ni_los_remedios_de_las_listas():
+    """Cada palabra de la CIE-10 y cada remedio, en una frase clínica. Las cifras están en el README."""
+    from asistente import nombres
+    from asistente.nombres.vocabulario import RUTA_CIE10, _palabras
+
+    def tapadas(palabras, frase):
+        a = frase.index("{}")
+        return {p for p in palabras if any(a <= s.inicio < a + len(p) for s in nombres.sellar(frase.format(p)))}
+
+    remedios = nombres.cargar_motor().voc.clases["farmacos"]
+    assert tapadas(_palabras(RUTA_CIE10), "Paciente de 60 años con {} en control.") == {"grafito"}
+    assert not tapadas(remedios, "Paciente toma {} 10 mg al día.") | tapadas(remedios, "Se indica {} y control en un mes.")
+    assert (len(_palabras(RUTA_CIE10)), len(remedios)) == (5257, 558)
+    assert not tapadas(["suspender", "suspendió", "suspendiendo"], "Control. Paciente refiere {} metformina hace un mes.")
+
+
 if __name__ == "__main__":
     for (examen, forma) in TOPES:
         v, m, n, o = medir(examen, forma)

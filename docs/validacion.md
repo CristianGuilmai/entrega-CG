@@ -2,9 +2,10 @@
 
 1. [Casos límite](#casos-límite)
 2. [Errores por criterio](#errores-por-criterio)
-3. [Variantes difíciles](#variantes-difíciles)
-4. [Prueba a ciegas, Ronda 1](#prueba-a-ciegas-ronda-1)
-5. [Notas al azar y frases sueltas](#notas-al-azar-y-frases-sueltas)
+3. [Redacciones que nadie previó](#redacciones-que-nadie-previó): cuánto aporta la IA
+4. [Variantes difíciles](#variantes-difíciles)
+5. [Prueba a ciegas, Ronda 1](#prueba-a-ciegas-ronda-1)
+6. [Notas al azar y frases sueltas](#notas-al-azar-y-frases-sueltas)
 
 ## Casos límite
 
@@ -55,20 +56,70 @@
 
 En las 30 notas oficiales no hay ninguno: 210/210. Los errores aparecen fuera del paquete:
 
-| Criterio | 7 variantes difíciles (49 criterios) | Ronda 1 a ciegas, antes de corregir (175 criterios) |
-|---|---|---|
-| Edad | 1 | 3 |
-| Diagnóstico | 0 | 0 |
-| HbA1c | 0 | 0 |
-| Embarazo | 0 | 2 |
-| VFG | 1 | 0 |
-| Insulina | 2 | 3 |
-| Otro estudio | 0 | 2 |
-| **Total** | **4** | **10** |
+| Criterio | 7 variantes difíciles (49 criterios) | Ronda 1 a ciegas, antes de corregir (175 criterios) | 55 redacciones (385 criterios) |
+|---|---|---|---|
+| Edad | 1 | 3 | 0 |
+| Diagnóstico | 0 | 0 | 3 |
+| HbA1c | 0 | 0 | 3 |
+| Embarazo | 0 | 2 | 2 |
+| VFG | 1 | 0 | 1 |
+| Insulina | 2 | 3 | 3 |
+| Otro estudio | 0 | 2 | 4 |
+| **Total** | **4** | **10** | **16** |
 
-- **De los 14 errores, 11 son «no lo entendí»:** el criterio quedó sin información y el paciente fue a revisar, el lado seguro.
+- **De los 30 errores, 27 son «no lo entendí»:** el criterio quedó sin información y el paciente fue a revisar, el lado seguro.
 - **Los otros 3 leyeron un dato al revés** y llevaron a una decisión equivocada: STR-006 (embarazo), STR-021 y STR-002 (insulina). El [README](../README.md#3-errores-explicados-ca7) los explica; ya están corregidos.
-- **La insulina es el criterio más difícil** (5 de 14): se escribe con marcas, bombas, negaciones y suspensiones. La HbA1c y el diagnóstico no fallaron en estas 32 notas.
+- **La insulina es el criterio que más falla** (8 de 30), y después la participación en otro estudio (6): se cuentan con frases, no con un número.
+
+## Redacciones que nadie previó
+
+Mide cuánto aporta la IA cuando cambia la manera de decir las cosas. Son 55 notas iguales salvo en una frase, como «Se le ofreció insulina y la rechazó», «Ya pasó la menopausia» o «Los riñones filtran a 62 mL/min». Las notas y sus etiquetas se fijaron antes de que la IA leyera ninguna:
+
+- `redacciones_notas.csv` · sha256 `035ae8de00509f5f99949e3bda58aa48dd27587affc5f79982509969cd0e4523`
+- `redacciones_etiquetas.csv` · sha256 `bd4a8a57e722bd6c025edce67e43ab3bdf3c16cfc6b8f0601fe5bf13d9337bff`
+
+Se corrió una sola vez, y después no se cambió ni una regla, ni el prompt, ni la verificación:
+
+| 55 notas | Exactitud | Candidatos reconocidos, de 35 | Candidatos perdidos | Costo |
+|---|---|---|---|---|
+| B0 · palabras clave | 17/55 | 0 | 35 | 365 |
+| B1 · palabras clave + negación + umbrales | 25/55 | 19 | 13 | 179 |
+| Solo reglas | 18/55 | 9 | 0 | 37 |
+| Solo la IA (`gemma4:12b`) | 34/55 | 19 | 0 | 21 |
+| **Doble lectura** | **39/55** | **30** | **0** | **16** |
+
+**Dónde aporta.** Sobre todo en lo que se cuenta con frases y no con un número:
+
+| Criterio | Solo reglas | Doble lectura |
+|---|---|---|
+| Insulina | 39/55 | 52/55 |
+| Otro estudio | 45/55 | 51/55 |
+| Embarazo | 52/55 | 53/55 |
+| VFG | 53/55 | 54/55 |
+| Edad | 55/55 | 55/55 |
+| Diagnóstico | 52/55 | 52/55 |
+| HbA1c | 52/55 | 52/55 |
+
+**Los 16 errores que quedan van a revisar.** Ninguno descarta a un candidato ni avisa uno falso:
+
+- **En 8, la IA leyó bien la exclusión** («Cursa su semana 14 de gestación»), pero no puede descartar sola. El médico la recibe con su cita.
+- **En 7, el código no pudo comprobar o calcular lo que leyó:** de «La glicosilada salió en 8,6» copió solo «8,6», y de «cuando tenía 50 años» no se saca una fecha.
+- **En 1, no encontró el dato:** «Es la primera vez que se le ofrece entrar a una investigación».
+
+**Por qué los dos juntos aciertan más que la IA sola.** En 19 notas copió «59» como cita de la edad, y la verificación exige al menos 4 caracteres. Leyó bien, pero una cita así no se puede comprobar, y la edad la ponen las reglas. También al revés: de «Las dosis de insulina se las administra su señora», la IA dijo que la nota no habla de insulina, y las reglas sí vieron el uso.
+
+**Qué tan a ciegas es.** Para la IA, del todo: no había leído ninguna frase. Para las reglas, no:
+
+- las frases las escribió Claude, que también programó las reglas;
+- a 27 de las 55 ya las habían leído las reglas antes de fijar la lista (ninguna se sacó por su resultado), y una, «Función renal conservada», ya estaba en los tests.
+
+Por eso muestra cuánto agrega la IA, no cuánto acertaría el asistente en un hospital. Lo mismo con los arreglos que sugiere: aceptar una edad de dos cifras subiría la cifra de la IA sola, pero no se hizo, para no ajustar nada después de ver el resultado.
+
+Para repetirla con las lecturas grabadas, sin Ollama:
+
+```powershell
+python -m asistente --notas stress/redacciones_notas.csv --salida outputs/redacciones --cache stress/cache_redacciones --llm replay evaluar --etiquetas stress/redacciones_etiquetas.csv --titulo "Redacciones que nadie previó · 55 notas"
+```
 
 ## Variantes difíciles
 

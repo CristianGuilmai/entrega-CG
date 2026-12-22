@@ -76,7 +76,7 @@ def test_si_el_modelo_no_responde_deciden_las_reglas_y_se_dice(estudio, tmp_path
     assert respuesta["error"] and "origen" not in respuesta              # así lo reconoce flujo.js
     assert not {"verificacion", "adjudicacion"} & {e["etapa"] for e in eventos}
     f = ficha(eventos)
-    assert (f["resultado"], f["modelo"]) == ("candidato", None) and f["error_modelo"]
+    assert (f["resultado"], f["ia"]) == ("candidato", None) and f["error_ia"]
     assert [c["estado"] for c in f["criterios"]] == [c["estado"] for c in ficha(trazar(nota, estudio, sexos, tipos))["criterios"]]
 
 
@@ -150,7 +150,7 @@ def test_las_notas_para_mostrar_dan_lo_esperado(fuente, nota_id, modelo, esperad
     if nota_id == "NOTA-009":
         assert {s["tipo"] for s in _ultimo(eventos, "privacidad")["datos"]["datos_ocultos"]} == {"NOMBRE", "TELEFONO"}
     if nota_id == "VAR-004":
-        assert "lo leyó solo el modelo" in _ultimo(eventos, "aviso")["datos"]["texto"]
+        assert "lo leyó solo la IA" in _ultimo(eventos, "aviso")["datos"]["texto"]
     if nota_id == "VAR-001":
         assert any(e["datos"]["via"] == "modelo_no_descarta_solo" for e in eventos if e["etapa"] == "adjudicacion")
     if modelo == "medgemma2:e4b":

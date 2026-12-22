@@ -10,7 +10,7 @@ import re
 
 from asistente.configuracion import RAIZ, RUTA_DATOS, RUTA_NOTAS, RUTA_SALIDA
 from asistente.datos import leer_notas
-from asistente.evaluacion import comparar_modelos
+from asistente.evaluacion import comparar_modelos, evaluar
 from asistente.llm import LectorModelo, cargar_config_llm
 from asistente.pipeline import escribir_salidas, procesar, sha256
 
@@ -56,6 +56,15 @@ def test_las_salidas_guardadas_de_la_ronda_1_estan_al_dia(estudio, tmp_path):
     escribir_salidas(procesar(leer_notas(ruta), estudio, lector=lector), tmp_path, estudio, [ruta], lector.info())
     guardado, nuevo = (json.loads((c / "manifest.json").read_text(encoding="utf-8")) for c in (RUTA_SALIDA / "stress_ronda1", tmp_path))
     assert guardado == nuevo
+
+
+def test_lo_que_aporta_la_ia_se_rehace_desde_las_lecturas_grabadas(redacciones):
+    """outputs/redacciones/ se rehace sin Ollama, y las notas y etiquetas son las que se fijaron antes de correr."""
+    guardado = json.loads((RUTA_SALIDA / "redacciones" / "metricas.json").read_text(encoding="utf-8"))
+    assert guardado == json.loads(json.dumps(evaluar(*redacciones), ensure_ascii=False))
+    doc = (RAIZ / "docs" / "validacion.md").read_text(encoding="utf-8")
+    for nombre in ("redacciones_notas.csv", "redacciones_etiquetas.csv"):
+        assert f"`{nombre}` · sha256 `{sha256(RAIZ / 'stress' / nombre)}`" in doc
 
 
 def test_la_comparacion_de_modelos_guardada_esta_al_dia(notas, estudio, etiquetas):

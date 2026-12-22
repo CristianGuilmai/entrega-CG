@@ -189,6 +189,24 @@ class ClienteOllama:
             cuerpo["think"] = pensar
         return self._pedir("/api/chat", cuerpo)
 
+    def cargar(self, modelo: str, opciones: dict, keep_alive: str) -> None:
+        """Deja el modelo en la memoria sin leer nada: un pedido sin mensajes solo lo carga."""
+        self._pedir("/api/chat", {"model": modelo, "messages": [], "options": opciones, "keep_alive": keep_alive})
+
+
+def estado_llm(config: ConfigLLM, modelo: str | None = None) -> dict:
+    """Si el modelo puede leer ahora mismo: «conectado», «falta_modelo» (Ollama responde, pero no lo tiene) o «apagado»."""
+    modelo, version, estado = modelo or config.modelo, None, "apagado"
+    cliente = ClienteOllama(config.url)
+    try:
+        version = cliente.version()
+        estado = "falta_modelo"
+        cliente.modelo_local(modelo)                  # también lo rechaza si corre en un servidor remoto
+        estado = "conectado"
+    except ErrorModelo:
+        pass
+    return {"estado": estado, "modelo": modelo, "ollama": version}
+
 
 # ======================================================================================= caché
 class CacheModelo:

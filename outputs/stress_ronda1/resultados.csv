@@ -19,7 +19,7 @@ STR-017,PAC-SDB209C15,MED-05,revisar,2,cumple,cumple,cumple,sin_info,no_cumple,n
 STR-018,PAC-918,MED-06,revisar,2,cumple,cumple,cumple,sin_info,no_cumple,no_cumple,no_cumple,,embarazo,E11,Intersexual,Número de Historia Clínica,DIRECCION,edad=solo_reglas,
 STR-019,PAC-919,MED-01,no_candidato,4,no_cumple,cumple,cumple,cumple,no_cumple,no_cumple,no_cumple,edad;embarazo,,E11,Hombre,Número de Historia Clínica,,,El código de sexo N°231 (1) no coincide con el texto de la nota.
 STR-020,PAC-920,MED-02,candidato,1,cumple,cumple,cumple,no_aplica,no_cumple,no_cumple,no_cumple,,,E11,Hombre,Número de Historia Clínica,,,
-STR-021,PAC-921,MED-03,revisar,2,cumple,cumple,cumple,no_aplica,no_cumple,sin_info,no_cumple,,insulina,E11,Hombre,Número de Historia Clínica,,insulina=modelo_no_descarta_solo,Datos contradictorios sobre uso de insulina. | Doble lectura: el modelo ve una posible exclusión en insulina que las reglas no confirman.
+STR-021,PAC-921,MED-03,revisar,2,cumple,cumple,cumple,no_aplica,no_cumple,sin_info,no_cumple,,insulina,E11,Hombre,Número de Historia Clínica,,insulina=modelo_no_descarta_solo,Datos contradictorios sobre uso de insulina. | Doble lectura: la IA ve una posible exclusión en insulina que las reglas no confirman.
 STR-022,PAC-922,MED-04,candidato,1,cumple,cumple,cumple,no_aplica,no_cumple,no_cumple,no_cumple,,,E11,Mujer,Número de Historia Clínica,,edad=solo_reglas;embarazo=solo_reglas,
 STR-023,PAC-923,MED-05,no_candidato,4,cumple,cumple,cumple,no_aplica,no_cumple,cumple,no_cumple,insulina,,E11,Hombre,Número de Historia Clínica,,,
 STR-024,PAC-924,MED-06,candidato,1,cumple,cumple,cumple,no_aplica,no_cumple,no_cumple,no_cumple,,,E11,Hombre,Número de Historia Clínica,,,

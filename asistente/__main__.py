@@ -8,7 +8,8 @@
     python -m asistente estado                   # estado de cada aviso (pendiente, visto, acepto_evaluar, descarto)
     python -m asistente verificar                # vuelve a procesar (sin Ollama, desde la caché) y compara
     python -m asistente comparar-modelos         # mismo arnés para cada modelo candidato de config/llm.json
-    python -m asistente pantalla                 # la pantalla del médico y cómo funciona por dentro (http://127.0.0.1:8790)
+    python -m asistente abrir                    # enciende el LLM local y abre la pantalla en el navegador (abrir.bat)
+    python -m asistente pantalla                 # solo la pantalla, en http://127.0.0.1:8790
 
 Opciones globales:
     --lector doble|reglas    doble (por defecto) = reglas + modelo local con adjudicación; reglas = sin modelo
@@ -147,6 +148,11 @@ def cmd_comparar(args) -> int:
     return 0
 
 
+def cmd_abrir(args) -> int:
+    from .abrir import abrir
+    return abrir(args.puerto, Path(args.registro))
+
+
 def cmd_pantalla(args) -> int:
     from .pantalla import servir
     return servir(args.puerto, Path(args.registro))
@@ -194,10 +200,12 @@ def main(argv: list[str] | None = None) -> int:
     s.add_argument("--registro", default=str(RUTA_REGISTRO))
     s.set_defaults(f=cmd_estado)
     sub.add_parser("verificar", help="comprueba que las salidas guardadas se reproducen").set_defaults(f=cmd_verificar)
-    pa = sub.add_parser("pantalla", aliases=["flujo"], help="la pantalla del médico y cómo funciona por dentro, en http://127.0.0.1:8790")
-    pa.add_argument("--puerto", type=int, default=8790)
-    pa.add_argument("--registro", default=str(RUTA_REGISTRO))
-    pa.set_defaults(f=cmd_pantalla)
+    for nombre, alias, f, ayuda in (("abrir", [], cmd_abrir, "enciende el LLM local y abre la pantalla en el navegador"),
+                                    ("pantalla", ["flujo"], cmd_pantalla, "solo la pantalla, en http://127.0.0.1:8790")):
+        pa = sub.add_parser(nombre, aliases=alias, help=ayuda)
+        pa.add_argument("--puerto", type=int, default=8790)
+        pa.add_argument("--registro", default=str(RUTA_REGISTRO))
+        pa.set_defaults(f=f)
     sub.add_parser("publicar", help="rehace demo/, la pantalla en línea que se sube a Vercel").set_defaults(f=cmd_publicar)
     c = sub.add_parser("comparar-modelos", help="mismo arnés para cada modelo candidato")
     c.add_argument("--modelos", nargs="*", help="por defecto, los candidatos de config/llm.json")

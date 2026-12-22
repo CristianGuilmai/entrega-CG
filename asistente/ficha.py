@@ -10,6 +10,20 @@ from collections.abc import Iterable
 from .extractor import CRITERIOS
 
 
+def _lectura_ia(etapas: dict[str, dict], por_criterio: dict[str, dict[str, dict]]) -> dict | None:
+    """Qué hizo el modelo con esta nota. None si no la leyó."""
+    if not etapas["salida"]["doble_lectura"]:
+        return None
+    respuesta, grupos = etapas["lector_b_respuesta"], {"citas": [], "sin_mencion": [], "descartadas": []}
+    for c, leido in por_criterio.items():
+        v = leido["verificacion"]
+        if v["evaluacion"]["estado"] == "no_aplica":            # lo decide el código por sexo o edad, no el modelo
+            continue
+        grupos["descartadas" if v["rechazo"] else "citas" if v["usada"] else "sin_mencion"].append(c)
+    return {"modelo": etapas["lector_b_envio"]["modelo"], "segundos": respuesta["segundos"],
+            "en_vivo": respuesta["origen"] == "en vivo", "sin_ia": etapas["decision"]["sin_ia"], **grupos}
+
+
 def ficha(eventos: Iterable[dict]) -> dict:
     etapas: dict[str, dict] = {}
     por_criterio: dict[str, dict[str, dict]] = {c: {} for c in CRITERIOS}
@@ -37,6 +51,5 @@ def ficha(eventos: Iterable[dict]) -> dict:
         "criterios": criterios,
         "texto_tapado": entrada["texto_tapado"], "texto_sanitizado": privacidad["texto_sanitizado"],
         "datos_ocultos": [{k: s[k] for k in ("tipo", "inicio", "fin")} for s in privacidad["datos_ocultos"]],
-        "modelo": etapas["lector_b_envio"]["modelo"] if etapas["salida"]["doble_lectura"] else None,
-        "error_modelo": etapas.get("lector_b_respuesta", {}).get("error"),
+        "ia": _lectura_ia(etapas, por_criterio), "error_ia": etapas.get("lector_b_respuesta", {}).get("error"),
     }

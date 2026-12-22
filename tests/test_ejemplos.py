@@ -44,8 +44,9 @@ def fichas(estudio):
 @pytest.mark.parametrize("caso", CASOS, ids=lambda c: c["clave"])
 def test_cada_caso_da_lo_que_dice_con_y_sin_el_modelo(caso, fichas):
     solo_reglas, doble = fichas[caso["clave"]]
-    assert solo_reglas["resultado"] == doble["resultado"] == caso["esperado"]
-    assert doble["modelo"] == cargar_config_llm().modelo, "falta su lectura: python -m asistente.ejemplos, con Ollama encendido"
+    assert doble["ia"], "falta su lectura: python -m asistente.ejemplos, con Ollama encendido"
+    assert doble["resultado"] == caso["esperado"] and solo_reglas["resultado"] == caso.get("solo_reglas", caso["esperado"])
+    assert (doble["ia"]["modelo"], doble["ia"]["sin_ia"]) == (cargar_config_llm().modelo, solo_reglas["resultado"])
 
 
 def test_lo_que_promete_cada_caso_es_cierto(fichas, estudio):
@@ -55,6 +56,9 @@ def test_lo_que_promete_cada_caso_es_cierto(fichas, estudio):
     assert not any(n in texto for n in ("Yusneidy", "Dolores", "Kintu", "Huaiquipán"))
     assert all(p in texto for p in ("dolores lumbares", "enfermedad de Wilson", "Glafornil 850 mg"))
 
+    lo_leyo_la_ia = {c: e["citas"][0]["texto"] for c, e in estados["ia"].items() if e["via"] == "completa_modelo"}
+    assert "la insulina no ha sido necesaria" in lo_leyo_la_ia["insulina"] and "Nunca ha sido voluntario" in lo_leyo_la_ia["otro_estudio"]
+    assert fichas["ia"][0]["faltan"] == list(lo_leyo_la_ia) and "Confirme insulina, otro estudio" in fichas["ia"][1]["aviso"]["texto"]
     assert fichas["completa"][1]["prioridad"] == 1
     assert fichas["falta"][1]["faltan"] == ["hba1c"]
     completada = _caso("falta")["texto"] + " HbA1c 8,1 %."

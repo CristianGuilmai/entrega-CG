@@ -68,9 +68,9 @@ def identificador_seguro(nota: Nota, tipos: dict[str, str]) -> tuple[str, str | 
 
 
 _ALERTA_VIA = {
-    "discrepan": "Doble lectura: reglas y modelo no coinciden en {c}; queda para revisar.",
-    "modelo_no_descarta_solo": "Doble lectura: el modelo ve una posible exclusión en {c} que las reglas no confirman.",
-    "completa_modelo": "Doble lectura: el dato de {c} lo leyó solo el modelo; conviene mirar su cita.",
+    "discrepan": "Doble lectura: las reglas y la IA no coinciden en {c}; queda para revisar.",
+    "modelo_no_descarta_solo": "Doble lectura: la IA ve una posible exclusión en {c} que las reglas no confirman.",
+    "completa_modelo": "Doble lectura: el dato de {c} lo leyó solo la IA; conviene mirar su cita.",
 }
 
 

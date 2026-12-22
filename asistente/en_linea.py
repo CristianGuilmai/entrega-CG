@@ -33,8 +33,8 @@ class PantallaEnLinea(Pantalla):
     def __init__(self) -> None:
         super().__init__(registro=Path("sin-registro.csv"))      # no existe ni se crea: nada se guarda
 
-    def ollama(self) -> None:
-        return None                                              # en el navegador no hay un modelo local
+    def llm(self, modelo: str | None = None) -> dict:             # en el navegador no hay un modelo local
+        return {"estado": "apagado", "modelo": modelo or self.config.modelo, "ollama": None}
 
     def registrar(self, pedido: dict) -> dict:
         return super().registrar({**pedido, "prueba": True})     # valida igual, sin guardar

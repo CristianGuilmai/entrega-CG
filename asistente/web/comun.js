@@ -13,6 +13,7 @@ const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
 const num = (x) => Number(x).toLocaleString("es-CL");
 const nombres = (criterios) => criterios.map((c) => INFO[c][0]).join(", ");
+const enFrase = (criterios) => new Intl.ListFormat("es").format(criterios.map((c) => INFO[c][0].replace(/^[A-ZÁ-Ú](?=[a-zá-ú]{3})/, (l) => l.toLowerCase())));
 
 let catalogo = {fuentes: {}, modelos: [], ejemplos: [], sexos: {}};
 
@@ -25,7 +26,7 @@ function pill(estado, texto = "", criterio = "") { return `<span class="pill ${c
 
 // Por dónde se le habla al asistente. En la demo en línea contesta el propio navegador (en_linea.js).
 let llamar = (ruta, opciones) => fetch(ruta, opciones);
-const enSuEquipo = () => { const r = catalogo.en_linea?.repositorio, t = "corra el proyecto en su equipo"; return r ? `<a href="${esc(r)}#cómo-correrlo" target="_blank" rel="noopener">${t}</a>` : t; };
+const enSuEquipo = (texto) => { const r = catalogo.en_linea?.repositorio; return r ? `<a href="${esc(r)}#pruebe-la-ia-en-su-equipo" target="_blank" rel="noopener">${texto}</a>` : texto; };
 
 // Pide algo al asistente. Si falla, el error trae un mensaje que se puede mostrar tal cual.
 async function pedir(ruta, cuerpo) {
@@ -37,6 +38,38 @@ async function pedir(ruta, cuerpo) {
   if (!r.ok) throw new Error(datos.error || `El asistente respondió con el error ${r.status}.`);
   return datos;
 }
+
+// ======================================================================= la IA
+// La señal de arriba dice si el LLM local está conectado. Al tocarla explica qué significa y qué hacer.
+const SENAL_IA = {
+  conectado: ["Funcionando con LLM local", (m) => `<b>${m}</b> corre en este equipo y lee cada nota nueva, después de que se ocultan los datos personales. Lo que lee no sale de aquí.`],
+  falta_modelo: ["Falta descargar el LLM local", (m) => `Ollama está abierto, pero no tiene <b>${m}</b>. Se descarga una vez (8 GB) con <code>ollama pull ${m}</code>.`],
+  apagado: ["LLM local apagado", (m) => `Las notas de las bases y los casos ya traen la lectura de <b>${m}</b>. Para que lea también las notas nuevas, abra Ollama: esta señal cambia sola cuando se conecta.`],
+  en_linea: ["IA: lecturas grabadas", (m) => `<b>${m}</b>, un LLM que corre en un equipo propio, leyó antes las notas de las bases y los casos: aquí se ve lo que respondió. Esta página no tiene servidor, así que una nota suya la leen solo las reglas. Para ver a la IA leerla en vivo, ${enSuEquipo("abra el proyecto en su equipo")}: es un solo archivo, y esta señal dirá «Funcionando con LLM local».`],
+};
+const COMO_LEE = {
+  sin_ia: () => "La leen solo las reglas, para comparar.",
+  conectado: (m) => `La leen las reglas y la IA (${m}), aquí en su equipo.`,
+  falta_modelo: () => "La leen solo las reglas: falta descargar el LLM local.",
+  apagado: () => "La leen solo las reglas: el LLM local está apagado.",
+  en_linea: () => `En línea, una nota al azar o propia la leen solo las reglas, dentro de su navegador. Para que la lea también la IA, ${enSuEquipo("abra el proyecto en su equipo")}.`,
+};
+const estadoIA = () => (catalogo.en_linea ? "en_linea" : catalogo.llm.estado);
+function pintarIA() {
+  const estado = estadoIA(), m = esc(catalogo.modelo), [titulo, explica] = SENAL_IA[estado], caja = $("senalIA");
+  caja.hidden = false; caja.className = estado;
+  caja.querySelector("summary").innerHTML = `<b>${titulo}</b> <span>${m}</span>`;
+  caja.querySelector("p").innerHTML = explica(m);
+  $("comoLee").innerHTML = COMO_LEE[$("conIA").checked ? estado : "sin_ia"](m);
+  $("modo").querySelector('option[value="live"]').disabled = estado !== "conectado";
+  $("enVivo").innerHTML = estado === "en_linea" ? enSuEquipo("Vea a la IA leer en vivo, en su equipo") : "";
+}
+// Si el LLM local se enciende o se apaga con la página abierta, la señal lo muestra sin recargar.
+async function vigilarIA() {
+  if (!document.hidden) try { catalogo.llm = await pedir("/api/llm"); pintarIA(); } catch { /* si el asistente se cerró, lo dirá la próxima acción */ }
+  setTimeout(vigilarIA, 4000);
+}
+document.addEventListener("click", (ev) => { if (!ev.target.closest("#senalIA")) $("senalIA").open = false; });
 
 // La nota con las citas resaltadas. De un dato personal sellado se muestra el tipo, nunca el valor.
 // sellos: null mientras la nota no pasa por Privacidad. marcas: [{inicio, fin, l: lector "a" o "b", c: criterio}].

@@ -7,7 +7,7 @@ const NODOS = {
   identificador:      {x: 264, y: 123, w: 112, t: "Código PAC", s: "seudónimo · R6"},
   lector_a:           {x: 414, y: 26,  w: 346, t: "Lector A · reglas", s: "negación, tiempo, hipótesis, familiares · R2 R3", carril: "a"},
   lector_b_envio:     {x: 414, y: 220, w: 104, t: "Envío", s: "solo 127.0.0.1", carril: "b"},
-  lector_b_respuesta: {x: 532, y: 220, w: 104, t: "Modelo local", s: "JSON + cita", carril: "b"},
+  lector_b_respuesta: {x: 532, y: 220, w: 104, t: "LLM local", s: "lee y cita", carril: "b"},
   verificacion:       {x: 650, y: 220, w: 110, t: "Verificación", s: "6 controles · R3", carril: "b"},
   adjudicacion:       {x: 790, y: 123, w: 116, t: "Adjudicación", s: "5 vías · R5"},
   decision:           {x: 920, y: 26,  w: 114, t: "Decisión", s: "regla · R4"},
@@ -25,18 +25,18 @@ const EXPLICA = {
   privacidad: ["Busca nombres, teléfonos, correos, RUT, fecha de nacimiento y direcciones, y los cambia por marcas como [NOMBRE]. Los nombres los buscan una lista, las palabras que los anuncian («Sra.», «hija») y un motor que suma y resta puntos según la palabra y sus vecinas. Solo guarda dónde estaban y por qué se taparon, nunca el valor. Todo lo que sigue lee este texto.", "R6 · CA3", "asistente/privacidad.py · sanitizar() · asistente/nombres/"],
   identificador: ["Decide qué código ve el médico. Un número de historia clínica (tipo 7, PAC-###) va tal cual; un RUN o un pasaporte se cambia por un seudónimo.", "R6 · R7", "asistente/pipeline.py · identificador_seguro()"],
   lector_a: ["Reglas deterministas: encuentran la frase de cada criterio y revisan su contexto (negación «sin insulina», tiempo «previo», hipótesis «evaluar iniciar», familiares «madre con DM2»). Las fechas imprecisas son intervalos. Una negación que no entienden nunca descarta.", "R2 · R3 · R5", "asistente/extractor.py · evaluar_criterios()"],
-  lector_b_envio: ["Manda al modelo local solo el texto sanitizado, con instrucciones fijas y un esquema JSON obligatorio. El modelo no ve las reglas, ni los umbrales, ni lo que leyó el lector A.", "R6", "asistente/llm.py · LectorModelo.leer()"],
-  lector_b_respuesta: ["El modelo devuelve, por tema, una cita copiada de la nota y una lectura simple (por ejemplo, insulina = usa / no usa / suspendida / se plantea / no menciona). No decide si la persona entra al estudio.", "R3", "Ollama en 127.0.0.1 · caché en cache_llm/"],
-  verificacion: ["El código no confía en el modelo: busca la cita en la nota, revisa que no toque un dato sellado, que hable del tema y que traiga el número o la fecha. Recién ahí aplica los umbrales del estudio. Lo que no pasa se descarta.", "R3", "asistente/lector_modelo.py · interpretar()"],
-  adjudicacion: ["Une las dos lecturas de cada criterio. Si coinciden, se usa la común. Si el modelo ve una exclusión que las reglas no confirman, o si leen distinto, queda para revisar: el modelo nunca descarta solo.", "R5 · CA1", "asistente/adjudicacion.py · adjudicar()"],
+  lector_b_envio: ["Le manda a la IA local solo el texto sanitizado, con instrucciones fijas y un esquema JSON obligatorio. La IA no ve las reglas, ni los umbrales, ni lo que leyó el lector A.", "R6", "asistente/llm.py · LectorModelo.leer()"],
+  lector_b_respuesta: ["La IA lee la nota completa y devuelve, por criterio, una cita copiada de la nota y una lectura simple (por ejemplo, insulina = usa / no usa / suspendida / se plantea / no menciona). No decide si la persona entra al estudio.", "R3", "Ollama en 127.0.0.1 · caché en cache_llm/"],
+  verificacion: ["El código no le cree a la IA sin comprobar: busca la cita en la nota, revisa que no toque un dato sellado, que hable del tema y que traiga el número o la fecha. Recién ahí aplica los umbrales del estudio. Lo que no pasa se descarta.", "R3", "asistente/lector_modelo.py · interpretar()"],
+  adjudicacion: ["Une las dos lecturas de cada criterio. Si coinciden, se usa la común. Si la IA entiende algo que las reglas no, su lectura completa el dato y el aviso pide confirmarlo. Si ve una exclusión que las reglas no confirman, o si leen distinto, queda para revisar: la IA nunca descarta sola.", "R5 · CA1", "asistente/adjudicacion.py · adjudicar()"],
   decision: ["Un criterio que descarta → no candidato. Si no hay, uno sin información → revisar (prioridad 2 si falta 1 dato, 3 si faltan más). Si no → posible candidato (prioridad 1).", "R4 · R5", "asistente/decision.py · decidir()"],
   aviso: ["Arma el aviso para el médico tratante: qué se cumple y qué falta, solo con el código PAC. Prueba versiones de la más completa a la más breve hasta que quepa en 60 palabras.", "R7 · CA6", "asistente/aviso.py · generar_aviso()"],
   salida: ["El aviso queda pendiente en la pestaña Médico. Ahí el médico registra si lo vio, si acepta evaluar o si descarta (con motivo). El asistente nunca contacta al paciente.", "R7", "asistente/registro.py · registrar()"],
   error: ["La etapa no pudo completarse.", "—", "—"],
 };
 const VIA = {
-  coinciden: ["ok", "✓ coinciden"], solo_reglas: ["na", "solo reglas"], completa_modelo: ["b", "◆ dato del modelo: confirme"],
-  modelo_no_descarta_solo: ["rev", "⚖ el modelo no descarta solo → revisar"], discrepan: ["rev", "⚠ lecturas distintas → revisar"],
+  coinciden: ["ok", "✓ coinciden"], solo_reglas: ["na", "solo reglas"], completa_modelo: ["b", "◆ lo entendió solo la IA: confirme"],
+  modelo_no_descarta_solo: ["rev", "⚖ la IA no descarta sola → revisar"], discrepan: ["rev", "⚠ lecturas distintas → revisar"],
 };
 const CAPA = {"patrón": "formato del dato", disparador: "palabra que lo anuncia", lista: "lista de nombres frecuentes", motor: "motor de nombres"};
 const VELOCIDAD = {paso: null, lento: 1300, normal: 450, rapido: 110, instantaneo: 0};
@@ -60,9 +60,9 @@ for (const [a, b, clase] of ARISTAS) {
   p.setAttribute("d", trazo(a, b)); p.setAttribute("class", `arista ${clase}`);
   svg.appendChild(p); aristas[`${a}>${b}`] = p;
 }
-for (const [y, texto] of [[198, "mismo texto sellado"], [212, "a los dos lectores"]]) {
+for (const [x, y, texto, clase] of [[268, 198, "mismo texto sellado", ""], [268, 212, "a los dos lectores", ""], [414, 212, "La IA lee la nota por su cuenta", "de-ia"]]) {
   const r = document.createElementNS(NS, "text");
-  r.setAttribute("x", "268"); r.setAttribute("y", String(y)); r.setAttribute("class", "rotulo-svg"); r.textContent = texto;
+  r.setAttribute("x", String(x)); r.setAttribute("y", String(y)); r.setAttribute("class", `rotulo-svg ${clase}`); r.textContent = texto;
   svg.appendChild(r);
 }
 const nodosSvg = {};
@@ -122,8 +122,8 @@ function crearTarjetas() {
     const art = document.createElement("article");
     art.className = "crit"; art.dataset.c = c;
     art.innerHTML = `<header><b>${esc(nombre)}</b><small>${esc(umbral)}</small><span data-k="final"></span></header>
-      <div class="linea"><span class="lector a" title="Lector A · reglas">A</span><span data-k="a" class="vacio">·</span></div>
-      <div class="linea"><span class="lector b" title="Lector B · modelo local">B</span><span data-k="b" class="vacio">·</span>
+      <div class="linea"><span class="lector a" title="Lector A · reglas">R</span><span data-k="a" class="vacio">·</span></div>
+      <div class="linea"><span class="lector b" title="Lector B · un LLM local">IA</span><span data-k="b" class="vacio">·</span>
         <span class="puntos" data-k="puntos" title="6 controles del verificador + umbral">${"<i></i>".repeat(7)}</span></div>
       <div class="via" data-k="via"></div><div class="cita-corta" data-k="cita"></div>`;
     art.addEventListener("click", () => {
@@ -154,7 +154,7 @@ function lecturaModelo(lect) {
 }
 
 // ======================================================================= estado de una corrida
-let S = nuevoEstado();
+let S = nuevoEstado(), mostrarAlFinal = null;               // mostrarAlFinal: la etapa que se pidió ver desde la pestaña «Médico»
 function nuevoEstado(previo = {}) {
   return {cola: [], ultimo: {}, porCriterio: {}, terminado: true, pausado: false, ultimaVez: 0, etapa: null, conModelo: false,
           texto: "", sanitizado: "", spans: null, marcas: [], foco: null, vista: previo.vista || "nota",
@@ -223,7 +223,7 @@ function siguiente() {
     for (const n of ["lector_b_envio", "lector_b_respuesta", "verificacion", "adjudicacion"]) if (!S.ultimo[n]) nodosSvg[n].classList.add("saltado");
     $("pausa").disabled = true; $("paso").disabled = true;
     if (S.ultimo.decision && e.etapa === "salida") {
-      mostrar(S.ultimo.decision); $("verMedico").disabled = false;
+      mostrar(S.ultimo[mostrarAlFinal] || S.ultimo.decision); mostrarAlFinal = null; $("verMedico").disabled = false;
       if (S.pedido.texto) comparar(S.ultimo.decision.datos.resultado, S.sanitizado);
     }
   }
@@ -233,7 +233,7 @@ function siguiente() {
 function bucle(t) {
   const esperando = !S.cola.length && !S.terminado;
   const leyendo = esperando && S.etapa === "lector_b_envio";
-  $("espera").textContent = leyendo ? "· el modelo está leyendo la nota…" : esperando && S.etapa ? "· calculando…" : "";
+  $("espera").textContent = leyendo ? "· la IA está leyendo la nota…" : esperando && S.etapa ? "· calculando…" : "";
   nodosSvg.lector_b_respuesta.classList.toggle("esperando", leyendo);
   const espera = VELOCIDAD[S.velocidad];
   if (!S.pausado && espera !== null) {
@@ -299,7 +299,7 @@ function aplicar(e) {
       }
       $("vPara").textContent = `Para el médico tratante ${d.para}`;
       $("vPalabras").textContent = `${d.palabras} / ${d.limite} palabras`;
-      $("vAviso").innerHTML = esc(d.texto).replace(/(Confirme [^.:]+: lo leyó solo el modelo\.)/, "<mark>$1</mark>");
+      $("vAviso").innerHTML = esc(d.texto).replace(/(Confirme [^.:]+: lo leyó solo la IA\.)/, "<mark>$1</mark>");
       $("vBarra").style.width = `${Math.min(100, 100 * d.palabras / d.limite)}%`;
       break;
     }
@@ -361,26 +361,28 @@ function mostrar(e) {
         <dt>Versión del prompt</dt><dd><code>${esc(d.version_prompt)}</code></dd><dt>Opciones</dt><dd><code>${esc(JSON.stringify(d.opciones))}</code></dd>
         <dt>Temas pedidos</dt><dd>${d.temas_del_esquema.map(esc).join(", ")}</dd></dl>
         <details><summary>Texto exacto enviado (sellado)</summary><pre>${esc(d.texto_enviado)}</pre></details>
-        <details><summary>Instrucciones fijas del modelo</summary><pre>${esc(d.instrucciones)}</pre></details>`; break;
+        <details><summary>Instrucciones fijas de la IA</summary><pre>${esc(d.instrucciones)}</pre></details>`; break;
     case "lector_b_respuesta":
       cuerpo = d.error && !d.respuesta ? `<span class="pill mal">${esc(d.error)}</span>` :
-        `<dl><dt>Origen</dt><dd>${esc(d.origen)}</dd><dt>Tiempo del modelo</dt><dd>${d.segundos != null ? num(d.segundos) + " s" : "—"}</dd></dl><pre>${esc(JSON.stringify(d.respuesta, null, 2))}</pre>`; break;
+        `<dl><dt>Leyó</dt><dd>${esc(S.ultimo.lector_b_envio?.datos.modelo)}, ${d.origen === "en vivo" ? "en vivo" : "lectura grabada"}</dd><dt>Tardó</dt><dd>${d.segundos != null ? num(d.segundos) + " s" : "—"}</dd></dl>
+        ${d.respuesta ? `<table><tr><th>Criterio</th><th>Frase que copió de la nota</th><th>Qué entendió</th></tr>${CRITERIOS.map(c => { const r = d.respuesta[c] || {}; return `<tr><td>${esc(INFO[c][0])}</td><td>${r.cita ? `«${esc(r.cita)}»` : "—"}</td><td>${esc(lecturaModelo(r))}</td></tr>`; }).join("")}</table>` : ""}
+        <details ${d.respuesta ? "" : "open"}><summary>Respuesta tal cual (JSON)</summary><pre>${esc(JSON.stringify(d.respuesta, null, 2))}</pre></details>`; break;
     case "verificacion":
-      cuerpo = `<div class="meta">Lo que dijo el modelo</div><pre>${esc(JSON.stringify(d.lectura_modelo, null, 2))}</pre>
+      cuerpo = `<div class="meta">Lo que dijo la IA</div><pre>${esc(JSON.stringify(d.lectura_modelo, null, 2))}</pre>
         ${d.usada === false ? `<p><span class="pill na">${esc(d.nota)}</span></p>` : '<div class="meta">Controles del código sobre la cita</div>'}${d.controles.map(k => `<div class="control ${k.ok ? "ok" : "mal"}"><span class="icono">${k.ok ? "✓" : "✗"}</span><span><b>${esc(k.control)}</b> · ${esc(k.detalle)}</span></div>`).join("")}
         ${d.rechazo ? `<p><span class="pill mal">Lectura descartada: ${esc(d.rechazo)}</span></p>` : ""}
-        <div class="meta" style="margin-top:8px">Resultado del lector B (el código aplica los umbrales)</div>${evalHtml(d.evaluacion, "b")}`; break;
+        <div class="meta" style="margin-top:8px">Cómo queda (los umbrales los aplica el código)</div>${evalHtml(d.evaluacion, "b")}`; break;
     case "adjudicacion":
       cuerpo = `<table><tr><th></th><th>Estado</th><th>¿A favor?</th><th>¿Descarta?</th></tr>
         <tr><td><span class="pill a">Reglas</span></td><td>${pill(d.reglas, "", e.criterio)}</td><td>${d.reglas_favorable ? "sí" : "no"}</td><td>${d.reglas_desfavorable ? "sí" : "no"}</td></tr>
-        <tr><td><span class="pill b">Modelo</span></td><td>${pill(d.modelo, "", e.criterio)}</td><td>${d.modelo_favorable ? "sí" : "no"}</td><td>${d.modelo_desfavorable ? "sí" : "no"}</td></tr></table>
+        <tr><td><span class="pill b">IA</span></td><td>${pill(d.modelo, "", e.criterio)}</td><td>${d.modelo_favorable ? "sí" : "no"}</td><td>${d.modelo_desfavorable ? "sí" : "no"}</td></tr></table>
         <p><b>Vía:</b> <code>${esc(d.via)}</code>: ${esc(d.descripcion_via)}.</p><div class="meta">Resultado del criterio</div>${evalHtml(d.final, d.via === "completa_modelo" ? "b" : "a")}`; break;
     case "decision":
       cuerpo = `<p style="font-size:17px"><b>${esc(d.etiqueta)}</b> · prioridad ${d.prioridad}</p>
         <table>${CRITERIOS.map(c => `<tr><td>${esc(INFO[c][0])}</td><td>${pill(d.estados[c], "", c)}</td><td>${d.descartan.includes(c) ? '<span class="pill mal">descarta</span>' : d.faltan.includes(c) ? '<span class="pill rev">falta</span>' : ""}</td></tr>`).join("")}</table>
         <p class="meta">${esc(d.regla)}</p>`; break;
     case "aviso":
-      cuerpo = d.texto ? `<dl><dt>Para</dt><dd>médico tratante ${esc(d.para)}</dd><dt>Palabras</dt><dd>${d.palabras} de ${d.limite}</dd>${d.por_modelo.length ? `<dt>Pide confirmar</dt><dd>${d.por_modelo.map(c => esc(INFO[c][0])).join(", ")} (lo leyó solo el modelo)</dd>` : ""}</dl>
+      cuerpo = d.texto ? `<dl><dt>Para</dt><dd>médico tratante ${esc(d.para)}</dd><dt>Palabras</dt><dd>${d.palabras} de ${d.limite}</dd>${d.por_modelo.length ? `<dt>Pide confirmar</dt><dd>${d.por_modelo.map(c => esc(INFO[c][0])).join(", ")} (lo leyó solo la IA)</dd>` : ""}</dl>
         <details open><summary>Versiones probadas, de la más completa a la más breve</summary>${d.versiones.map(v => `<blockquote class="${v.elegida ? "aviso" : ""}">${v.elegida ? "<b>✓ elegida</b> · " : ""}${v.palabras} palabras · ${esc(v.texto)}</blockquote>`).join("")}</details>`
         : '<p>Un no candidato no genera aviso: queda en la auditoría.</p>'; break;
     case "salida":
@@ -429,11 +431,8 @@ async function iniciar() {
   try {
     catalogo = await pedir("/api/notas"); await cargarPacientes();
   } catch (error) { $("ficha").innerHTML = `<p class="error" role="alert">${esc(error.message)}</p>`; return; }
-  if (!catalogo.en_linea) $("estadoOllama").textContent = `Modelo local ${catalogo.modelo}: ${catalogo.ollama ? "encendido" : "apagado"}`;
-  if (!catalogo.ollama) $("modo").querySelector('option[value="live"]').disabled = true;
+  pintarIA(); if (!catalogo.en_linea) vigilarIA();
   if (catalogo.en_linea) for (const id of ["modelo", "modo"]) $(id).closest("label").hidden = true;       // en la demo no hay qué elegir
-  $("comoLee").innerHTML = catalogo.en_linea ? `En esta demo, una nota al azar o propia la leen solo las reglas, dentro de su navegador: no se envía a ningún servidor. Para leerla también con el modelo local, ${enSuEquipo()}.` :
-    catalogo.ollama ? "La leen las reglas y el modelo local." : "Con el modelo local apagado, una nota al azar o propia la leen solo las reglas.";
   $("fuente").innerHTML = Object.entries(catalogo.fuentes).map(([k, v]) => `<option value="${esc(k)}">${esc(v.nombre)}</option>`).join("");
   $("modelo").innerHTML = catalogo.modelos.map(m => `<option value="${esc(m.nombre)}" ${m.elegido ? "selected" : ""} ${m.en_cache ? "" : "disabled"}>${esc(m.nombre)}${m.elegido ? " (elegido)" : ""}</option>`).join("");
   llenarNotas(); llenarOpciones(); cambiarPestana(pestanaDelEnlace());
