@@ -235,17 +235,16 @@ En las 30 notas oficiales el asistente no se equivoca. Estos son los 3 errores m
 **Quién hizo qué**
 - **Claude** (Claude Code) escribió el código, los tests y la documentación.
 - **Gemini** (Antigravity) redactó el plan inicial y escribió las 25 notas a ciegas.
-- **Cristian** dirigió el trabajo: fijó el alcance, decidió sumar un modelo local, eligió `gemma4:12b` después de comparar tres y probó notas a mano.
+- **Cristian** dirigió el trabajo: decidió qué construir, pidió sumar un modelo local, eligió `gemma4:12b` entre tres que se midieron y cuestionó los resultados. No escribió código a mano: los errores los corrigió Claude y cada uno quedó con su test.
 
-**Qué encontró Cristian probando a mano**
-- «HbA1c 7 ,8 %» se leía como 7 y descartaba a un candidato.
-- «150 años» descartaba en vez de avisar un error de tipeo.
-- «¿Usa insulina? no» se leía como que la usa.
-- Los nombres poco comunes quedaban a la vista. Armó un prototipo aparte, con Claude, que terminó en el motor de nombres.
+**Qué salió de las preguntas de Cristian**
+
+- **¿Y si el médico escribe mal?** Al probarlo, «HbA1c 7 ,8 %» se leía como 7 y descartaba a un candidato, «150 años» descartaba en vez de avisar un error de tipeo y «¿usa insulina? no» se leía como que la usa. Los tres van ahora a revisar.
+- **¿Y los apellidos mapuches y los nombres venezolanos?** Sin una palabra como «Sra.» delante, quedaban a la vista. Propuso reconocerlos por la gramática, según las palabras vecinas, y con Claude armó un prototipo aparte que terminó en el [motor de nombres](docs/motor_de_nombres.md).
 
 **Qué hubo que corregirle a la IA**
 - **El alcance.** El plan inicial traía RAG, base de datos y una aplicación web para un trabajo de 4 a 6 horas. Se recortó a lo que piden las bases. La pantalla local se agregó después, sin dependencias: el médico responde ahí el aviso, y el jurado puede probar notas propias.
-- **Una cifra falsa.** Decía que un error afectaba a 22 candidatos; contra los datos eran 7.
+- **Una cifra falsa.** Gemini afirmó que un error afectaba a 22 de las 30 notas; contra los datos eran 7.
 - **Una negación que perdía a un candidato.** «No se ha indicado nunca tratamiento alguno con insulina» se leía como uso. De ahí salió la regla «si no se entiende, revisar».
 - **Una mención leída como un hecho.** «Le propusieron insulina, pero nunca la inició» contaba como uso. Apareció al construir el generador de notas al azar que pidió Cristian. Ahora nombrar algo no basta para descartar.
 - **El sentido de «cumple».** En una exclusión significa que excluye. Para el médico se muestra como «✔ sin exclusión» o «✖ excluye».
